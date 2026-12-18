@@ -10,11 +10,11 @@ The app downloads the files it needs from here, per game, and caches them on the
 
 This repository is a place for original companion data created by its own authors.
 
-Copies or mirrors of other projects' packs or data do not belong here.
+Copies or mirrors of other projects' packs do not belong here.
 
 GBADuo-type packs are published by their author in the official repository (https://github.com/khumam/gba-duo-companions), and the app downloads those from there first; this repository is an additional source for packs written for it.
 
-GBA DS-type profiles placed here must likewise be original works written by their contributors.
+The GBA DS-type profiles here are the one exception in origin: they were extracted and transcribed from the original GBA DS project (GPLv3), and are credited as such below.
 
 ## Layout of this repository
 
@@ -40,7 +40,7 @@ When the player returns to the title or a menu, the capture is forgotten.
 
 One JSON file per game.
 
-The format follows the shape of the per-game data the original GBA DS keeps compiled into itself (game codes, the map-button sequence, the validation addresses and pixel values, the capture timing), so profiles can be written in the same terms.
+The fields mirror the per-game data the original GBA DS keeps compiled into itself (game codes, the map-button sequence, the validation addresses and pixel values, the capture timing).
 
 - `format` — always `1`.
 - `title` — the game's title (display only).
@@ -87,9 +87,7 @@ Some games of the original GBA DS are not in this format: games whose second scr
 
 Those mechanisms are not part of the map-capture data format.
 
-Profiles in `gbads/` are original works contributed by their authors.
-
-Data transcribed from the GBA DS project's built-in tables is not hosted here.
+The profile data in `gbads/` was transcribed from the GBA DS project (GPLv3, https://github.com/kyannon/gba-ds).
 
 ## GBADuo-type: how it works
 
@@ -205,11 +203,11 @@ mGBA-for-Android アプリの、2 つの下画面コンパニオン機能のた�
 
 このリポジトリは、作者本人が作ったオリジナルのコンパニオンデータを置く場所です。
 
-他のプロジェクトのパックやデータの複製・ミラーは置きません。
+他のプロジェクトのパックの複製・ミラーは置きません。
 
 GBADuo 型のパックは、作者本人の公式リポジトリ（https://github.com/khumam/gba-duo-companions）で公開されており、アプリはまずそちらから取得します。このリポジトリは、このアプリのために書かれたパックの追加の取得元です。
 
-GBA DS 型のプロファイルも同様に、投稿者本人が作ったオリジナルの作品に限ります。
+GBA DS 型のプロファイルは例外で、原本（GPLv3）から抽出・書き起こしたもので、下記のとおり帰属表示をしています。
 
 ## このリポジトリの構成
 
@@ -235,7 +233,7 @@ GBA DS 型のプロファイルも同様に、投稿者本人が作ったオリ�
 
 ゲームごとに JSON ファイル 1 つです。
 
-形式は、原本 GBA DS が内部にコンパイルして持つゲーム別データ（ゲームコード、マップボタンの手順、検証用アドレスとピクセル値、取り込みのタイミング）の形に沿っており、同じ考え方でプロファイルを書けるようにしたものです。
+項目は、原本 GBA DS が内部にコンパイルして持つゲーム別データ（ゲームコード、マップボタンの手順、検証用アドレスとピクセル値、取り込みのタイミング）をそのまま写したものです。
 
 - `format` — 常に `1`。
 - `title` — ゲームのタイトル（表示用）。
@@ -284,9 +282,7 @@ GBA DS 型のプロファイルも同様に、投稿者本人が作ったオリ�
 
 これらの仕組みは、マップ取り込みのデータ形式には含まれません。
 
-`gbads/` のプロファイルは、投稿者本人が作ったオリジナルの作品です。
-
-GBA DS 本体の内部表を書き起こしたデータは、ここには置きません。
+`gbads/` のプロファイルデータは、GBA DS プロジェクト（GPLv3、https://github.com/kyannon/gba-ds）から書き写したものです。
 
 ## GBADuo 型：仕組み
 
