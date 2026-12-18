@@ -1,0 +1,20 @@
+.title {
+    font-size: 20px;
+    font-weight: bold;
+    color: #FFCB05;
+}
+
+button {
+    background: #2B2930;
+    border: 2px solid #3B4CCA;
+    border-radius: 8px;
+    padding: 8px 12px;
+}
+
+button:pressed {
+    background: #3E3A4A;
+}
+
+bar > fill {
+    background: #8BC34A;
+}

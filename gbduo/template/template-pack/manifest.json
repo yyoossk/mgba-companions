@@ -1,0 +1,1 @@
+{"author":"mgba-companions","formatVersion":3,"id":"template-pack","layout":"layout.json","match":{"gameCode":["XXXX"]},"name":"Template pack","permissions":[],"screen":{"fit":"contain","height":468,"width":538},"script":"main.lua","styles":["style.css"],"tickHz":4,"values":{"exampleByte":{"addr":"0x02000000","type":"u8"}},"version":"1.0.0"}
