@@ -8,6 +8,14 @@ Nothing in this repository is program code for the app itself.
 
 The app downloads the files it needs from here, per game, and caches them on the device.
 
+This repository is a place for original companion data created by its own authors.
+
+Copies or mirrors of other projects' packs or data do not belong here.
+
+GBADuo-type packs are published by their author in the official repository (https://github.com/khumam/gba-duo-companions), and the app downloads those from there first; this repository is an additional source for packs written for it.
+
+GBA DS-type profiles placed here must likewise be original works written by their contributors.
+
 ## Layout of this repository
 
 - `gbads/` — GBA DS-type data: per-game map-capture profiles (JSON), split by region (`US/`, `JP/`, `EU/`), with `gbads/index.json` as the catalog.
@@ -32,7 +40,7 @@ When the player returns to the title or a menu, the capture is forgotten.
 
 One JSON file per game.
 
-The fields mirror the per-game data the original GBA DS keeps compiled into itself (game codes, the map-button sequence, the validation addresses and pixel values, the capture timing).
+The format follows the shape of the per-game data the original GBA DS keeps compiled into itself (game codes, the map-button sequence, the validation addresses and pixel values, the capture timing), so profiles can be written in the same terms.
 
 - `format` — always `1`.
 - `title` — the game's title (display only).
@@ -79,7 +87,9 @@ Some games of the original GBA DS are not in this format: games whose second scr
 
 Those mechanisms are not part of the map-capture data format.
 
-The profile data in `gbads/` was transcribed from the GBA DS project (GPLv3, https://github.com/kyannon/gba-ds).
+Profiles in `gbads/` are original works contributed by their authors.
+
+Data transcribed from the GBA DS project's built-in tables is not hosted here.
 
 ## GBADuo-type: how it works
 
@@ -95,7 +105,11 @@ Taps on the lower screen can also write back into the game, under the write rule
 
 The pack format is the GBADuo pack format (https://github.com/khumam/gba-duo), formatVersion 1 to 5, so packs written for GBADuo work here and packs written here work in GBADuo.
 
-No packs from the GBADuo project are copied into this repository; only the format is shared.
+The packs published for GBADuo live in the official repository (https://github.com/khumam/gba-duo-companions), and the app downloads them from there first.
+
+Packs placed in `gbduo/` here must be original works by their own authors, one folder per pack under its region folder, registered in `gbduo/index.json`.
+
+Do not copy or mirror packs from the official repository or from anywhere else into this repository.
 
 A pack folder contains:
 
@@ -189,6 +203,14 @@ mGBA-for-Android アプリの、2 つの下画面コンパニオン機能のた�
 
 アプリは、ゲームごとに必要なファイルをここからダウンロードし、端末にキャッシュします。
 
+このリポジトリは、作者本人が作ったオリジナルのコンパニオンデータを置く場所です。
+
+他のプロジェクトのパックやデータの複製・ミラーは置きません。
+
+GBADuo 型のパックは、作者本人の公式リポジトリ（https://github.com/khumam/gba-duo-companions）で公開されており、アプリはまずそちらから取得します。このリポジトリは、このアプリのために書かれたパックの追加の取得元です。
+
+GBA DS 型のプロファイルも同様に、投稿者本人が作ったオリジナルの作品に限ります。
+
 ## このリポジトリの構成
 
 - `gbads/` — GBA DS 型のデータ：ゲームごとのマップ取り込みプロファイル（JSON）。地域別（`US/`、`JP/`、`EU/`）に分け、`gbads/index.json` が目録です。
@@ -213,7 +235,7 @@ mGBA-for-Android アプリの、2 つの下画面コンパニオン機能のた�
 
 ゲームごとに JSON ファイル 1 つです。
 
-項目は、原本 GBA DS が内部にコンパイルして持つゲーム別データ（ゲームコード、マップボタンの手順、検証用アドレスとピクセル値、取り込みのタイミング）をそのまま写したものです。
+形式は、原本 GBA DS が内部にコンパイルして持つゲーム別データ（ゲームコード、マップボタンの手順、検証用アドレスとピクセル値、取り込みのタイミング）の形に沿っており、同じ考え方でプロファイルを書けるようにしたものです。
 
 - `format` — 常に `1`。
 - `title` — ゲームのタイトル（表示用）。
@@ -262,7 +284,9 @@ mGBA-for-Android アプリの、2 つの下画面コンパニオン機能のた�
 
 これらの仕組みは、マップ取り込みのデータ形式には含まれません。
 
-`gbads/` のプロファイルデータは、GBA DS プロジェクト（GPLv3、https://github.com/kyannon/gba-ds）から書き写したものです。
+`gbads/` のプロファイルは、投稿者本人が作ったオリジナルの作品です。
+
+GBA DS 本体の内部表を書き起こしたデータは、ここには置きません。
 
 ## GBADuo 型：仕組み
 
@@ -278,9 +302,11 @@ mGBA-for-Android アプリの、2 つの下画面コンパニオン機能のた�
 
 パック形式は GBADuo のパック形式（https://github.com/khumam/gba-duo、formatVersion 1〜5）そのもので、GBADuo 用に書かれたパックがここでも動き、ここで書いたパックが GBADuo でも動きます。
 
-GBADuo プロジェクトのパック自体は、このリポジトリには複製していません。
+GBADuo 用に公開されているパックは公式リポジトリ（https://github.com/khumam/gba-duo-companions）にあり、アプリはまずそちらから取得します。
 
-共有しているのは形式だけです。
+ここ `gbduo/` に置くパックは、作者本人が作ったオリジナルのものに限り、地域フォルダの下にパックごとのフォルダで置き、`gbduo/index.json` に登録します。
+
+公式リポジトリや他の場所のパックを、複製・ミラーしてここに置かないでください。
 
 パックフォルダの中身：
 
