@@ -30,9 +30,7 @@
  "extraItemFirst": 0,
  "extraItemCount": 0,
  "extraItemStride": 8,
- "monStride": {
-  "ref": "MON_STRUCT_SIZE"
- },
+ "monStride": 100,
  "hubNameOff": -1,
  "speciesMask": 65535,
  "moveMask": 65535,
@@ -49,42 +47,54 @@
  "playerGenderOff": 8,
  "moneyOff": 1168,
  "battleMonLayout": {
-  "species": 0,
+  "speciesMask": 65535,
+  "ability": 32,
+  "abilityU16": true,
   "item": 48,
-  "trainerId": 48,
-  "level": 44,
-  "ppBonuses": 81,
-  "friendship": 82,
+  "species": 0,
+  "stats": 2,
+  "statStages": 24,
+  "personality": -1,
+  "otId": -1,
+  "size": 96,
   "moves": 12,
-  "pp": 37,
-  "hp": 42,
-  "maxHp": 46,
-  "status1": 80,
-  "status2": 77,
-  "abilityNum": 72,
   "type1": 34,
   "type2": 35,
-  "abilityU16": true,
-  "size": 96,
-  "ability": 32
+  "pp": 37,
+  "hp": 42,
+  "level": 44,
+  "maxHp": 46,
+  "status1": 80
  },
  "partyMonLayout": {
-  "species": 0,
-  "personality": 4,
-  "otId": 8,
-  "nickname": 12,
-  "language": 22,
-  "miscFlags": 23,
-  "otName": 24,
-  "markings": 31,
-  "checksum": 28,
-  "dataOff": 32,
   "size": 100,
-  "level": 84,
   "status": 80,
-  "currentHp": 86,
+  "level": 84,
+  "hp": 86,
   "maxHp": 88,
-  "mail": 0
+  "flags": 19,
+  "plainSpeciesMask": 65535,
+  "plainItemMask": 65535,
+  "plainBox": 32,
+  "plainExp": false,
+  "hpBits": 16,
+  "statusShift": 0,
+  "statusMask": 4294967295,
+  "eggInIvWord": false,
+  "eggMask": 4,
+  "shinyBelow": 0,
+  "shinyModifier": 0,
+  "nicknameLen": 10,
+  "language": 18,
+  "nicknameOff": 8,
+  "rowe": false,
+  "eliteRedux": false,
+  "natureModifier": true,
+  "shinyBits": -1,
+  "shinyBitsMask": 0,
+  "monomythKey": false,
+  "packedAttacks": false,
+  "hasStats": true
  },
  "mapSecWide": false,
  "pokedex": {
@@ -137,7 +147,15 @@
   "entryCategoryLen": 14,
   "entryCategoryPtr": false,
   "baseStats": {
-   "kotlin": "BaseStatsLayout(stride = 0x24, genderOff = 0x12, eggGroupsOff = 0x16, abilitiesOff = 0x18, abilityU16 = true)"
+   "stride": 36,
+   "genderOff": 18,
+   "eggGroupsOff": 22,
+   "abilitiesOff": 24,
+   "abilityU16": true,
+   "statsU16": false,
+   "typesOff": 6,
+   "catchRateOff": 8,
+   "eggGroupsPacked": false
   },
   "entryHeightOff": 14,
   "entryDescOff": 20,
@@ -145,7 +163,8 @@
   "decimalPoint": ",",
   "unitSpace": true,
   "evoLayout": {
-   "kotlin": "EvoLayout(EvoScheme.EXPANSION, table = 0x0845877CL, perMon = 10)"
+   "table": 138774396,
+   "perMon": 10
   },
   "levelUpLearnsets": 138886556,
   "tmhmLearnsets": 0,
@@ -181,19 +200,13 @@
   "learnsetCfru": false,
   "learnsetPairs": true,
   "altTrainers": [],
-  "flagBanks": {
-   "kotlin": "emptyList()"
-  },
-  "varBanks": {
-   "kotlin": "emptyList()"
-  },
+  "flagBanks": [],
+  "varBanks": [],
   "mapGroups": 141132316,
   "mapGroupsXor": 0,
   "mapSecWide": false,
   "trainerHardPartyOff": -1,
-  "wildSetVars": {
-   "kotlin": "emptyMap()"
-  },
+  "wildSetVars": {},
   "trainerIdVar": false,
   "learnsetStride": 4
  },
@@ -204,9 +217,7 @@
   "idOff": 14,
   "count": 824
  },
- "eggSpecies": {
-  "ref": "MARIOMON_EGG"
- },
+ "eggSpecies": 1402,
  "partyMenu": 33810864,
  "summaryScreen": 0,
  "moveToLearn": 0,
@@ -230,12 +241,12 @@
  "pokemonStoragePtr": 0,
  "pcStorage": {
   "boxes": 14,
-  "perBox": 30,
   "recordSize": 80,
   "format": "ENCRYPTED",
-  "direct": false
+  "cfru": null,
+  "direct": false,
+  "perBox": 30
  },
  "monIconPacked": false,
- "inBattleAddr": 50344057,
- "a written move 1 + A spends its PP.\n    actionCursor": 33706188
+ "inBattleAddr": 50344057
 }

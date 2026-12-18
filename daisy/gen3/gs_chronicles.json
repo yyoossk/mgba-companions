@@ -36,9 +36,7 @@
  "extraItemFirst": 0,
  "extraItemCount": 0,
  "extraItemStride": 8,
- "monStride": {
-  "ref": "MON_STRUCT_SIZE"
- },
+ "monStride": 100,
  "hubNameOff": -1,
  "speciesMask": 65535,
  "moveMask": 65535,
@@ -55,43 +53,54 @@
  "playerGenderOff": 8,
  "moneyOff": 656,
  "battleMonLayout": {
+  "speciesMask": 65535,
+  "ability": 32,
+  "abilityU16": false,
+  "item": 46,
   "species": 0,
-  "item": 44,
-  "trainerId": 48,
-  "level": 42,
-  "ppBonuses": 81,
-  "friendship": 82,
+  "stats": 2,
+  "statStages": 24,
+  "personality": 72,
+  "otId": 84,
+  "size": 88,
   "moves": 12,
-  "pp": 36,
-  "hp": 40,
-  "maxHp": 44,
-  "status1": 76,
-  "status2": 77,
-  "abilityNum": 72,
   "type1": 33,
   "type2": 34,
-  "abilityU16": false,
-  "size": "BATTLE_POKEMON_SIZE",
-  "// Read headless in a FireRed rev 1 and an Emerald wild battle: gBattleMons[1]'s matched gEnemyParty[0]'s.\n    personality": 72,
-  "otId": 84
+  "pp": 36,
+  "hp": 40,
+  "level": 42,
+  "maxHp": 44,
+  "status1": 76
  },
  "partyMonLayout": {
-  "species": 0,
-  "personality": 4,
-  "otId": 8,
-  "nickname": 12,
-  "language": 22,
-  "miscFlags": 23,
-  "otName": 24,
-  "markings": 31,
-  "checksum": 28,
-  "dataOff": 32,
   "size": 100,
-  "level": 84,
   "status": 80,
-  "currentHp": 86,
+  "level": 84,
+  "hp": 86,
   "maxHp": 88,
-  "mail": 0
+  "flags": 19,
+  "plainSpeciesMask": 65535,
+  "plainItemMask": 65535,
+  "plainBox": 32,
+  "plainExp": false,
+  "hpBits": 16,
+  "statusShift": 0,
+  "statusMask": 4294967295,
+  "eggInIvWord": false,
+  "eggMask": 4,
+  "shinyBelow": 0,
+  "shinyModifier": 0,
+  "nicknameLen": 10,
+  "language": 18,
+  "nicknameOff": 8,
+  "rowe": false,
+  "eliteRedux": false,
+  "natureModifier": true,
+  "shinyBits": -1,
+  "shinyBitsMask": 0,
+  "monomythKey": false,
+  "packedAttacks": false,
+  "hasStats": true
  },
  "mapSecWide": false,
  "pokedex": {
@@ -143,14 +152,25 @@
   "probeSpecies": 1,
   "entryCategoryLen": 12,
   "entryCategoryPtr": false,
-  "baseStats": "VANILLA_BASE_STATS",
+  "baseStats": {
+   "stride": 28,
+   "genderOff": 16,
+   "eggGroupsOff": 20,
+   "abilitiesOff": 22,
+   "abilityU16": false,
+   "statsU16": false,
+   "typesOff": 6,
+   "catchRateOff": 8,
+   "eggGroupsPacked": false
+  },
   "entryHeightOff": 12,
   "entryDescOff": 16,
   "categorySeparator": " ",
   "decimalPoint": ",",
   "unitSpace": true,
   "evoLayout": {
-   "kotlin": "EvoLayout(EvoScheme.CFRU, table = 0x097AC008L, perMon = 16)"
+   "table": 159039496,
+   "perMon": 16
   },
   "levelUpLearnsets": 0,
   "tmhmLearnsets": 0,
@@ -179,19 +199,13 @@
   "learnsetCfru": true,
   "learnsetPairs": false,
   "altTrainers": [],
-  "flagBanks": {
-   "kotlin": "emptyList()"
-  },
-  "varBanks": {
-   "kotlin": "emptyList()"
-  },
+  "flagBanks": [],
+  "varBanks": [],
   "mapGroups": 137701032,
   "mapGroupsXor": 0,
   "mapSecWide": false,
   "trainerHardPartyOff": -1,
-  "wildSetVars": {
-   "kotlin": "emptyMap()"
-  },
+  "wildSetVars": {},
   "trainerIdVar": false,
   "learnsetStride": 4
  },
@@ -231,8 +245,26 @@
  "shinyBelow": 0,
  "monPalettes": 136540940,
  "pokemonStoragePtr": 50352144,
- "pcStorage": "GS_CHRONICLES_PC_STORAGE",
+ "pcStorage": {
+  "boxes": 25,
+  "perBox": 30,
+  "recordSize": 58,
+  "format": "CFRU",
+  "direct": false,
+  "cfru": {
+   "storage": 33723156,
+   "extraBoxes": [
+    33803076,
+    33804816,
+    33806556,
+    33715252,
+    33716992,
+    33703480
+   ],
+   "movesTable": 164695011,
+   "expTables": 164706388
+  }
+ },
  "monIconPacked": false,
- "inBattleAddr": 50345257,
- "// BOXES: Unbound's CFRU boxes (the game's SendMonToPC headless into boxes 1, 20, 23 and 25: `gs_chronicles_boxes`).\n    pokemonStoragePtr": 50352144
+ "inBattleAddr": 50345257
 }

@@ -30,9 +30,7 @@
  "extraItemFirst": 0,
  "extraItemCount": 0,
  "extraItemStride": 8,
- "monStride": {
-  "ref": "MON_STRUCT_SIZE"
- },
+ "monStride": 100,
  "hubNameOff": -1,
  "speciesMask": 65535,
  "moveMask": 65535,
@@ -49,42 +47,54 @@
  "playerGenderOff": 8,
  "moneyOff": 1168,
  "battleMonLayout": {
-  "species": 0,
+  "speciesMask": 65535,
+  "ability": 32,
+  "abilityU16": true,
   "item": 48,
-  "trainerId": 48,
-  "level": 44,
-  "ppBonuses": 81,
-  "friendship": 82,
+  "species": 0,
+  "stats": 2,
+  "statStages": 24,
+  "personality": -1,
+  "otId": -1,
+  "size": 96,
   "moves": 12,
-  "pp": 37,
-  "hp": 42,
-  "maxHp": 46,
-  "status1": 80,
-  "status2": 77,
-  "abilityNum": 72,
   "type1": 34,
   "type2": 35,
-  "abilityU16": true,
-  "size": 96,
-  "ability": 32
+  "pp": 37,
+  "hp": 42,
+  "level": 44,
+  "maxHp": 46,
+  "status1": 80
  },
  "partyMonLayout": {
-  "species": 0,
-  "personality": 4,
-  "otId": 8,
-  "nickname": 12,
-  "language": 22,
-  "miscFlags": 23,
-  "otName": 24,
-  "markings": 31,
-  "checksum": 28,
-  "dataOff": 32,
   "size": 100,
-  "level": 84,
   "status": 80,
-  "currentHp": 86,
+  "level": 84,
+  "hp": 86,
   "maxHp": 88,
-  "mail": 0
+  "flags": 19,
+  "plainSpeciesMask": 65535,
+  "plainItemMask": 65535,
+  "plainBox": 32,
+  "plainExp": false,
+  "hpBits": 16,
+  "statusShift": 0,
+  "statusMask": 4294967295,
+  "eggInIvWord": false,
+  "eggMask": 4,
+  "shinyBelow": 0,
+  "shinyModifier": 0,
+  "nicknameLen": 10,
+  "language": 18,
+  "nicknameOff": 8,
+  "rowe": false,
+  "eliteRedux": false,
+  "natureModifier": true,
+  "shinyBits": -1,
+  "shinyBitsMask": 0,
+  "monomythKey": false,
+  "packedAttacks": false,
+  "hasStats": true
  },
  "mapSecWide": false,
  "pokedex": {
@@ -143,15 +153,23 @@
   "probeSpecies": 1,
   "entryCategoryLen": 12,
   "entryCategoryPtr": false,
-  "baseStats": "VANILLA_BASE_STATS",
+  "baseStats": {
+   "stride": 28,
+   "genderOff": 16,
+   "eggGroupsOff": 20,
+   "abilitiesOff": 22,
+   "abilityU16": false,
+   "statsU16": false,
+   "typesOff": 6,
+   "catchRateOff": 8,
+   "eggGroupsPacked": false
+  },
   "entryHeightOff": 12,
   "entryDescOff": 16,
   "categorySeparator": " ",
   "decimalPoint": ",",
   "unitSpace": true,
-  "evoLayout": {
-   "kotlin": "EvoLayout(EvoScheme.EXPANSION_LAZARUS)"
-  },
+  "evoLayout": {},
   "levelUpLearnsets": 0,
   "tmhmLearnsets": 0,
   "tmhmMoves": 0
@@ -187,23 +205,22 @@
   "learnsetPairs": false,
   "altTrainers": [],
   "wildLayout": {
-   "kotlin": "WildLayout(stride = 24, fishing = 4)"
+   "stride": 24,
+   "fishing": 4
   },
-  "flagBanks": {
-   "kotlin": "emptyList()"
-  },
-  "varBanks": {
-   "kotlin": "emptyList()"
-  },
+  "flagBanks": [],
+  "varBanks": [],
   "mapGroups": 150663320,
   "mapGroupsXor": 0,
   "mapSecWide": false,
   "trainerHardPartyOff": -1,
   "wildSetVars": {
-   "kotlin": "mapOf((24 shl 8 or 106) to 0x403E)"
+   "6250": 16446
   },
   "nightWild": {
-   "kotlin": "NightWild(hourAddr = 0x030039AAL, skipGroup = 24, skipNum = 106)"
+   "hourAddr": 50346410,
+   "skipGroup": 24,
+   "skipNum": 106
   },
   "trainerIdVar": false,
   "learnsetStride": 4
@@ -263,21 +280,16 @@
   "caughtOnly": true,
   "regionalStrayBit": true,
   "allRegionalDrop": 0,
-  "drawnStarFlags": {
-   "kotlin": "listOf(0x29, 0x4A6)"
-  },
+  "drawnStarFlags": [
+   41,
+   1190
+  ],
   "flagBytes": 300,
-  "allRegionalSkip": {
-   "kotlin": "emptySet()"
-  },
-  "frontierRecordOffs": {
-   "kotlin": "emptyList()"
-  },
+  "allRegionalSkip": [],
+  "frontierRecordOffs": [],
   "achievementBitsOff": -1,
   "achievementMagicOff": -1,
-  "achievementIds": {
-   "kotlin": "IntArray(0)"
-  },
+  "achievementIds": [],
   "achievementsNeeded": 80,
   "nationalFlagOnly": false,
   "linkLines": true,
@@ -297,15 +309,12 @@
  "pokemonStoragePtr": 0,
  "pcStorage": {
   "boxes": 14,
-  "perBox": 30,
   "recordSize": 80,
   "format": "ENCRYPTED",
-  "direct": false
+  "cfru": null,
+  "direct": false,
+  "perBox": 30
  },
  "monIconPacked": false,
- "inBattleAddr": 50338033,
- "a\n    // written move cell + A spends that move's PP (EXPANSION_BATTLE_MON's pp +0x25).\n    actionCursor": 33556540,
- "// gSpeciesInfo[0].iconSprite\n    monIconStride": 212,
- "// gSpeciesInfo[0].iconPalIndex\n    monPalIdxStride": 212,
- "// gItemsInfo[0].iconPic\n    itemIconStride": 80
+ "inBattleAddr": 50338033
 }

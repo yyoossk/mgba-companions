@@ -1,0 +1,13 @@
+NOTICE
+
+Based on PokeDaisy by Lidor Itzhari - https://github.com/lidor30/pokedaisy
+
+The data files under daisy/ in this repository were extracted and converted
+from the PokeDaisy project, which is licensed under the GNU General Public
+License v3 (GPLv3) with an additional term under GPLv3 section 7(b)
+requiring the attribution above to be preserved in this NOTICE file, in
+the README or equivalent documentation, and in the About screen /
+Appropriate Legal Notices of any work based on it.
+
+The profile data under gbads/ was transcribed from the GBA DS project
+(GPLv3, https://github.com/kyannon/gba-ds).

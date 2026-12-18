@@ -8,7 +8,11 @@
     "owned": 54006,
     "seen": 54025,
     "dexCount": 151,
-    "flagBytes": 19
+    "flagBytes": 19,
+    "baseStats": [
+     14,
+     17374
+    ]
    },
    "playTime": 55877,
    "language": "E",
@@ -236,7 +240,11 @@
     "owned": 54011,
     "seen": 54030,
     "dexCount": 151,
-    "flagBytes": 19
+    "flagBytes": 19,
+    "baseStats": [
+     14,
+     17374
+    ]
    },
    "playTime": 55877,
    "language": "D",
@@ -464,7 +472,11 @@
     "owned": 54011,
     "seen": 54030,
     "dexCount": 151,
-    "flagBytes": 19
+    "flagBytes": 19,
+    "baseStats": [
+     14,
+     17374
+    ]
    },
    "playTime": 55877,
    "language": "F",
@@ -692,7 +704,11 @@
     "owned": 54011,
     "seen": 54030,
     "dexCount": 151,
-    "flagBytes": 19
+    "flagBytes": 19,
+    "baseStats": [
+     14,
+     17374
+    ]
    },
    "playTime": 55877,
    "language": "I",
@@ -920,7 +936,11 @@
     "owned": 54011,
     "seen": 54030,
     "dexCount": 151,
-    "flagBytes": 19
+    "flagBytes": 19,
+    "baseStats": [
+     14,
+     17374
+    ]
    },
    "playTime": 55877,
    "language": "S",
@@ -1148,7 +1168,11 @@
     "owned": 54006,
     "seen": 54025,
     "dexCount": 151,
-    "flagBytes": 19
+    "flagBytes": 19,
+    "baseStats": [
+     14,
+     17374
+    ]
    },
    "playTime": 55872,
    "language": "E",
@@ -1376,7 +1400,11 @@
     "owned": 54006,
     "seen": 54026,
     "dexCount": 151,
-    "flagBytes": 19
+    "flagBytes": 19,
+    "baseStats": [
+     14,
+     17374
+    ]
    },
    "playTime": 55873,
    "language": "E",
@@ -1604,7 +1632,11 @@
     "owned": 54006,
     "seen": 54025,
     "dexCount": 151,
-    "flagBytes": 19
+    "flagBytes": 19,
+    "baseStats": [
+     14,
+     17374
+    ]
    },
    "playTime": 55873,
    "language": "E",
@@ -1832,7 +1864,11 @@
     "owned": 54006,
     "seen": 54026,
     "dexCount": 151,
-    "flagBytes": 19
+    "flagBytes": 19,
+    "baseStats": [
+     14,
+     17374
+    ]
    },
    "playTime": 55873,
    "language": "E",
@@ -2060,7 +2096,11 @@
     "owned": 54012,
     "seen": 54031,
     "dexCount": 151,
-    "flagBytes": 19
+    "flagBytes": 19,
+    "baseStats": [
+     14,
+     17374
+    ]
    },
    "playTime": 55878,
    "language": "D",
@@ -2288,7 +2328,11 @@
     "owned": 54006,
     "seen": 54025,
     "dexCount": 151,
-    "flagBytes": 19
+    "flagBytes": 19,
+    "baseStats": [
+     14,
+     17374
+    ]
    },
    "playTime": 55878,
    "language": "D",
@@ -2516,7 +2560,11 @@
     "owned": 119551,
     "seen": 119570,
     "dexCount": 151,
-    "flagBytes": 19
+    "flagBytes": 19,
+    "baseStats": [
+     44,
+     25669
+    ]
    },
    "playTime": 121417,
    "language": "E",
@@ -2745,7 +2793,11 @@
     "owned": 54006,
     "seen": 54025,
     "dexCount": 151,
-    "flagBytes": 19
+    "flagBytes": 19,
+    "baseStats": [
+     14,
+     17374
+    ]
    },
    "playTime": 121417,
    "language": "E",
@@ -2974,7 +3026,11 @@
     "owned": 54006,
     "seen": 54025,
     "dexCount": 151,
-    "flagBytes": 19
+    "flagBytes": 19,
+    "baseStats": [
+     59,
+     21106
+    ]
    },
    "playTime": 55872,
    "language": "E",
@@ -3202,7 +3258,11 @@
     "owned": 54416,
     "seen": 54017,
     "dexCount": 252,
-    "flagBytes": 29
+    "flagBytes": 29,
+    "baseStats": [
+     63,
+     17206
+    ]
    },
    "playTime": 55873,
    "language": "E",
@@ -3494,7 +3554,11 @@
     "owned": 54006,
     "seen": 54025,
     "dexCount": 151,
-    "flagBytes": 19
+    "flagBytes": 19,
+    "baseStats": [
+     14,
+     17374
+    ]
    },
    "playTime": 55873,
    "language": "E",
@@ -3786,7 +3850,11 @@
     "owned": 54006,
     "seen": 54025,
     "dexCount": 151,
-    "flagBytes": 19
+    "flagBytes": 19,
+    "baseStats": [
+     14,
+     17374
+    ]
    },
    "playTime": 55872,
    "language": "E",

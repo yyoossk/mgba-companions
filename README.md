@@ -1,6 +1,6 @@
 # mGBA Companions
 
-External data files for the two second-screen companion features of the mGBA-for-Android app.
+External data files for the three second-screen companion features of the mGBA-for-Android app.
 
 Both features are shown on the lower screen of dual-screen devices while a game is playing.
 
@@ -21,6 +21,7 @@ The GBA DS-type profiles here are the one exception in origin: they were extract
 - `gbads/` — GBA DS-type data: per-game map-capture profiles (JSON), split by region (`US/`, `JP/`, `EU/`), with `gbads/index.json` as the catalog.
 - `gbduo/` — GBADuo-type data: per-game companion packs, split by region (`US/`, `JP/`, `EU/`), with `gbduo/index.json` as the catalog.
 - `gbduo/template/` — a fill-in template pack that documents the pack format by example.
+- `daisy/` — PokeDaisy-type data: per-game memory-layout data (JSON) for the read-only party / battle / map / guide / dex / bag / boxes / trainer-card display, with `daisy/index.json` as the catalog. This data was extracted from the PokeDaisy project under its license (GPLv3 with an additional attribution term); see the PokeDaisy-type section below and the `NOTICE` file.
 
 ## GBA DS-type: how it works
 
@@ -189,11 +190,39 @@ Units: `px`, `%`, `em`, `rem`, `vw`, `vh`, `vmin`, `vmax`, plus `calc()`, `min()
 
 Unsupported constructs (`@keyframes`, `filter`, radial gradients, sibling combinators, attribute selectors) are skipped with a warning in the log.
 
+## PokeDaisy-type: how it works
+
+For the Pokémon games listed in `daisy/index.json`, the app reads the running game's memory directly (about once a second) and shows a read-only, game-style display on the lower screen: PARTY (stats, moves, IVs/EVs), BATTLE (opens by itself during a battle, with type effectiveness and the opponent's whole party), MAP (current map and position), GUIDE (wild encounters of the current area for Generation 3; a progress summary for Generations 1 and 2), DEX (caught / seen), BAG, BOXES, and the trainer CARD.
+
+Which screens a game gets is recorded per game in `daisy/index.json` (`screens`).
+
+The app never writes to the game for this feature.
+
+Games are identified exactly as the original identifies them: GB/GBC games by whole-ROM SHA-1; GBA retail games by game code plus the revision byte at ROM offset 0xBC; GBA hacks by exact SHA-1.
+
+## PokeDaisy-type: data format
+
+- `daisy/index.json` — the catalog: one entry per game (`id`, `title`, `system`, `gen`, `config`, `sha1s`, optional `codes`, `screens`, `names`, optional `retailVariant` / `retailEn`), plus `shinyRetailSha1s` and the attribution string.
+- `daisy/gen3/<config>.json` — Generation 3 memory layouts (save-block pointers, party / battle / PC-storage layouts, bag variants, guide tables, trainer card), converted from the original's TOML game data.
+- `daisy/gen1.json` / `daisy/gen2.json` — Generation 1 / 2 memory layouts and Pokédex tables, converted from the original's reader data.
+- `daisy/names/<table>.json` — per-game name tables (species, items, moves with type and power, map sections).
+- `daisy/exp.json` — growth-rate assignments and the six experience tables.
+
+## PokeDaisy-type: license and attribution
+
+Based on PokeDaisy by Lidor Itzhari - https://github.com/lidor30/pokedaisy
+
+PokeDaisy is licensed under the GNU General Public License v3, with an additional term under GPLv3 section 7(b) requiring that attribution to be preserved in the NOTICE file, in the documentation, and in the app's legal notices.
+
+The data under `daisy/` was extracted and converted from PokeDaisy's game data under that license.
+
+The original project does not distribute these data files separately (it is a standalone app), so there is no upstream file source to prefer; this repository is the distribution point for the converted data, under the same license terms.
+
 ## Japanese / 日本語
 
 # mGBA コンパニオン
 
-mGBA-for-Android アプリの、2 つの下画面コンパニオン機能のための外部データファイルです。
+mGBA-for-Android アプリの、3 つの下画面コンパニオン機能のための外部データファイルです。
 
 どちらの機能も、ゲームのプレイ中に 2 画面端末の下画面へ表示します。
 
@@ -214,6 +243,7 @@ GBA DS 型のプロファイルは例外で、原本（GPLv3）から抽出・�
 - `gbads/` — GBA DS 型のデータ：ゲームごとのマップ取り込みプロファイル（JSON）。地域別（`US/`、`JP/`、`EU/`）に分け、`gbads/index.json` が目録です。
 - `gbduo/` — GBADuo 型のデータ：ゲームごとのコンパニオンパック。地域別（`US/`、`JP/`、`EU/`）に分け、`gbduo/index.json` が目録です。
 - `gbduo/template/` — パック形式を例で示す、記入用テンプレートパックです。
+- `daisy/` — PokeDaisy 型のデータ：読み取り専用の手持ち／バトル／マップ／ガイド／図鑑／バッグ／ボックス／トレーナーカード表示のための、ゲームごとのメモリレイアウトデータ（JSON）。`daisy/index.json` が目録です。このデータは PokeDaisy プロジェクトから、そのライセンス（GPLv3 と帰属表示の追加条項）のもとで抽出したものです。下記の PokeDaisy 型の節と `NOTICE` ファイルをご覧ください。
 
 ## GBA DS 型：仕組み
 
@@ -383,3 +413,31 @@ GBADuo 用に公開されているパックは公式リポジトリ（https://gi
 `@media`（幅、高さ、向き、アスペクト比。範囲構文と入れ子を含む）と `@font-face` に対応します。
 
 対応しない構文（`@keyframes`、`filter`、放射グラデーション、兄弟セレクタ、属性セレクタ）は、ログに警告を残して読み飛ばします。
+
+## PokeDaisy 型：仕組み
+
+`daisy/index.json` に載っているポケモンのゲームでは、アプリが動いているゲームのメモリを直接読み（約 1 秒ごと）、読み取り専用のゲーム風表示を下画面に出します：手持ち（能力・技・個体値・努力値）、バトル（バトル中に自動で開く。相性と相手の全手持ち）、マップ（今のマップと位置）、ガイド（第 3 世代は今いる場所の野生の出現、第 1・第 2 世代は進行状況のまとめ）、図鑑（捕まえた数・見た数）、バッグ、ボックス、トレーナーカードです。
+
+どの画面がそのゲームに出るかは、`daisy/index.json` のゲームごとの `screens` に記録されています。
+
+この機能でアプリがゲームへ書き込むことはありません。
+
+ゲームの識別は原本と全く同じです：GB・GBC は ROM 全体の SHA-1、GBA の通常版はゲームコードと ROM オフセット 0xBC のリビジョンバイト、GBA のハックロムは SHA-1 の完全一致です。
+
+## PokeDaisy 型：データ形式
+
+- `daisy/index.json` — 目録：ゲームごとの項目（`id`、`title`、`system`、`gen`、`config`、`sha1s`、任意の `codes`、`screens`、`names`、任意の `retailVariant`／`retailEn`）と、`shinyRetailSha1s`、帰属表示の文字列。
+- `daisy/gen3/<config>.json` — 第 3 世代のメモリレイアウト（セーブブロックのポインタ、手持ち／バトル／PC ストレージのレイアウト、バッグの方式、ガイドの表、トレーナーカード）。原本の TOML ゲームデータから変換したものです。
+- `daisy/gen1.json`／`daisy/gen2.json` — 第 1・第 2 世代のメモリレイアウトと図鑑の表。原本のリーダーのデータから変換したものです。
+- `daisy/names/<table>.json` — ゲームごとの名前の表（ポケモン、道具、技とそのタイプ・威力、マップの区分）。
+- `daisy/exp.json` — 成長タイプの割り当てと、6 種類の経験値表。
+
+## PokeDaisy 型：ライセンスと帰属表示
+
+Based on PokeDaisy by Lidor Itzhari - https://github.com/lidor30/pokedaisy
+
+PokeDaisy は GNU General Public License v3 でライセンスされ、GPLv3 第 7 条 (b) に基づく追加条項として、上記の帰属表示を NOTICE ファイル、説明文書、アプリの法的表示に残すことが求められています。
+
+`daisy/` 以下のデータは、そのライセンスのもとで PokeDaisy のゲームデータから抽出・変換したものです。
+
+原本プロジェクトはこのデータファイルを単独では配布していない（単体のアプリです）ため、優先すべき本家のファイル取得元はありません。このリポジトリが、変換済みデータの配布場所であり、同じライセンス条件のもとで配布します。
