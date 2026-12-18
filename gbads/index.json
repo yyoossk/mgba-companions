@@ -2,13 +2,6 @@
  "format": 1,
  "profiles": [
   {
-   "file": "US/capture-test.json",
-   "title": "Capture test",
-   "codes": [
-    "BPEE"
-   ]
-  },
-  {
    "file": "US/pokemon-firered-leafgreen-preliminary.json",
    "title": "Pokemon FireRed / LeafGreen (preliminary)",
    "codes": [
