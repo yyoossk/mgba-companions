@@ -1,0 +1,13 @@
+{
+ "code": "BKZI",
+ "format": 2,
+ "memShift": 0,
+ "patch": {
+  "live.1.addr": "0x203F4DC"
+ },
+ "patchNoShift": [
+  "live.1.addr"
+ ],
+ "title": "Banjo-Kazooie: Grunty's Revenge",
+ "variantOf": "../US/banjo-kazooie-gruntys-revenge.json"
+}

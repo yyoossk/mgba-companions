@@ -1,0 +1,63 @@
+{
+ "altHere": {
+  "@fn": "r6s_alt_here"
+ },
+ "codes": [
+  "AR6E"
+ ],
+ "compose": {
+  "@fn": "r6s_compose"
+ },
+ "crop": {
+  "h": 160,
+  "w": 240,
+  "x": 0,
+  "y": 0
+ },
+ "format": 2,
+ "interval": 120,
+ "live": [
+  {
+   "addr": "0xF0000112",
+   "mask": "0xFF",
+   "size": 4,
+   "value": "0x1"
+  }
+ ],
+ "logo": {
+  "mask": "logoMaskAR6",
+  "steps": [
+   {
+    "frames": 500,
+    "keys": []
+   }
+  ]
+ },
+ "menu": [
+  {
+   "addr": "0xF0000113",
+   "mask": "0xFF",
+   "size": 4,
+   "value": "0x1"
+  }
+ ],
+ "onPress": true,
+ "room": [
+  {
+   "addr": "0xF0000114",
+   "mask": "0xFF",
+   "size": 4,
+   "value": "0x0"
+  }
+ ],
+ "title": "Tom Clancy's Rainbow Six: Rogue Spear",
+ "variants": [
+  {
+   "code": "AR6P",
+   "memShift": 0
+  }
+ ],
+ "virt": {
+  "@fn": "r6s_virt"
+ }
+}

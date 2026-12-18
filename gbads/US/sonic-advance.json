@@ -1,0 +1,128 @@
+{
+ "codes": [
+  "ASOE",
+  "ASOP",
+  "ASOJ"
+ ],
+ "format": 2,
+ "hud": {
+  "card": {
+   "objs": [
+    {
+     "palMask": 32768,
+     "prio": -1,
+     "tileMax": 1023,
+     "tileMin": 0,
+     "x0": -64,
+     "x1": 255,
+     "y0": -64,
+     "y1": 175
+    },
+    {
+     "palMask": 64,
+     "prio": -1,
+     "tileMax": 1023,
+     "tileMin": 400,
+     "x0": -64,
+     "x1": 255,
+     "y0": 110,
+     "y1": 175
+    }
+   ],
+   "pal": 15,
+   "side": [
+    20,
+    0,
+    51,
+    125
+   ],
+   "tile": 64,
+   "y0": 128,
+   "y1": 143
+  },
+  "moves": [
+   {
+    "how": "R",
+    "vhow": "T",
+    "x": 236,
+    "x0": -16,
+    "x1": 110,
+    "y": 4,
+    "y0": -16,
+    "y1": 40
+   },
+   {
+    "how": "R",
+    "vhow": "T",
+    "x": 236,
+    "x0": -16,
+    "x1": 48,
+    "y": 32,
+    "y0": 130,
+    "y1": 159
+   }
+  ],
+  "objs": [
+   {
+    "palMask": 64,
+    "prio": -1,
+    "tileMax": 127,
+    "tileMin": 64,
+    "x0": -16,
+    "x1": 110,
+    "y0": -16,
+    "y1": 26
+   },
+   {
+    "palMask": 65,
+    "prio": -1,
+    "tileMax": 127,
+    "tileMin": 64,
+    "x0": -16,
+    "x1": 48,
+    "y0": 130,
+    "y1": 159
+   }
+  ],
+  "on": [
+   {
+    "addr": "0x4000000",
+    "mask": "0xE07",
+    "size": 2,
+    "value": "0xE00"
+   }
+  ]
+ },
+ "logo": {
+  "layer": 2,
+  "maxY": 120,
+  "steps": [
+   {
+    "frames": 60,
+    "keys": []
+   },
+   {
+    "frames": 4,
+    "keys": [
+     "A"
+    ]
+   },
+   {
+    "frames": 900,
+    "keys": []
+   },
+   {
+    "frames": 4,
+    "keys": [
+     "START"
+    ]
+   },
+   {
+    "frames": 90,
+    "keys": []
+   }
+  ]
+ },
+ "logoOnly": true,
+ "title": "Sonic Advance"
+}

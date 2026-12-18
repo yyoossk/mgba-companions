@@ -1,0 +1,23 @@
+{
+ "code": "AZWP",
+ "format": 2,
+ "memShift": 0,
+ "patch": {
+  "logo.steps": [
+   {
+    "frames": 60,
+    "keys": []
+   },
+   {
+    "frames": 4,
+    "keys": [
+     "A"
+    ]
+   }
+  ]
+ },
+ "patchNoShift": [],
+ "patchRaw": "wwi_eur",
+ "title": "WarioWare, Inc.: Mega Microgame$!",
+ "variantOf": "../US/warioware-inc-mega-microgame.json"
+}

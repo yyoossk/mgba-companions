@@ -1,0 +1,64 @@
+{
+ "codes": [
+  "BRLE"
+ ],
+ "composePages": {
+  "@fn": "rs_compose"
+ },
+ "crop": {
+  "h": 160,
+  "w": 240,
+  "x": 0,
+  "y": 0
+ },
+ "format": 2,
+ "live": [
+  {
+   "addr": "0xF00000A0",
+   "mask": "0xFF",
+   "size": 4,
+   "value": "RS_FIELD"
+  },
+  {
+   "addr": "0xF00000A2",
+   "mask": "0xFF",
+   "size": 4,
+   "value": "0x0"
+  }
+ ],
+ "logo": {
+  "mask": "logoMaskRS",
+  "rev": 1,
+  "wait": 400
+ },
+ "logoIf": [
+  {
+   "addr": "0xF00000A0",
+   "mask": "0xFF",
+   "size": 4,
+   "value": "RS_IDLE"
+  }
+ ],
+ "menu": [
+  {
+   "addr": "0xF00000A0",
+   "mask": "0xFF",
+   "size": 4,
+   "value": "RS_OUT"
+  }
+ ],
+ "pages": true,
+ "room": [
+  {
+   "addr": "0xF00000A1",
+   "mask": "0x0",
+   "size": 4,
+   "value": "0x0"
+  }
+ ],
+ "stillPick": "STILL_FIRST",
+ "title": "Rebelstar: Tactical Command",
+ "virt": {
+  "@fn": "rs_virt"
+ }
+}

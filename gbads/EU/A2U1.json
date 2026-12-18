@@ -1,0 +1,54 @@
+{
+ "code": "A2U1",
+ "format": 2,
+ "memShift": 0,
+ "patch": {
+  "altHere": {
+   "@fn": "m1_alt_here"
+  },
+  "composePages": {
+   "@fn": "m1_compose"
+  },
+  "crop_h": 160,
+  "crop_w": 240,
+  "live.0": [
+   4026532064,
+   255,
+   0,
+   4
+  ],
+  "logo": {},
+  "logoFor": null,
+  "logoOnly": false,
+  "menu.0": [
+   4026532064,
+   255,
+   1,
+   4
+  ],
+  "nLogoFor": 0,
+  "onPress": true,
+  "pages": true,
+  "pick": null,
+  "room.0": [
+   50333688,
+   255,
+   0,
+   1
+  ],
+  "room.1": [
+   50333592,
+   255,
+   0,
+   1
+  ],
+  "stillPick": "STILL_FIRST",
+  "title": "MOTHER 1+2: MOTHER",
+  "virt": {
+   "@fn": "m1_virt"
+  }
+ },
+ "patchNoShift": [],
+ "title": "MOTHER 1+2",
+ "variantOf": "../JP/mother-1-2.json"
+}

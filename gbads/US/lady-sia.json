@@ -1,1 +1,519 @@
-{"bgColor":"0x000000","codes":["ALDE"],"crop":{"h":160,"w":240,"x":0,"y":0},"format":1,"live":[{"addr":"0x03000B50","alt":"0x33","mask":"0xFF","range":true,"size":1,"value":"0x10"},{"addr":"0x03001545","mask":"0xFF","size":1,"value":"0x03"}],"maxDiff":700,"mem":[{"addr":"0x03001545","mask":"0xFF","size":1,"value":"0x05"}],"minForeground":2000,"note":"The captured screen is the pause screen. In the original, the title/menu detection uses a computed (virtual) probe that cannot be expressed as a plain memory probe, so this file has no menu list; the capture is forgotten when the live probes stop matching. The original also hides the HUD sprites on the game screen; that is not part of this data file.","open":[{"frames":3,"keys":["START"]}],"openWithin":45,"probes":[{"rgb":"0x000000","x":61,"y":128},{"rgb":"0x000000","x":42,"y":143},{"rgb":"0x000000","x":62,"y":157},{"rgb":"0x000000","x":84,"y":154},{"rgb":"0x000000","x":60,"y":42},{"rgb":"0x000000","x":120,"y":42},{"rgb":"0x000000","x":180,"y":42},{"rgb":"0x000000","x":120,"y":118}],"settleMax":60,"stableFrames":2,"title":"Lady Sia","tolerance":8,"variants":[{"code":"ALDP","memShift":0}]}
+{
+ "bgColor": "0x0",
+ "captureKeep": [
+  {
+   "palMask": 0,
+   "prio": -1,
+   "shapes": {
+    "@call": "LS_SHAPE",
+    "args": [
+     1,
+     2
+    ]
+   },
+   "tagged": 0,
+   "tileMax": 1023,
+   "tileMin": 0,
+   "x0": -10,
+   "x1": 220,
+   "y0": 95,
+   "y1": 99
+  },
+  {
+   "palMask": 0,
+   "prio": -1,
+   "shapes": {
+    "@call": "LS_SHAPE",
+    "args": [
+     0,
+     3
+    ]
+   },
+   "tagged": 0,
+   "tileMax": 1023,
+   "tileMin": 0,
+   "x0": 0,
+   "x1": 192,
+   "y0": 48,
+   "y1": 48
+  },
+  {
+   "palMask": 0,
+   "prio": -1,
+   "shapes": {
+    "@call": "LS_SHAPE",
+    "args": [
+     0,
+     2
+    ]
+   },
+   "tagged": 0,
+   "tileMax": 1023,
+   "tileMin": 0,
+   "x0": 2,
+   "x1": 2,
+   "y0": 7,
+   "y1": 7
+  },
+  {
+   "palMask": 0,
+   "prio": -1,
+   "shapes": {
+    "@call": "LS_SHAPE",
+    "args": [
+     0,
+     2
+    ]
+   },
+   "tagged": 0,
+   "tileMax": 1023,
+   "tileMin": 0,
+   "x0": 94,
+   "x1": 94,
+   "y0": 3,
+   "y1": 3
+  },
+  {
+   "palMask": 0,
+   "prio": -1,
+   "shapes": {
+    "@call": "LS_SHAPE",
+    "args": [
+     0,
+     2
+    ]
+   },
+   "tagged": 0,
+   "tileMax": 1023,
+   "tileMin": 0,
+   "x0": 193,
+   "x1": 193,
+   "y0": 1,
+   "y1": 1
+  },
+  {
+   "palMask": 0,
+   "prio": -1,
+   "shapes": {
+    "@call": "LS_SHAPE",
+    "args": [
+     2,
+     0
+    ]
+   },
+   "tagged": 0,
+   "tileMax": 1023,
+   "tileMin": 0,
+   "x0": 31,
+   "x1": 232,
+   "y0": 10,
+   "y1": 10
+  },
+  {
+   "palMask": 0,
+   "prio": -1,
+   "shapes": {
+    "@call": "LS_SHAPE",
+    "args": [
+     0,
+     2
+    ]
+   },
+   "tagged": 0,
+   "tileMax": 1023,
+   "tileMin": 0,
+   "x0": 38,
+   "x1": 44,
+   "y0": 124,
+   "y1": 129
+  },
+  {
+   "palMask": 0,
+   "prio": -1,
+   "shapes": {
+    "@expr": "(('call', 'LS_SHAPE', [2, 2]) | ('call', 'LS_SHAPE', [2, 1]))"
+   },
+   "tagged": 0,
+   "tileMax": 1023,
+   "tileMin": 0,
+   "x0": 68,
+   "x1": 77,
+   "y0": 125,
+   "y1": 132
+  },
+  {
+   "palMask": 0,
+   "prio": -1,
+   "shapes": {
+    "@call": "LS_SHAPE",
+    "args": [
+     1,
+     1
+    ]
+   },
+   "tagged": 0,
+   "tileMax": 1023,
+   "tileMin": 0,
+   "x0": 51,
+   "x1": 53,
+   "y0": 152,
+   "y1": 154
+  },
+  {
+   "palMask": 0,
+   "prio": -1,
+   "shapes": {
+    "@expr": "(('call', 'LS_SHAPE', [0, 1]) | ('call', 'LS_SHAPE', [2, 0]))"
+   },
+   "tagged": 0,
+   "tileMax": 1023,
+   "tileMin": 0,
+   "x0": 164,
+   "x1": 171,
+   "y0": 130,
+   "y1": 133
+  },
+  {
+   "palMask": 0,
+   "prio": -1,
+   "shapes": {
+    "@expr": "(('call', 'LS_SHAPE', [1, 0]) | ('call', 'LS_SHAPE', [0, 1]))"
+   },
+   "tagged": 0,
+   "tileMax": 1023,
+   "tileMin": 0,
+   "x0": 167,
+   "x1": 170,
+   "y0": 143,
+   "y1": 146
+  }
+ ],
+ "codes": [
+  "ALDE"
+ ],
+ "crop": {
+  "h": 160,
+  "w": 240,
+  "x": 0,
+  "y": 0
+ },
+ "format": 2,
+ "glyphs": [
+  {
+   "h": 49,
+   "n": -1,
+   "rgb": [
+    "0x0"
+   ],
+   "w": 240,
+   "x": 0,
+   "y": 67
+  }
+ ],
+ "hideGrouped": true,
+ "hideSprites": [
+  {
+   "palMask": 0,
+   "prio": -1,
+   "shapes": {
+    "@call": "LS_SHAPE",
+    "args": [
+     0,
+     2
+    ]
+   },
+   "tagged": 0,
+   "tileMax": 1023,
+   "tileMin": 0,
+   "x0": 2,
+   "x1": 2,
+   "y0": 7,
+   "y1": 7
+  },
+  {
+   "palMask": 0,
+   "prio": -1,
+   "shapes": {
+    "@call": "LS_SHAPE",
+    "args": [
+     2,
+     0
+    ]
+   },
+   "tagged": 0,
+   "tileMax": 1023,
+   "tileMin": 0,
+   "x0": 31,
+   "x1": 49,
+   "y0": 10,
+   "y1": 10
+  },
+  {
+   "palMask": 0,
+   "prio": -1,
+   "shapes": {
+    "@call": "LS_SHAPE",
+    "args": [
+     0,
+     2
+    ]
+   },
+   "tagged": 0,
+   "tileMax": 1023,
+   "tileMin": 0,
+   "x0": 94,
+   "x1": 94,
+   "y0": 3,
+   "y1": 3
+  },
+  {
+   "palMask": 0,
+   "prio": -1,
+   "shapes": {
+    "@call": "LS_SHAPE",
+    "args": [
+     2,
+     0
+    ]
+   },
+   "tagged": 0,
+   "tileMax": 1023,
+   "tileMin": 0,
+   "x0": 126,
+   "x1": 144,
+   "y0": 10,
+   "y1": 10
+  },
+  {
+   "palMask": 0,
+   "prio": -1,
+   "shapes": {
+    "@call": "LS_SHAPE",
+    "args": [
+     0,
+     2
+    ]
+   },
+   "tagged": 0,
+   "tileMax": 1023,
+   "tileMin": 0,
+   "x0": 193,
+   "x1": 193,
+   "y0": 1,
+   "y1": 1
+  },
+  {
+   "palMask": 0,
+   "prio": -1,
+   "shapes": {
+    "@call": "LS_SHAPE",
+    "args": [
+     2,
+     0
+    ]
+   },
+   "tagged": 0,
+   "tileMax": 1023,
+   "tileMin": 0,
+   "x0": 214,
+   "x1": 232,
+   "y0": 10,
+   "y1": 10
+  },
+  {
+   "palMask": 0,
+   "prio": -1,
+   "shapes": {
+    "@call": "LS_SHAPE",
+    "args": [
+     0,
+     2
+    ]
+   },
+   "tagged": 0,
+   "tileMax": 1023,
+   "tileMin": 0,
+   "x0": 38,
+   "x1": 44,
+   "y0": 124,
+   "y1": 129
+  },
+  {
+   "palMask": 0,
+   "prio": -1,
+   "shapes": {
+    "@expr": "(('call', 'LS_SHAPE', [2, 2]) | ('call', 'LS_SHAPE', [2, 1]))"
+   },
+   "tagged": 0,
+   "tileMax": 1023,
+   "tileMin": 0,
+   "x0": 68,
+   "x1": 77,
+   "y0": 125,
+   "y1": 132
+  },
+  {
+   "palMask": 0,
+   "prio": -1,
+   "shapes": {
+    "@call": "LS_SHAPE",
+    "args": [
+     1,
+     1
+    ]
+   },
+   "tagged": 0,
+   "tileMax": 1023,
+   "tileMin": 0,
+   "x0": 51,
+   "x1": 53,
+   "y0": 152,
+   "y1": 154
+  },
+  {
+   "palMask": 0,
+   "prio": -1,
+   "shapes": {
+    "@expr": "(('call', 'LS_SHAPE', [0, 1]) | ('call', 'LS_SHAPE', [2, 0]))"
+   },
+   "tagged": 0,
+   "tileMax": 1023,
+   "tileMin": 0,
+   "x0": 164,
+   "x1": 171,
+   "y0": 130,
+   "y1": 133
+  },
+  {
+   "palMask": 0,
+   "prio": -1,
+   "shapes": {
+    "@expr": "(('call', 'LS_SHAPE', [1, 0]) | ('call', 'LS_SHAPE', [0, 1]))"
+   },
+   "tagged": 0,
+   "tileMax": 1023,
+   "tileMin": 0,
+   "x0": 167,
+   "x1": 170,
+   "y0": 143,
+   "y1": 146
+  }
+ ],
+ "hideWhen": [
+  {
+   "addr": "0xF0000061",
+   "mask": "0x0",
+   "size": 1,
+   "value": "0x1"
+  }
+ ],
+ "live": [
+  {
+   "addr": "0x3000B50",
+   "alt": "0x33",
+   "hasAlt": true,
+   "mask": "0xFF",
+   "range": true,
+   "size": 1,
+   "value": "0x10"
+  },
+  {
+   "addr": "0x3001545",
+   "mask": "0xFF",
+   "size": 1,
+   "value": "0x3"
+  }
+ ],
+ "logo": {
+  "layers": 6,
+  "maxY": 106,
+  "steps": [
+   {
+    "frames": 990,
+    "keys": []
+   }
+  ]
+ },
+ "maxDiff": 700,
+ "mem": [
+  {
+   "addr": "0x3001545",
+   "mask": "0xFF",
+   "size": 1,
+   "value": "0x5"
+  }
+ ],
+ "menu": [
+  {
+   "addr": "0xF0000060",
+   "mask": "0x0",
+   "size": 1,
+   "value": "0x1"
+  }
+ ],
+ "minForeground": 2000,
+ "open": [
+  {
+   "frames": 3,
+   "keys": [
+    "START"
+   ]
+  }
+ ],
+ "openWithin": 45,
+ "probes": [
+  {
+   "rgb": "0x0",
+   "x": 61,
+   "y": 128
+  },
+  {
+   "rgb": "0x0",
+   "x": 42,
+   "y": 143
+  },
+  {
+   "rgb": "0x0",
+   "x": 62,
+   "y": 157
+  },
+  {
+   "rgb": "0x0",
+   "x": 84,
+   "y": 154
+  },
+  {
+   "rgb": "0x0",
+   "x": 60,
+   "y": 42
+  },
+  {
+   "rgb": "0x0",
+   "x": 120,
+   "y": 42
+  },
+  {
+   "rgb": "0x0",
+   "x": 180,
+   "y": 42
+  },
+  {
+   "rgb": "0x0",
+   "x": 120,
+   "y": 118
+  }
+ ],
+ "settleMax": 60,
+ "stableFrames": 2,
+ "title": "Lady Sia",
+ "tolerance": 8,
+ "variants": [
+  {
+   "code": "ALDP",
+   "memShift": 0
+  }
+ ],
+ "virt": {
+  "@fn": "ls_virt"
+ }
+}

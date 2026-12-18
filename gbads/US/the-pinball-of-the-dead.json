@@ -1,0 +1,186 @@
+{
+ "codes": [
+  "APDE",
+  "AZOJ"
+ ],
+ "format": 2,
+ "logo": {
+  "layer": 4,
+  "maxY": 160,
+  "steps": [
+   {
+    "frames": 650,
+    "keys": []
+   },
+   {
+    "frames": 4,
+    "keys": [
+     "START"
+    ]
+   },
+   {
+    "frames": 120,
+    "keys": []
+   }
+  ]
+ },
+ "logoOnly": true,
+ "tall": {
+  "hudBg": 12,
+  "hudRow": 144,
+  "live": {
+   "carry": {
+    "bannerAll": true,
+    "bannerTiles": [
+     2,
+     188
+    ],
+    "banners": true,
+    "cam": 33557334,
+    "hofs": [
+     33563472,
+     33563480
+    ],
+    "hudAltBg": 14,
+    "hudAltOn": [],
+    "keepDim": true,
+    "layout": [],
+    "objHi": 98304,
+    "objLo": 77856,
+    "patch": [
+     {
+      "addr": 134223940,
+      "v": 35272
+     },
+     {
+      "addr": 134223944,
+      "v": 17028
+     },
+     {
+      "addr": 134249672,
+      "v": 18288
+     },
+     {
+      "addr": 134225356,
+      "v": 55296
+     },
+     {
+      "addr": 134225358,
+      "v": 1536
+     },
+     {
+      "addr": 134225294,
+      "v": 18112
+     },
+     {
+      "addr": 134225296,
+      "v": 18112
+     }
+    ],
+    "pauseKeep": true,
+    "plain": [
+     {
+      "addr": "0x2002E99",
+      "mask": "0xFF",
+      "size": 1,
+      "value": "0x1"
+     },
+     {
+      "addr": "0x2000030",
+      "mask": "0xFF",
+      "size": 1,
+      "value": "0x0"
+     },
+     {
+      "addr": "0x400000A",
+      "mask": "0xFFFF",
+      "size": 2,
+      "value": "0x9C81"
+     }
+    ],
+    "qCount": 33580924,
+    "qDst": 4,
+    "qEntries": 33596448,
+    "qOverlay": true,
+    "qReload": 8192,
+    "qSize": 12,
+    "qSrc": 8,
+    "qStride": 16,
+    "refreshAfter": 30,
+    "restore": {
+     "baseAt": 33596440,
+     "rows": 60,
+     "size": 2048,
+     "slotOff": 2,
+     "slots": 21,
+     "stride": 2112
+    },
+    "ringBehind": true,
+    "ringHi": 57344,
+    "ringLo": 0,
+    "shakeAt": 33563477,
+    "shakeByte": true,
+    "vars": [
+     {
+      "addr": 33557332,
+      "n": 24
+     },
+     {
+      "addr": 33563474,
+      "n": 2
+     },
+     {
+      "addr": 33563482,
+      "n": 2
+     }
+    ],
+    "viewNoShake": true,
+    "waitHi": 134218500,
+    "waitLo": 134218488
+   },
+   "nop": [
+    134239910,
+    134239916,
+    134239950,
+    134239964
+   ],
+   "oam": 50336160,
+   "view": 33557334,
+   "viewBg": 1
+  },
+  "on": [
+   {
+    "addr": "0x400000A",
+    "alt": "0x9C08",
+    "hasAlt": true,
+    "mask": "0xFFFF",
+    "size": 2,
+    "value": "0x9C82"
+   },
+   {
+    "addr": "0x400000E",
+    "alt": "0x1F08",
+    "hasAlt": true,
+    "mask": "0xFFFF",
+    "size": 2,
+    "value": "0x1F01"
+   },
+   {
+    "addr": "0x200103E",
+    "mask": "0xFF",
+    "size": 1,
+    "value": "0x1"
+   }
+  ],
+  "onHold": 24,
+  "rows": 478
+ },
+ "title": "The Pinball of the Dead",
+ "variants": [
+  {
+   "code": "APDP",
+   "memShift": 0,
+   "patchFn": "potd_eur"
+  }
+ ]
+}

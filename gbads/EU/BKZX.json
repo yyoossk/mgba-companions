@@ -1,0 +1,29 @@
+{
+ "code": "BKZX",
+ "format": 2,
+ "memShift": 0,
+ "patch": {
+  "live.1.addr": "0x203F4DC",
+  "logo.steps": [
+   {
+    "frames": 1200,
+    "keys": []
+   },
+   {
+    "frames": 4,
+    "keys": [
+     "A"
+    ]
+   },
+   {
+    "frames": 150,
+    "keys": []
+   }
+  ]
+ },
+ "patchNoShift": [
+  "live.1.addr"
+ ],
+ "title": "Banjo-Kazooie: Grunty's Revenge",
+ "variantOf": "../US/banjo-kazooie-gruntys-revenge.json"
+}

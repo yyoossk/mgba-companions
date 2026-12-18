@@ -1,0 +1,95 @@
+{
+ "codes": [
+  "BG3E"
+ ],
+ "compose": {
+  "@fn": "bf_compose"
+ },
+ "crop": {
+  "h": 160,
+  "w": 240,
+  "x": 0,
+  "y": 0
+ },
+ "dimWhenUnavailable": true,
+ "format": 2,
+ "hud": {
+  "bgMask": 1,
+  "map": [
+   150,
+   0,
+   239,
+   55
+  ],
+  "mapAt": [
+   2,
+   120,
+   125
+  ],
+  "objs": [
+   {
+    "palMask": 0,
+    "prio": -1,
+    "shapes": 1,
+    "tagged": 0,
+    "tileMax": 1023,
+    "tileMin": 0,
+    "x0": 150,
+    "x1": 239,
+    "y0": -8,
+    "y1": 55
+   }
+  ],
+  "on": [
+   {
+    "addr": "0x4000000",
+    "mask": "0xFFFF",
+    "size": 2,
+    "value": "0x1741"
+   },
+   {
+    "addr": "0x300197D",
+    "mask": "0xFF",
+    "size": 1,
+    "value": "0x32"
+   }
+  ],
+  "rows": 56
+ },
+ "live": [
+  {
+   "addr": "0x4000000",
+   "mask": "0xFFFF",
+   "size": 2,
+   "value": "0x1F40"
+  }
+ ],
+ "logo": {
+  "mask": "logoMaskBF",
+  "steps": [
+   {
+    "frames": 900,
+    "keys": []
+   }
+  ]
+ },
+ "menu": [
+  {
+   "addr": "0x300197D",
+   "alt": "0x32",
+   "hasAlt": true,
+   "mask": "0xFF",
+   "size": 1,
+   "value": "0x0"
+  }
+ ],
+ "room": [
+  {
+   "addr": "0x3001980",
+   "mask": "0xFFFFFFFF",
+   "size": 4,
+   "value": "0x0"
+  }
+ ],
+ "title": "Dragon Ball Z: Buu's Fury"
+}

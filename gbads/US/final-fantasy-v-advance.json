@@ -1,0 +1,92 @@
+{
+ "codes": [
+  "BZ5E"
+ ],
+ "composePages": {
+  "@fn": "ffv_pages"
+ },
+ "crop": {
+  "h": 160,
+  "w": 240,
+  "x": 0,
+  "y": 0
+ },
+ "format": 2,
+ "live": [
+  {
+   "addr": "0xF00000A0",
+   "mask": "0xFF",
+   "size": 4,
+   "value": "0x0"
+  }
+ ],
+ "logo": {
+  "layer": 2,
+  "lightEdgeClear": true,
+  "maxY": 110,
+  "steps": [
+   {
+    "frames": 300,
+    "keys": []
+   },
+   {
+    "frames": 4,
+    "keys": [
+     "A"
+    ]
+   },
+   {
+    "frames": 1000,
+    "keys": []
+   },
+   {
+    "frames": 4,
+    "keys": [
+     "A"
+    ]
+   },
+   {
+    "frames": 300,
+    "keys": []
+   }
+  ]
+ },
+ "menu": [
+  {
+   "addr": "0xF00000A0",
+   "mask": "0xFF",
+   "size": 4,
+   "value": "0x1"
+  }
+ ],
+ "room": [
+  {
+   "addr": "0xF00000A4",
+   "mask": "0xFFFF",
+   "size": 4,
+   "value": "0x0"
+  },
+  {
+   "addr": "0xF00000A8",
+   "mask": "0xFF",
+   "size": 4,
+   "value": "0x0"
+  }
+ ],
+ "title": "Final Fantasy V Advance",
+ "variants": [
+  {
+   "code": "BZ5P",
+   "memShift": 0,
+   "patchFn": "ffv_eur"
+  },
+  {
+   "code": "BZ5J",
+   "memShift": 0
+  }
+ ],
+ "views": true,
+ "virt": {
+  "@fn": "ffv_virt"
+ }
+}

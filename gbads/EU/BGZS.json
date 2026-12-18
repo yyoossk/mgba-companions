@@ -1,0 +1,8 @@
+{
+ "code": "BGZS",
+ "format": 2,
+ "memShift": 0,
+ "patchRaw": "mdg_eu",
+ "title": "Madagascar",
+ "variantOf": "../US/madagascar.json"
+}

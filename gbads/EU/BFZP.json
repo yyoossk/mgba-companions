@@ -1,0 +1,26 @@
+{
+ "code": "BFZP",
+ "format": 2,
+ "memShift": 0,
+ "patch": {
+  "logo.steps": [
+   {
+    "frames": 60,
+    "keys": []
+   },
+   {
+    "frames": 4,
+    "keys": [
+     "A"
+    ]
+   },
+   {
+    "frames": 640,
+    "keys": []
+   }
+  ]
+ },
+ "patchNoShift": [],
+ "title": "F-Zero: GP Legend",
+ "variantOf": "../US/f-zero-gp-legend.json"
+}

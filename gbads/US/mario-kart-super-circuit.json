@@ -1,0 +1,187 @@
+{
+ "codes": [
+  "AMKE",
+  "AMKP",
+  "AMKJ"
+ ],
+ "format": 2,
+ "hud": {
+  "backdrop": 14,
+  "backdropRows": 76,
+  "bgMask": 1,
+  "keep": [
+   {
+    "addr": "0x4000000",
+    "mask": "0xFFFF",
+    "size": 2,
+    "value": "0x1F41"
+   }
+  ],
+  "layout": [
+   {
+    "addr": "0x6003808",
+    "mask": "0xFFFF",
+    "size": 2,
+    "value": "0xC044"
+   },
+   {
+    "addr": "0x600384A",
+    "mask": "0xFFFF",
+    "size": 2,
+    "value": "0xC048"
+   },
+   {
+    "addr": "0x6003AC8",
+    "mask": "0xFFFF",
+    "size": 2,
+    "value": "0x0"
+   },
+   {
+    "addr": "0x6003B10",
+    "mask": "0xFFFF",
+    "size": 2,
+    "value": "0x0"
+   }
+  ],
+  "map": [
+   140,
+   70,
+   239,
+   159
+  ],
+  "moves": [
+   {
+    "how": "L",
+    "toGame": true,
+    "vhow": "T",
+    "x": 4,
+    "x0": 104,
+    "x1": 136,
+    "y": 4,
+    "y0": 0,
+    "y1": 28
+   },
+   {
+    "how": "R",
+    "toGame": true,
+    "vhow": "T",
+    "x": 235,
+    "x0": 0,
+    "x1": 60,
+    "y": 4,
+    "y0": 120,
+    "y1": 159
+   },
+   {
+    "how": 0,
+    "vhow": "M",
+    "x": 0,
+    "x0": 0,
+    "x1": 30,
+    "y": 80,
+    "y0": 18,
+    "y1": 118
+   }
+  ],
+  "objs": [
+   {
+    "prio": 0,
+    "tileMax": 1023,
+    "tileMin": 0,
+    "x0": -512,
+    "x1": 511,
+    "y0": -256,
+    "y1": 255
+   }
+  ],
+  "on": [
+   {
+    "addr": "0x4000000",
+    "mask": "0xFFFF",
+    "size": 2,
+    "value": "0x1F41"
+   },
+   {
+    "addr": "0x4000008",
+    "mask": "0xFFFF",
+    "size": 2,
+    "value": "0x700"
+   }
+  ],
+  "scene": {
+   "moves": [
+    {
+     "how": "C",
+     "x": 120,
+     "x0": 0,
+     "x1": 239,
+     "y0": 0,
+     "y1": 33
+    },
+    {
+     "how": "L",
+     "x": 6,
+     "x0": 88,
+     "x1": 132,
+     "y0": 34,
+     "y1": 70
+    },
+    {
+     "how": "C",
+     "x": 120,
+     "x0": 134,
+     "x1": 180,
+     "y0": 36,
+     "y1": 66
+    }
+   ],
+   "objs": [
+    {
+     "prio": -1,
+     "tileMax": 959,
+     "tileMin": 768,
+     "x0": -512,
+     "x1": 511,
+     "y0": -256,
+     "y1": 255
+    },
+    {
+     "prio": -1,
+     "tileMax": 319,
+     "tileMin": 288,
+     "x0": -512,
+     "x1": 511,
+     "y0": -256,
+     "y1": 255
+    }
+   ],
+   "when": [
+    {
+     "addr": "0x400000A",
+     "mask": "0x3",
+     "size": 2,
+     "value": "0x3"
+    },
+    {
+     "addr": "0x4000050",
+     "mask": "0xFFFF",
+     "size": 2,
+     "value": "0x2F40"
+    }
+   ]
+  },
+  "sign": [
+   104,
+   30,
+   135,
+   66
+  ]
+ },
+ "logo": {
+  "layer": 0,
+  "maxY": 100,
+  "wait": 1000
+ },
+ "logoOnly": true,
+ "title": "Mario Kart: Super Circuit"
+}

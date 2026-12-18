@@ -1,0 +1,99 @@
+{
+ "codes": [
+  "APLP"
+ ],
+ "format": 2,
+ "logo": {
+  "layer": 2,
+  "mask": "logoMaskAPL",
+  "rev": 2,
+  "steps": [
+   {
+    "frames": 920,
+    "keys": []
+   }
+  ]
+ },
+ "logoOnly": true,
+ "tall": {
+  "hudBg": 2,
+  "hudRow": 160,
+  "live": {
+   "carry": {
+    "aimBelowBar": true,
+    "cam": 33565128,
+    "cam32": true,
+    "gameFrom": 20,
+    "hofs": [
+     33565124
+    ],
+    "patch": [
+     {
+      "addr": 134248760,
+      "v": 57344
+     },
+     {
+      "addr": 134248762,
+      "v": 1536
+     },
+     {
+      "addr": 134248680,
+      "v": 7216
+     },
+     {
+      "addr": 134248710,
+      "v": 7216
+     },
+     {
+      "addr": 134248736,
+      "v": 18112
+     },
+     {
+      "addr": 134248738,
+      "v": 18112
+     }
+    ],
+    "ringHi": 61440,
+    "ringLo": 0,
+    "rowsAt": 33561596,
+    "shakeAt": 33568836,
+    "top": -16,
+    "vars": [
+     {
+      "addr": 33568684,
+      "n": 4
+     },
+     {
+      "addr": 33565128,
+      "n": 4
+     }
+    ]
+   },
+   "nop": [
+    134256036,
+    134253000,
+    134253054,
+    134253066
+   ],
+   "oam": 117440512,
+   "view": 33565128,
+   "viewBg": 0
+  },
+  "on": [
+   {
+    "addr": "0x4000008",
+    "mask": "0xFFFF",
+    "size": 2,
+    "value": "0x5C82"
+   },
+   {
+    "addr": "0x400000A",
+    "mask": "0xFFFF",
+    "size": 2,
+    "value": "0x1E80"
+   }
+  ],
+  "rows": 512
+ },
+ "title": "Pinball Challenge Deluxe"
+}

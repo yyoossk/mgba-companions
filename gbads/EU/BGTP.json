@@ -1,0 +1,37 @@
+{
+ "code": "BGTP",
+ "format": 2,
+ "memShift": 0,
+ "patch": {
+  "logo.steps": [
+   {
+    "frames": 900,
+    "keys": []
+   },
+   {
+    "frames": 4,
+    "keys": [
+     "A"
+    ]
+   },
+   {
+    "frames": 400,
+    "keys": []
+   },
+   {
+    "frames": 4,
+    "keys": [
+     "A"
+    ]
+   },
+   {
+    "frames": 300,
+    "keys": []
+   }
+  ],
+  "logo.wait": 0
+ },
+ "patchNoShift": [],
+ "title": "Grand Theft Auto Advance",
+ "variantOf": "../US/grand-theft-auto-advance.json"
+}

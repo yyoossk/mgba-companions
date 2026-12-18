@@ -1,7 +1,7 @@
 {
- "format": 1,
- "variantOf": "../US/kirby-nightmare-in-dream-land.json",
  "code": "A7KP",
+ "format": 2,
  "memShift": 0,
- "title": "Kirby: Nightmare in Dream Land"
+ "title": "Kirby: Nightmare in Dream Land",
+ "variantOf": "../US/kirby-nightmare-in-dream-land.json"
 }

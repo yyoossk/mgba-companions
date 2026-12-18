@@ -1,0 +1,42 @@
+{
+ "codes": [
+  "BPEE"
+ ],
+ "crop": {
+  "h": 160,
+  "w": 240,
+  "x": 0,
+  "y": 0
+ },
+ "format": 2,
+ "maxDiff": 300,
+ "open": [
+  {
+   "frames": 4,
+   "keys": [
+    "START"
+   ]
+  }
+ ],
+ "probes": [
+  {
+   "rgb": "0x8C94FF",
+   "x": 2,
+   "y": 2
+  },
+  {
+   "rgb": "0x8C94FF",
+   "x": 237,
+   "y": 157
+  },
+  {
+   "rgb": "0xFFFFFF",
+   "x": 150,
+   "y": 14
+  }
+ ],
+ "settleMax": 240,
+ "stableFrames": 3,
+ "title": "Capture test",
+ "tolerance": 8
+}

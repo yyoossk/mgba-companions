@@ -1,7 +1,7 @@
 {
- "format": 1,
- "variantOf": "../US/kirby-and-the-amazing-mirror.json",
  "code": "B8KP",
+ "format": 2,
  "memShift": 0,
- "title": "Kirby & The Amazing Mirror"
+ "title": "Kirby & The Amazing Mirror",
+ "variantOf": "../US/kirby-and-the-amazing-mirror.json"
 }

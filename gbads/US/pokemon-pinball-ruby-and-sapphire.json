@@ -1,0 +1,122 @@
+{
+ "codes": [
+  "BPPE"
+ ],
+ "format": 2,
+ "logo": {
+  "layer": 1,
+  "lightEdgeClear": true,
+  "maxY": 140,
+  "wait": 1440
+ },
+ "logoFor": [],
+ "logoOnly": true,
+ "nLogoFor": {
+  "@call": "COUNT",
+  "args": [
+   [
+    [
+     1489339052,
+     "PokÃ©mon Pinball: Ruby & Sapphire PLUS",
+     {
+      "layer": 1,
+      "lightEdgeClear": true,
+      "maxY": 146,
+      "rev": 2,
+      "wait": 1440
+     }
+    ]
+   ]
+  ]
+ },
+ "tall": {
+  "hudBg": 1,
+  "hudRow": 144,
+  "live": {
+   "ball": 4912,
+   "bound": 33756472,
+   "boundFrom": 356,
+   "cam": 84,
+   "camRow": 78,
+   "idle": [
+    {
+     "addr": "0x20005FC",
+     "mask": "0xFFFF",
+     "size": 2,
+     "value": "0x0"
+    }
+   ],
+   "jump": {
+    "last": 100,
+    "plus16": 50364120,
+    "ring": 100696064,
+    "scroll": [
+     90,
+     104,
+     106,
+     204
+    ],
+    "scrollAt": [
+     33600430,
+     33600434,
+     33600438
+    ],
+    "scrollVofs": 14,
+    "slotOff": 10,
+    "slots": 22,
+    "split": 32,
+    "src": [
+     33618864,
+     33566880
+    ],
+    "tileRows": 56
+   },
+   "msg": {
+    "blank": 511,
+    "map": [],
+    "min": 40,
+    "row0": 10,
+    "rows": 18
+   },
+   "nop": [
+    134536442,
+    134536458,
+    134535764,
+    134535780
+   ],
+   "oam": 50352128,
+   "shake": 289,
+   "state": 33756384,
+   "view": 33600438,
+   "viewBg": 3
+  },
+  "on": [
+   {
+    "addr": "0x4000008",
+    "mask": "0xFFFF",
+    "size": 2,
+    "value": "0x8404"
+   },
+   {
+    "addr": "0x400000E",
+    "mask": "0xFFFF",
+    "size": 2,
+    "value": "0x804B"
+   }
+  ],
+  "rows": 432
+ },
+ "title": "Pokemon Pinball: Ruby & Sapphire",
+ "variants": [
+  {
+   "code": "BPPJ",
+   "memShift": -4256,
+   "patchFn": "pp_jpn"
+  },
+  {
+   "code": "BPPP",
+   "memShift": 288,
+   "patchFn": "pp_eur"
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "code": "AFZC",
+ "format": 2,
+ "memShift": 0,
+ "patch": {
+  "hud.on.0.addr": "0x3000C1B",
+  "hud.on.1.addr": "0x3000C1B",
+  "hud.on.2.addr": "0x2016889",
+  "logo.steps.0.frames": 1100
+ },
+ "patchNoShift": [
+  "hud.on.0.addr",
+  "hud.on.1.addr",
+  "hud.on.2.addr"
+ ],
+ "title": "F-Zero: Maximum Velocity",
+ "variantOf": "../US/f-zero-maximum-velocity.json"
+}

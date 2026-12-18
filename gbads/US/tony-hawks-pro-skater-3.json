@@ -1,1 +1,197 @@
-{"captureLayers":1,"codes":["AT3E"],"crop":{"h":160,"w":240,"x":0,"y":0},"format":1,"live":[{"addr":"0x04000000","mask":"0xFFFF","size":2,"value":"0x1C40"}],"maxDiff":40,"mem":[{"addr":"0x04000000","mask":"0xFFFF","size":2,"value":"0x1D40"}],"menu":[{"addr":"0x04000000","mask":"0x0400","size":2,"value":"0x0000"}],"note":"The captured screen is the goal list (pause, View Goals). The French (AT3F) and German (AT3D) releases use different heading probes in the original and are not covered by this file.","open":[{"frames":3,"keys":["START"]},{"frames":25,"keys":[]},{"frames":3,"keys":["DOWN"]},{"frames":9,"keys":[]},{"frames":3,"keys":["DOWN"]},{"frames":9,"keys":[]},{"frames":3,"keys":["A"]}],"openWithin":60,"probes":[{"rgb":"0x00D6FF","x":86,"y":32},{"rgb":"0x00D6FF","x":90,"y":32},{"rgb":"0x00D6FF","x":98,"y":32},{"rgb":"0x00D6FF","x":108,"y":34},{"rgb":"0x00D6FF","x":118,"y":30},{"rgb":"0x00D6FF","x":128,"y":30},{"rgb":"0x00D6FF","x":141,"y":32},{"rgb":"0x00D6FF","x":152,"y":32}],"settleMax":90,"stableFrames":3,"title":"Tony Hawk's Pro Skater 3","tolerance":8}
+{
+ "captureHide": [
+  {
+   "prio": -1,
+   "tileMax": 1023,
+   "tileMin": 0,
+   "x0": -64,
+   "x1": 255,
+   "y0": -64,
+   "y1": 24
+  },
+  {
+   "prio": -1,
+   "tileMax": 1023,
+   "tileMin": 0,
+   "x0": -64,
+   "x1": 255,
+   "y0": 126,
+   "y1": 159
+  },
+  {
+   "prio": 1,
+   "tileMax": 1023,
+   "tileMin": 0,
+   "x0": -512,
+   "x1": 511,
+   "y0": -256,
+   "y1": 255
+  },
+  {
+   "prio": 2,
+   "tileMax": 1023,
+   "tileMin": 0,
+   "x0": -512,
+   "x1": 511,
+   "y0": -256,
+   "y1": 255
+  },
+  {
+   "prio": 3,
+   "tileMax": 1023,
+   "tileMin": 0,
+   "x0": -512,
+   "x1": 511,
+   "y0": -256,
+   "y1": 255
+  }
+ ],
+ "captureLayers": 1,
+ "codes": [
+  "AT3E"
+ ],
+ "controls": {
+  "fourFace": true,
+  "playing": [
+   {
+    "addr": "0x4000000",
+    "mask": "0xFFFF",
+    "size": 2,
+    "value": "0x1C40"
+   }
+  ]
+ },
+ "crop": {
+  "h": 160,
+  "w": 240,
+  "x": 0,
+  "y": 0
+ },
+ "format": 2,
+ "live": [
+  {
+   "addr": "0x4000000",
+   "mask": "0xFFFF",
+   "size": 2,
+   "value": "0x1C40"
+  }
+ ],
+ "logo": {
+  "mask": "logoMaskTHPS3",
+  "wait": 590
+ },
+ "maxDiff": 40,
+ "mem": [
+  {
+   "addr": "0x4000000",
+   "mask": "0xFFFF",
+   "size": 2,
+   "value": "0x1D40"
+  }
+ ],
+ "menu": [
+  {
+   "addr": "0x4000000",
+   "mask": "0x400",
+   "size": 2,
+   "value": "0x0"
+  }
+ ],
+ "open": [
+  {
+   "frames": 3,
+   "keys": [
+    "START"
+   ]
+  },
+  {
+   "frames": 25,
+   "keys": []
+  },
+  {
+   "frames": 3,
+   "keys": [
+    "DOWN"
+   ]
+  },
+  {
+   "frames": 9,
+   "keys": []
+  },
+  {
+   "frames": 3,
+   "keys": [
+    "DOWN"
+   ]
+  },
+  {
+   "frames": 9,
+   "keys": []
+  },
+  {
+   "frames": 3,
+   "keys": [
+    "A"
+   ]
+  }
+ ],
+ "openWithin": 60,
+ "probes": [
+  {
+   "rgb": "0xD6FF",
+   "x": 86,
+   "y": 32
+  },
+  {
+   "rgb": "0xD6FF",
+   "x": 90,
+   "y": 32
+  },
+  {
+   "rgb": "0xD6FF",
+   "x": 98,
+   "y": 32
+  },
+  {
+   "rgb": "0xD6FF",
+   "x": 108,
+   "y": 34
+  },
+  {
+   "rgb": "0xD6FF",
+   "x": 118,
+   "y": 30
+  },
+  {
+   "rgb": "0xD6FF",
+   "x": 128,
+   "y": 30
+  },
+  {
+   "rgb": "0xD6FF",
+   "x": 141,
+   "y": 32
+  },
+  {
+   "rgb": "0xD6FF",
+   "x": 152,
+   "y": 32
+  }
+ ],
+ "settleMax": 90,
+ "stableFrames": 3,
+ "title": "Tony Hawk's Pro Skater 3",
+ "tolerance": 8,
+ "variants": [
+  {
+   "code": "AT3F",
+   "memShift": 0,
+   "patchFn": "thps3_fra"
+  },
+  {
+   "code": "AT3D",
+   "memShift": 0,
+   "patchFn": "thps3_ger"
+  }
+ ]
+}

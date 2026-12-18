@@ -1,0 +1,174 @@
+{
+ "codes": [
+  "A88E"
+ ],
+ "composePages": {
+  "@fn": "ml_compose"
+ },
+ "crop": {
+  "h": 160,
+  "w": 240,
+  "x": 0,
+  "y": 0
+ },
+ "format": 2,
+ "hud": {
+  "bgMask": 8,
+  "logoBelow": true,
+  "memLayers": {
+   "any": true,
+   "bgMask": 4,
+   "gamePal": 16,
+   "when": [
+    {
+     "addr": "0x600F87A",
+     "mask": "0xF000",
+     "size": 2,
+     "value": "0x8000"
+    },
+    {
+     "addr": "0x600FC7A",
+     "mask": "0xF000",
+     "size": 2,
+     "value": "0x8000"
+    }
+   ]
+  },
+  "moves": [
+   {
+    "how": "L",
+    "vhow": "T",
+    "x": 0,
+    "x0": 0,
+    "x1": 117,
+    "y": 0,
+    "y0": 120,
+    "y1": 159
+   },
+   {
+    "how": 0,
+    "toGame": true,
+    "vhow": 0,
+    "x": 0,
+    "x0": 0,
+    "x1": 103,
+    "y": 0,
+    "y0": 0,
+    "y1": 22
+   }
+  ],
+  "objs": [
+   {
+    "palMask": 32767,
+    "prio": 0,
+    "tileMax": 111,
+    "tileMin": 0,
+    "x0": -16,
+    "x1": 110,
+    "y0": 120,
+    "y1": 159
+   },
+   {
+    "palMask": 14336,
+    "prio": 0,
+    "tileMax": 1023,
+    "tileMin": 112,
+    "x0": -256,
+    "x1": 255,
+    "y0": -96,
+    "y1": 159
+   }
+  ],
+  "offAfter": [
+   {
+    "addr": "0x600F9D2",
+    "alt": "0xFFFF",
+    "hasAlt": true,
+    "mask": "0xFFFF",
+    "range": true,
+    "size": 2,
+    "value": "0x1"
+   }
+  ],
+  "on": [
+   {
+    "addr": "0x2000008",
+    "mask": "0xFFFF",
+    "size": 2,
+    "value": "0x5A03"
+   },
+   {
+    "addr": "0x600F9D2",
+    "mask": "0xFFFF",
+    "size": 2,
+    "value": "0x0"
+   }
+  ]
+ },
+ "live": [
+  {
+   "addr": "0x2000008",
+   "mask": "0xFFFF",
+   "size": 2,
+   "value": "0x1508"
+  }
+ ],
+ "logo": {
+  "edgeClear": [
+   7060950,
+   6509122,
+   7562058
+  ],
+  "layers": 20,
+  "maxY": 80,
+  "rev": 1,
+  "steps": [
+   {
+    "frames": 600,
+    "keys": []
+   },
+   {
+    "frames": 4,
+    "keys": [
+     "START"
+    ]
+   },
+   {
+    "frames": 120,
+    "keys": []
+   }
+  ]
+ },
+ "menu": [
+  {
+   "addr": "0x2000008",
+   "alt": "0x2",
+   "hasAlt": true,
+   "mask": "0xFF",
+   "size": 1,
+   "value": "0x3"
+  }
+ ],
+ "onPress": true,
+ "room": [
+  {
+   "addr": "0x2004F4C",
+   "mask": "0xFF",
+   "size": 1,
+   "value": "0x0"
+  }
+ ],
+ "stillPick": "STILL_FIRST",
+ "title": "Mario & Luigi: Superstar Saga",
+ "variants": [
+  {
+   "code": "A88P",
+   "memShift": 0,
+   "patchFn": "ml_eur"
+  },
+  {
+   "code": "A88J",
+   "memShift": 0
+  }
+ ]
+}

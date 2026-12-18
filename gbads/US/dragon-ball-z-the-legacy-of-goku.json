@@ -1,0 +1,153 @@
+{
+ "codes": [
+  "ALGE"
+ ],
+ "compose": {
+  "@fn": "dbz_compose"
+ },
+ "crop": {
+  "h": 160,
+  "w": 240,
+  "x": 0,
+  "y": 0
+ },
+ "format": 2,
+ "hud": {
+  "layout": [
+   {
+    "addr": "0x4000000",
+    "mask": "0xFFFF",
+    "size": 2,
+    "value": "0x1F40"
+   },
+   {
+    "addr": "0x4000008",
+    "mask": "0xFFFF",
+    "size": 2,
+    "value": "0x1C00"
+   }
+  ],
+  "mapClear": 0,
+  "memLayers": {
+   "bgMask": 1,
+   "when": [
+    {
+     "addr": "0x200384C",
+     "mask": "0x8",
+     "size": 1,
+     "value": "0x8"
+    },
+    {
+     "addr": "0x4000000",
+     "mask": "0xFFFF",
+     "size": 2,
+     "value": "0x1F40"
+    }
+   ]
+  },
+  "moves": [
+   {
+    "how": "C",
+    "settle": 2,
+    "top": true,
+    "vhow": "M",
+    "x": 79,
+    "x0": 0,
+    "x1": 100,
+    "y": 115,
+    "y0": 0,
+    "y1": 34
+   }
+  ],
+  "objs": [
+   {
+    "palMask": 49152,
+    "prio": 1,
+    "tileMax": 1023,
+    "tileMin": 0,
+    "x0": 4,
+    "x1": 90,
+    "y0": 6,
+    "y1": 12
+   }
+  ],
+  "on": [
+   {
+    "addr": "0x4000000",
+    "alt": "0x0",
+    "hasAlt": true,
+    "mask": "0xF07",
+    "size": 2,
+    "value": "0xF00"
+   },
+   {
+    "addr": "0x4000000",
+    "alt": "0x1F00",
+    "hasAlt": true,
+    "mask": "0xFFFF",
+    "size": 2,
+    "value": "0x1F40"
+   },
+   {
+    "addr": "0x4000008",
+    "alt": "0x1C0F",
+    "hasAlt": true,
+    "mask": "0xFFFF",
+    "size": 2,
+    "value": "0x1C00"
+   }
+  ],
+  "overMap": true
+ },
+ "live": [
+  {
+   "addr": "0x4000000",
+   "mask": "0xFFFF",
+   "size": 2,
+   "value": "0x1F40"
+  },
+  {
+   "addr": "0x4000008",
+   "mask": "0xFFFF",
+   "size": 2,
+   "value": "0x1C00"
+  }
+ ],
+ "logo": {
+  "mask": "logoMaskDBZ",
+  "steps": [
+   {
+    "frames": 900,
+    "keys": []
+   },
+   {
+    "frames": 9,
+    "keys": [
+     "A"
+    ]
+   },
+   {
+    "frames": 150,
+    "keys": []
+   }
+  ]
+ },
+ "menu": [
+  {
+   "addr": "0x4000000",
+   "alt": "0x900",
+   "hasAlt": true,
+   "mask": "0xFFFF",
+   "size": 2,
+   "value": "0x404"
+  }
+ ],
+ "title": "Dragon Ball Z: The Legacy of Goku",
+ "variants": [
+  {
+   "code": "ALGP",
+   "memShift": 0,
+   "patchFn": "dbz_eur"
+  }
+ ]
+}

@@ -1,0 +1,151 @@
+{
+ "codes": [
+  "AMWE",
+  "AMWP"
+ ],
+ "format": 2,
+ "logo": {
+  "mask": "logoMaskAMW",
+  "rev": 1,
+  "wait": 2300
+ },
+ "logoOnly": true,
+ "tall": {
+  "hudBg": 3,
+  "hudRow": 160,
+  "live": {
+   "carry": {
+    "cam": 50338304,
+    "camOff": 16,
+    "gameFrom": 17,
+    "keepDim": true,
+    "keepObj": true,
+    "patch": [
+     {
+      "addr": 134237008,
+      "v": 17985
+     },
+     {
+      "addr": 134237010,
+      "v": 36617
+     },
+     {
+      "addr": 134237012,
+      "v": 18112
+     },
+     {
+      "addr": 134237014,
+      "v": 18112
+     },
+     {
+      "addr": 134237016,
+      "v": 18112
+     },
+     {
+      "addr": 134237004,
+      "v": 18112
+     },
+     {
+      "addr": 134237272,
+      "v": 18112
+     },
+     {
+      "addr": 134237354,
+      "v": 18112
+     },
+     {
+      "addr": 134237428,
+      "v": 57410
+     },
+     {
+      "addr": 134219902,
+      "v": 18112
+     },
+     {
+      "addr": 134220416,
+      "v": 2890
+     },
+     {
+      "addr": 134220418,
+      "v": 17296
+     },
+     {
+      "addr": 134220420,
+      "v": 32776
+     },
+     {
+      "addr": 134220422,
+      "v": 12626
+     },
+     {
+      "addr": 134220424,
+      "v": 2952
+     },
+     {
+      "addr": 134220426,
+      "v": 32776
+     }
+    ],
+    "plain": [
+     {
+      "addr": "0x30013B6",
+      "mask": "0xFF",
+      "size": 1,
+      "value": "0x5"
+     },
+     {
+      "addr": "0x30013B6",
+      "mask": "0xFF",
+      "size": 1,
+      "value": "0x7"
+     },
+     {
+      "addr": "0x30013B6",
+      "mask": "0xFF",
+      "size": 1,
+      "value": "0x8"
+     }
+    ],
+    "qCount": 50342556,
+    "qDst": 4,
+    "qEntries": 50341532,
+    "qIndex": 50342560,
+    "qReload": 32768,
+    "qSize": 8,
+    "qSlots": 64,
+    "qStride": 16,
+    "qWide": true,
+    "ready": [],
+    "ringHi": 65536,
+    "ringLo": 11584,
+    "top": -16,
+    "vars": [
+     {
+      "addr": 50338248,
+      "n": 4
+     }
+    ],
+    "viewOff": 16
+   },
+   "oam": 117440512,
+   "view": 50338248,
+   "viewBg": 3
+  },
+  "on": [
+   {
+    "addr": "0x4000008",
+    "mask": "0xFFFF",
+    "size": 2,
+    "value": "0x200"
+   },
+   {
+    "addr": "0x400000E",
+    "mask": "0xFFFF",
+    "size": 2,
+    "value": "0x8083"
+   }
+  ],
+  "rows": 359
+ },
+ "title": "Muppet Pinball Mayhem"
+}

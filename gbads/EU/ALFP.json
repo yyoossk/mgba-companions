@@ -1,0 +1,33 @@
+{
+ "code": "ALFP",
+ "format": 2,
+ "memShift": 0,
+ "patch": {
+  "hud.on.1.addr": "0x3000F0D",
+  "logo.steps": [
+   {
+    "frames": 450,
+    "keys": []
+   },
+   {
+    "frames": 6,
+    "keys": [
+     "A"
+    ]
+   },
+   {
+    "frames": 800,
+    "keys": []
+   }
+  ],
+  "menu.0.addr": "0x3000F0D",
+  "room.0.addr": "0x3000F0C"
+ },
+ "patchNoShift": [
+  "menu.0.addr",
+  "room.0.addr",
+  "hud.on.1.addr"
+ ],
+ "title": "Dragon Ball Z: The Legacy of Goku II",
+ "variantOf": "../US/dragon-ball-z-the-legacy-of-goku-ii.json"
+}

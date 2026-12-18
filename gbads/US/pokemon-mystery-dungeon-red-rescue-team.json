@@ -1,0 +1,192 @@
+{
+ "codes": [
+  "B24E"
+ ],
+ "format": 2,
+ "hud": {
+  "alt": {
+   "bgMask": 1,
+   "heldWhen": [
+    {
+     "addr": "0x6006042",
+     "mask": "0xF000",
+     "size": 2,
+     "value": "0xE000"
+    }
+   ],
+   "on": [
+    {
+     "addr": "0x203B418",
+     "mask": "0xFF000000",
+     "size": 4,
+     "value": "0x2000000"
+    },
+    {
+     "addr": "0x4000000",
+     "mask": "0x100",
+     "size": 2,
+     "value": "0x100"
+    }
+   ],
+   "rows": 8
+  },
+  "bgMask": 1,
+  "black": true,
+  "freeze": [
+   {
+    "addr": "0x6006042",
+    "alt": "0xF000",
+    "hasAlt": true,
+    "mask": "0xF000",
+    "size": 2,
+    "value": "0x0"
+   },
+   {
+    "addr": "0x202B07A",
+    "mask": "0xF000",
+    "size": 2,
+    "value": "0xE000"
+   }
+  ],
+  "keep": [
+   {
+    "addr": "0x203B418",
+    "mask": "0xFF000000",
+    "size": 4,
+    "value": "0x2000000"
+   }
+  ],
+  "layout": [
+   {
+    "addr": "0x6006404",
+    "mask": "0xF000",
+    "size": 2,
+    "value": "0xF000"
+   }
+  ],
+  "moves": [
+   {
+    "always": true,
+    "toGame": true,
+    "x0": 0,
+    "x1": 0,
+    "y0": 0,
+    "y1": 159
+   },
+   {
+    "always": true,
+    "how": "L",
+    "x": 37,
+    "x0": 1,
+    "x1": 239,
+    "y0": 0,
+    "y1": 7
+   },
+   {
+    "how": 0,
+    "toGame": true,
+    "vhow": 0,
+    "x": 0,
+    "x0": 0,
+    "x1": 239,
+    "y": 0,
+    "y0": 120,
+    "y1": 159
+   }
+  ],
+  "objs": [
+   {
+    "palMask": 32768,
+    "prio": 0,
+    "tileMax": 533,
+    "tileMin": 533,
+    "x0": -16,
+    "x1": 255,
+    "y0": -16,
+    "y1": 175
+   }
+  ],
+  "on": [
+   {
+    "addr": "0x203B418",
+    "mask": "0xFF000000",
+    "size": 4,
+    "value": "0x2000000"
+   },
+   {
+    "addr": "0x4000000",
+    "mask": "0x100",
+    "size": 2,
+    "value": "0x100"
+   },
+   {
+    "addr": "0x202B07A",
+    "mask": "0xF000",
+    "size": 2,
+    "value": "0xE000"
+   }
+  ]
+ },
+ "logo": {
+  "layer": 2,
+  "steps": [
+   {
+    "frames": 300,
+    "keys": []
+   },
+   {
+    "frames": 8,
+    "keys": [
+     "A"
+    ]
+   },
+   {
+    "frames": 2000,
+    "keys": []
+   }
+  ]
+ },
+ "logoOnly": true,
+ "swallow": [
+  4,
+  [
+   [
+    33797144,
+    4278190080,
+    33554432,
+    4
+   ],
+   [
+    67108864,
+    7936,
+    7936,
+    2
+   ],
+   [
+    33730682,
+    61440,
+    57344,
+    2
+   ],
+   [
+    33731644,
+    61440,
+    57344,
+    2
+   ]
+  ]
+ ],
+ "title": "Pokemon Mystery Dungeon: Red Rescue Team",
+ "variants": [
+  {
+   "code": "B24P",
+   "memShift": 0,
+   "patchFn": "pmd_eur"
+  },
+  {
+   "code": "B24J",
+   "memShift": 0,
+   "patchFn": "pmd_jpn"
+  }
+ ]
+}

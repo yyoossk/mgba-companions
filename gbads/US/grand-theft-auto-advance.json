@@ -1,0 +1,152 @@
+{
+ "codes": [
+  "BGTE"
+ ],
+ "compose": {
+  "@fn": "gta_compose"
+ },
+ "cpuSpeed": 150,
+ "crop": {
+  "h": 160,
+  "w": 240,
+  "x": 0,
+  "y": 0
+ },
+ "format": 2,
+ "hud": {
+  "bgMask": 2,
+  "black": true,
+  "layout": [
+   {
+    "addr": "0xF0000001",
+    "mask": "0xFF",
+    "size": 4,
+    "value": "0x1"
+   }
+  ],
+  "map": [
+   0,
+   0,
+   63,
+   59
+  ],
+  "mapAt": [
+   2,
+   52,
+   101
+  ],
+  "mapBelow": true,
+  "moves": [
+   {
+    "how": "R",
+    "vhow": "B",
+    "x": 231,
+    "x0": 64,
+    "x1": 239,
+    "y": 151,
+    "y0": 0,
+    "y1": 59
+   },
+   {
+    "how": "R",
+    "vhow": "T",
+    "x": 231,
+    "x0": 0,
+    "x1": 239,
+    "y": 8,
+    "y0": 144,
+    "y1": 159
+   },
+   {
+    "how": 0,
+    "toGame": true,
+    "vhow": 0,
+    "x": 0,
+    "x0": 0,
+    "x1": 239,
+    "y": 0,
+    "y0": 60,
+    "y1": 143
+   }
+  ],
+  "objs": [
+   {
+    "palMask": 0,
+    "prio": 0,
+    "shapes": 1,
+    "tagged": 0,
+    "tileMax": 1023,
+    "tileMin": 0,
+    "x0": 0,
+    "x1": 63,
+    "y0": 0,
+    "y1": 59
+   },
+   {
+    "palMask": 0,
+    "prio": 0,
+    "shapes": 4,
+    "tagged": 0,
+    "tileMax": 1023,
+    "tileMin": 0,
+    "x0": 160,
+    "x1": 239,
+    "y0": 0,
+    "y1": 40
+   }
+  ],
+  "on": [
+   {
+    "addr": "0x4000000",
+    "mask": "0x207",
+    "size": 2,
+    "value": "0x201"
+   },
+   {
+    "addr": "0x400000A",
+    "mask": "0x1F0C",
+    "size": 2,
+    "value": "0x1308"
+   },
+   {
+    "addr": "0xF0000001",
+    "mask": "0xFF",
+    "size": 4,
+    "value": "0x1"
+   }
+  ]
+ },
+ "live": [
+  {
+   "addr": "0xF0000002",
+   "mask": "0xFF",
+   "size": 4,
+   "value": "0x1"
+  }
+ ],
+ "logo": {
+  "layer": 1,
+  "maxY": 120,
+  "wait": 800
+ },
+ "logoIf": [
+  {
+   "addr": "0xF0000002",
+   "mask": "0xFF",
+   "size": 4,
+   "value": "0x0"
+  }
+ ],
+ "mapStill": true,
+ "title": "Grand Theft Auto Advance",
+ "variants": [
+  {
+   "code": "BGTP",
+   "memShift": 0,
+   "patchFn": "gta_eur"
+  }
+ ],
+ "virt": {
+  "@fn": "gta_virt"
+ }
+}

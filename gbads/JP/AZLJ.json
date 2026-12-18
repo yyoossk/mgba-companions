@@ -1,7 +1,11 @@
 {
- "format": 1,
- "variantOf": "../US/zelda-a-link-to-the-past.json",
  "code": "AZLJ",
+ "format": 2,
  "memShift": 0,
- "title": "The Legend of Zelda: A Link to the Past"
+ "patch": {
+  "listName": "Zelda no Densetsu - Kamigami no Triforce (Japan)"
+ },
+ "patchNoShift": [],
+ "title": "The Legend of Zelda: A Link to the Past",
+ "variantOf": "../US/zelda-a-link-to-the-past.json"
 }

@@ -1,0 +1,72 @@
+{
+ "codes": [
+  "BNCE"
+ ],
+ "compose": {
+  "@fn": "nbc_compose"
+ },
+ "crop": {
+  "h": 160,
+  "w": 240,
+  "x": 0,
+  "y": 0
+ },
+ "format": 2,
+ "live": [
+  {
+   "addr": "0xF00000A1",
+   "mask": "0xFF",
+   "size": 4,
+   "value": "0x1"
+  }
+ ],
+ "logo": {
+  "layers": 16,
+  "maxY": 104,
+  "minX": 62,
+  "steps": [
+   {
+    "frames": 660,
+    "keys": []
+   },
+   {
+    "frames": 4,
+    "keys": [
+     "A"
+    ]
+   },
+   {
+    "frames": 240,
+    "keys": []
+   }
+  ]
+ },
+ "logoIf": [
+  {
+   "addr": "0xF00000A2",
+   "mask": "0xFF",
+   "size": 4,
+   "value": "0x1"
+  }
+ ],
+ "logoIfLast": true,
+ "menu": [
+  {
+   "addr": "0xF00000A0",
+   "mask": "0xFF",
+   "size": 4,
+   "value": "0x1"
+  }
+ ],
+ "title": "The Nightmare Before Christmas: The Pumpkin King",
+ "variants": [
+  {
+   "code": "BNCJ",
+   "memShift": 0,
+   "patchFn": "nbc_jpn"
+  }
+ ],
+ "virt": {
+  "@fn": "nbc_virt"
+ }
+}

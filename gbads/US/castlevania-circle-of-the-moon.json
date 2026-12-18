@@ -1,1 +1,100 @@
-{"animFrames":8,"animStep":4,"bgColor":"0x000000","codes":["AAME"],"crop":{"h":160,"w":240,"x":0,"y":0},"format":1,"live":[{"addr":"0x03000C80","mask":"0xFF","size":1,"value":"0x00"}],"maxDiff":160,"mem":[{"addr":"0x03000C80","mask":"0xFF","size":1,"value":"0x01"}],"minForeground":8,"minProbes":3,"open":[{"frames":4,"keys":["SELECT"]}],"probes":[{"rgb":"0x000000","x":1,"y":1},{"rgb":"0x000000","x":238,"y":1},{"rgb":"0x000000","x":1,"y":158},{"rgb":"0x000000","x":238,"y":158}],"settleMax":150,"stableFrames":3,"title":"Castlevania: Circle of the Moon","tolerance":8,"variants":[{"code":"AAMP","memShift":0},{"code":"AAMJ","memShift":0}]}
+{
+ "animFrames": 8,
+ "animStep": 4,
+ "bgColor": "0x0",
+ "codes": [
+  "AAME"
+ ],
+ "crop": {
+  "h": 160,
+  "w": 240,
+  "x": 0,
+  "y": 0
+ },
+ "format": 2,
+ "live": [
+  {
+   "addr": "0x3000C80",
+   "mask": "0xFF",
+   "size": 1,
+   "value": "0x0"
+  }
+ ],
+ "logo": {
+  "blackIsClear": true,
+  "layer": 0,
+  "maxY": 120,
+  "wait": 700
+ },
+ "maxDiff": 160,
+ "mem": [
+  {
+   "addr": "0x3000C80",
+   "mask": "0xFF",
+   "size": 1,
+   "value": "0x1"
+  }
+ ],
+ "minForeground": 8,
+ "minProbes": 3,
+ "open": [
+  {
+   "frames": 4,
+   "keys": [
+    "SELECT"
+   ]
+  }
+ ],
+ "probes": [
+  {
+   "rgb": "0x0",
+   "x": 1,
+   "y": 1
+  },
+  {
+   "rgb": "0x0",
+   "x": 238,
+   "y": 1
+  },
+  {
+   "rgb": "0x0",
+   "x": 1,
+   "y": 158
+  },
+  {
+   "rgb": "0x0",
+   "x": 238,
+   "y": 158
+  }
+ ],
+ "rate": {
+  "h": 7,
+  "open": [
+   {
+    "frames": 4,
+    "keys": [
+     "START"
+    ]
+   }
+  ],
+  "text": 15728623,
+  "w": 56,
+  "wait": 40,
+  "x": 183,
+  "y": 25
+ },
+ "settleMax": 150,
+ "stableFrames": 3,
+ "title": "Castlevania: Circle of the Moon",
+ "tolerance": 8,
+ "variants": [
+  {
+   "code": "AAMP",
+   "memShift": 0
+  },
+  {
+   "code": "AAMJ",
+   "memShift": 0
+  }
+ ]
+}

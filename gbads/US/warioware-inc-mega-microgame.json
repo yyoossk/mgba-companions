@@ -1,0 +1,795 @@
+{
+ "codes": [
+  "AZWE"
+ ],
+ "format": 2,
+ "hud": {
+  "alt": {
+   "bgMask": 15,
+   "objs": [
+    {
+     "palMask": 32767,
+     "prio": -1,
+     "tileMax": 1023,
+     "tileMin": 0,
+     "x0": -64,
+     "x1": 255,
+     "y0": -64,
+     "y1": 191
+    }
+   ],
+   "on": [
+    {
+     "addr": "0x400000A",
+     "mask": "0xFFFF",
+     "size": 2,
+     "value": "0x1D01"
+    },
+    {
+     "addr": "0x4000000",
+     "mask": "0x1F00",
+     "size": 2,
+     "value": "0x1200"
+    },
+    {
+     "addr": "0x2000C54",
+     "alt": "0x60",
+     "hasAlt": true,
+     "mask": "0xFF",
+     "size": 1,
+     "value": "0x20"
+    },
+    {
+     "addr": "0x2000A80",
+     "mask": "0xFF",
+     "size": 1,
+     "value": "0x3D"
+    }
+   ],
+   "onOr": [
+    [
+     {
+      "addr": 50346056,
+      "mask": 255,
+      "size": 1,
+      "value": 2
+     },
+     {
+      "addr": 50357536,
+      "mask": 255,
+      "size": 1,
+      "value": 40
+     }
+    ],
+    [
+     {
+      "addr": 50346056,
+      "mask": 255,
+      "size": 1,
+      "value": 3
+     },
+     {
+      "addr": 50357536,
+      "mask": 255,
+      "size": 1,
+      "value": 100
+     }
+    ],
+    [
+     {
+      "addr": 50346056,
+      "mask": 255,
+      "size": 1,
+      "value": 4
+     },
+     {
+      "addr": 50357536,
+      "mask": 255,
+      "size": 1,
+      "value": 150
+     }
+    ],
+    [
+     {
+      "addr": 50346056,
+      "mask": 255,
+      "size": 1,
+      "value": 5
+     },
+     {
+      "addr": 50357536,
+      "mask": 255,
+      "size": 1,
+      "value": 220
+     }
+    ],
+    [
+     {
+      "addr": 50346056,
+      "mask": 255,
+      "size": 1,
+      "value": 6
+     },
+     {
+      "addr": 50357536,
+      "mask": 255,
+      "size": 1,
+      "value": 90
+     }
+    ],
+    [
+     {
+      "addr": 50346056,
+      "mask": 255,
+      "size": 1,
+      "value": 7
+     },
+     {
+      "addr": 50357536,
+      "mask": 255,
+      "size": 1,
+      "value": 70
+     }
+    ],
+    [
+     {
+      "addr": 50346056,
+      "mask": 255,
+      "size": 1,
+      "value": 8
+     },
+     {
+      "addr": 50357536,
+      "mask": 255,
+      "size": 1,
+      "value": 80
+     }
+    ],
+    [
+     {
+      "addr": 50350788,
+      "alt": 7,
+      "hasAlt": true,
+      "mask": 255,
+      "range": true,
+      "size": 1,
+      "value": 6
+     },
+     {
+      "addr": 67108872,
+      "mask": 65535,
+      "size": 2,
+      "value": 7176
+     },
+     {
+      "addr": 50346056,
+      "mask": 255,
+      "size": 1,
+      "value": 1
+     }
+    ],
+    [
+     {
+      "addr": 50350788,
+      "alt": 7,
+      "hasAlt": true,
+      "mask": 255,
+      "range": true,
+      "size": 1,
+      "value": 6
+     },
+     {
+      "addr": 67108872,
+      "mask": 65535,
+      "size": 2,
+      "value": 7176
+     },
+     {
+      "addr": 50346056,
+      "alt": 10,
+      "hasAlt": true,
+      "mask": 255,
+      "range": true,
+      "size": 1,
+      "value": 9
+     }
+    ]
+   ],
+   "onOrHold": 40
+  },
+  "bgMask": 15,
+  "drawWith": [
+   -64,
+   -64,
+   255,
+   191,
+   768,
+   1023,
+   0,
+   61440
+  ],
+  "gameBack": {
+   "bgMask": 6,
+   "empty": [
+    40,
+    40,
+    200,
+    120
+   ],
+   "hudBox": [
+    {
+     "minColour": 12,
+     "scale": 2,
+     "when": [
+      {
+       "addr": "0x2000A80",
+       "mask": "0xFF",
+       "size": 1,
+       "value": "0x3D"
+      },
+      {
+       "addr": "0x3000C0A",
+       "mask": "0xFF",
+       "size": 1,
+       "value": "0x0"
+      }
+     ],
+     "with": [
+      {
+       "palMask": 4096,
+       "prio": 0,
+       "tileMax": 918,
+       "tileMin": 0,
+       "x0": 88,
+       "x1": 88,
+       "y0": 52,
+       "y1": 52
+      },
+      {
+       "palMask": 4096,
+       "prio": 0,
+       "tileMax": 1023,
+       "tileMin": 920,
+       "x0": 88,
+       "x1": 88,
+       "y0": 52,
+       "y1": 52
+      }
+     ],
+     "x0": 93,
+     "x1": 146,
+     "y0": 20,
+     "y1": 59
+    },
+    {
+     "minColour": 40,
+     "scale": 2,
+     "when": [
+      {
+       "addr": "0x3003848",
+       "mask": "0xFF",
+       "size": 1,
+       "value": "0x1"
+      },
+      {
+       "addr": "0x3004AC4",
+       "mask": "0xFF",
+       "size": 1,
+       "value": "0x5"
+      },
+      {
+       "addr": "0x200098A",
+       "alt": "0x1",
+       "hasAlt": true,
+       "mask": "0xFFFF",
+       "size": 2,
+       "value": "0x1FF"
+      },
+      {
+       "addr": "0x3000C0A",
+       "mask": "0xFF",
+       "size": 1,
+       "value": "0x0"
+      }
+     ],
+     "x0": 78,
+     "x1": 161,
+     "y0": 66,
+     "y1": 104
+    },
+    {
+     "minColour": 40,
+     "scale": 2,
+     "when": [
+      {
+       "addr": "0x3003848",
+       "alt": "0xA",
+       "hasAlt": true,
+       "mask": "0xFF",
+       "range": true,
+       "size": 1,
+       "value": "0x9"
+      },
+      {
+       "addr": "0x3004AC4",
+       "mask": "0xFF",
+       "size": 1,
+       "value": "0x5"
+      },
+      {
+       "addr": "0x200098A",
+       "alt": "0x1",
+       "hasAlt": true,
+       "mask": "0xFFFF",
+       "size": 2,
+       "value": "0x1FF"
+      },
+      {
+       "addr": "0x3000C0A",
+       "mask": "0xFF",
+       "size": 1,
+       "value": "0x0"
+      }
+     ],
+     "x0": 78,
+     "x1": 161,
+     "y0": 66,
+     "y1": 104
+    },
+    {
+     "scale": 2,
+     "when": [
+      {
+       "addr": "0x3003848",
+       "mask": "0xFF",
+       "size": 1,
+       "value": "0x8"
+      },
+      {
+       "addr": "0x200F0E0",
+       "alt": "0xFF",
+       "hasAlt": true,
+       "mask": "0xFF",
+       "range": true,
+       "size": 1,
+       "value": "0x64"
+      },
+      {
+       "addr": "0x200F05E",
+       "alt": "0xC8",
+       "hasAlt": true,
+       "mask": "0xFF",
+       "range": true,
+       "size": 1,
+       "value": "0x3C"
+      },
+      {
+       "addr": "0x3000C0A",
+       "mask": "0xFF",
+       "size": 1,
+       "value": "0x0"
+      }
+     ],
+     "x0": 100,
+     "x1": 147,
+     "y0": 62,
+     "y1": 101
+    }
+   ],
+   "lift": [
+    {
+     "scale": 2,
+     "which": [
+      80,
+      12,
+      136,
+      56,
+      0,
+      255,
+      0,
+      7
+     ]
+    },
+    {
+     "scale": 2,
+     "which": [
+      48,
+      116,
+      192,
+      116,
+      0,
+      255,
+      0,
+      3
+     ]
+    },
+    {
+     "scale": 2,
+     "which": [
+      59,
+      84,
+      171,
+      84,
+      0,
+      255,
+      0,
+      32768
+     ]
+    },
+    {
+     "scale": 2,
+     "which": [
+      36,
+      114,
+      201,
+      135,
+      0,
+      255,
+      0,
+      112
+     ]
+    },
+    {
+     "scale": 2,
+     "which": [
+      72,
+      72,
+      136,
+      92,
+      0,
+      255,
+      0,
+      3
+     ]
+    }
+   ],
+   "liftTo": [
+    21,
+    13,
+    218,
+    146
+   ],
+   "take": [
+    {
+     "addr": "0x400000A",
+     "mask": "0xFFFF",
+     "size": 2,
+     "value": "0x1D09"
+    },
+    {
+     "addr": "0x4000000",
+     "mask": "0x200",
+     "size": 2,
+     "value": "0x200"
+    },
+    {
+     "addr": "0x3000C0A",
+     "mask": "0xFF",
+     "size": 1,
+     "value": "0x0"
+    }
+   ],
+   "tint": {
+    "fade": 26438,
+    "frames": 24,
+    "pal": 50348116,
+    "when": [
+     {
+      "addr": "0x3003848",
+      "mask": "0xFF",
+      "size": 1,
+      "value": "0x6"
+     },
+     {
+      "addr": "0x400000A",
+      "mask": "0xFFFF",
+      "size": 2,
+      "value": "0x1D09"
+     }
+    ]
+   }
+  },
+  "goneAfter": 4,
+  "holdClear": [
+   0,
+   16,
+   38400
+  ],
+  "keep": [
+   {
+    "addr": "0x3000004",
+    "mask": "0xFFFFFFFF",
+    "size": 4,
+    "value": "0x8008941"
+   },
+   {
+    "addr": "0x30039D5",
+    "alt": "0x4",
+    "hasAlt": true,
+    "mask": "0xFF",
+    "range": true,
+    "size": 1,
+    "value": "0x1"
+   },
+   {
+    "addr": "0x3003A9C",
+    "alt": "0xFE",
+    "hasAlt": true,
+    "mask": "0xFF",
+    "range": true,
+    "size": 1,
+    "value": "0x0"
+   }
+  ],
+  "keepNotRewound": true,
+  "objs": [
+   {
+    "modes": 3,
+    "palMask": 0,
+    "prio": 1,
+    "shapes": 0,
+    "tagged": 0,
+    "tileMax": 1023,
+    "tileMin": 0,
+    "x0": -64,
+    "x1": 255,
+    "y0": -64,
+    "y1": 191
+   },
+   {
+    "modes": 3,
+    "palMask": 0,
+    "prio": 2,
+    "shapes": 0,
+    "tagged": 0,
+    "tileMax": 1023,
+    "tileMin": 0,
+    "x0": -64,
+    "x1": 255,
+    "y0": -64,
+    "y1": 191
+   },
+   {
+    "modes": 3,
+    "palMask": 0,
+    "prio": 3,
+    "shapes": 0,
+    "tagged": 0,
+    "tileMax": 1023,
+    "tileMin": 0,
+    "x0": -64,
+    "x1": 255,
+    "y0": -64,
+    "y1": 191
+   },
+   {
+    "modes": 3,
+    "palMask": 61440,
+    "prio": 0,
+    "shapes": 0,
+    "tagged": 0,
+    "tileMax": 1023,
+    "tileMin": 768,
+    "x0": -64,
+    "x1": 255,
+    "y0": -64,
+    "y1": 191
+   },
+   {
+    "modes": 3,
+    "palMask": 8,
+    "prio": 0,
+    "shapes": 0,
+    "tagged": 0,
+    "tileMax": 255,
+    "tileMin": 0,
+    "x0": -64,
+    "x1": 255,
+    "y0": -64,
+    "y1": 191
+   },
+   {
+    "modes": 3,
+    "palMask": 61440,
+    "prio": 0,
+    "shapes": 0,
+    "tagged": 0,
+    "tileMax": 255,
+    "tileMin": 0,
+    "x0": -16,
+    "x1": 239,
+    "y0": 32,
+    "y1": 80
+   },
+   {
+    "modes": 3,
+    "palMask": 5,
+    "prio": 0,
+    "shapes": 0,
+    "tagged": 0,
+    "tileMax": 204,
+    "tileMin": 150,
+    "x0": 130,
+    "x1": 162,
+    "y0": 126,
+    "y1": 131
+   }
+  ],
+  "on": [
+   {
+    "addr": "0x4000008",
+    "mask": "0xFFFF",
+    "size": 2,
+    "value": "0x1C08"
+   },
+   {
+    "addr": "0x4000000",
+    "mask": "0x100",
+    "size": 2,
+    "value": "0x100"
+   },
+   {
+    "addr": "0x3003A9C",
+    "alt": "0xFE",
+    "hasAlt": true,
+    "mask": "0xFF",
+    "range": true,
+    "size": 1,
+    "value": "0x0"
+   },
+   {
+    "addr": "0x3000004",
+    "mask": "0xFFFFFFFF",
+    "size": 4,
+    "value": "0x8008941"
+   }
+  ],
+  "onAgain": 1200,
+  "onCold": [
+   {
+    "addr": "0x400000A",
+    "alt": "0x1D03",
+    "hasAlt": true,
+    "mask": "0xFFFF",
+    "size": 2,
+    "value": "0x1D09"
+   },
+   {
+    "addr": "0x4000000",
+    "alt": "0x600",
+    "hasAlt": true,
+    "mask": "0x600",
+    "range": true,
+    "size": 2,
+    "value": "0x200"
+   }
+  ],
+  "onLost": 40,
+  "onSoon": [
+   {
+    "addr": "0x4000008",
+    "mask": "0xFFFF",
+    "size": 2,
+    "value": "0x1C08"
+   },
+   {
+    "addr": "0x3003A58",
+    "alt": "0x6",
+    "hasAlt": true,
+    "mask": "0xFF",
+    "range": true,
+    "size": 1,
+    "value": "0x0"
+   },
+   {
+    "addr": "0x3000004",
+    "mask": "0xFFFFFFFF",
+    "size": 4,
+    "value": "0x8008941"
+   },
+   {
+    "addr": "0x3003A9C",
+    "alt": "0xFE",
+    "hasAlt": true,
+    "mask": "0xFF",
+    "range": true,
+    "size": 1,
+    "value": "0x0"
+   },
+   {
+    "addr": "0x2000A80",
+    "mask": "0xFF",
+    "size": 1,
+    "value": "0x3D"
+   }
+  ],
+  "onWith": [
+   -64,
+   -64,
+   255,
+   191,
+   768,
+   1023,
+   0,
+   28672
+  ],
+  "replay": {
+   "frames": 64,
+   "swing": {
+    "frames": 64,
+    "when": [
+     {
+      "addr": "0x3003848",
+      "mask": "0xFF",
+      "size": 1,
+      "value": "0x3"
+     }
+    ],
+    "x0": 90,
+    "x1": 230,
+    "y": 114
+   },
+   "when": [
+    {
+     "addr": "0x3000C0A",
+     "mask": "0xFF",
+     "size": 1,
+     "value": "0x0"
+    },
+    {
+     "addr": "0x30039D5",
+     "alt": "0x4",
+     "hasAlt": true,
+     "mask": "0xFF",
+     "range": true,
+     "size": 1,
+     "value": "0x1"
+    }
+   ]
+  },
+  "slide": {
+   "frames": 24,
+   "lit": 8,
+   "unless": [
+    {
+     "addr": "0x3003A9C",
+     "mask": "0xFF",
+     "size": 1,
+     "value": "0xFF"
+    }
+   ]
+  },
+  "stay": [
+   {
+    "addr": "0x4000008",
+    "mask": "0xFFFF",
+    "size": 2,
+    "value": "0x1C09"
+   },
+   {
+    "addr": "0x4000000",
+    "mask": "0x100",
+    "size": 2,
+    "value": "0x100"
+   }
+  ]
+ },
+ "logo": {
+  "layer": 2,
+  "wait": 6200
+ },
+ "logoOnly": true,
+ "title": "WarioWare, Inc.: Mega Microgame$!",
+ "variants": [
+  {
+   "code": "AZWP",
+   "memShift": 0,
+   "patchFn": "wwi_eur"
+  },
+  {
+   "code": "AZWJ",
+   "memShift": 0,
+   "patchFn": "wwi_jpn"
+  }
+ ]
+}

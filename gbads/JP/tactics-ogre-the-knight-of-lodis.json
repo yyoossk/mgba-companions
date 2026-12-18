@@ -1,0 +1,93 @@
+{
+ "codes": [
+  "ATOJ"
+ ],
+ "composePages": {
+  "@fn": "to_compose"
+ },
+ "crop": {
+  "h": 160,
+  "w": 240,
+  "x": 0,
+  "y": 0
+ },
+ "format": 2,
+ "live": [
+  {
+   "addr": "0xF0000030",
+   "mask": "0xFF",
+   "size": 4,
+   "value": "0x0"
+  }
+ ],
+ "logo": {
+  "layers": 20,
+  "maxY": 90,
+  "steps": [
+   {
+    "frames": 480,
+    "keys": []
+   },
+   {
+    "frames": 4,
+    "keys": [
+     "START"
+    ]
+   },
+   {
+    "frames": 50,
+    "keys": []
+   }
+  ]
+ },
+ "logoIf": [
+  {
+   "addr": "0xF0000031",
+   "mask": "0xFF",
+   "size": 4,
+   "value": "0x1"
+  }
+ ],
+ "logoIfOr": [
+  {
+   "addr": "0xF0000032",
+   "mask": "0xFF",
+   "size": 4,
+   "value": "0x1"
+  }
+ ],
+ "menu": [
+  {
+   "addr": "0xF0000030",
+   "mask": "0xFF",
+   "size": 4,
+   "value": "0x1"
+  }
+ ],
+ "pages": true,
+ "room": [
+  {
+   "addr": "0x202B5C0",
+   "mask": "0xFFFF",
+   "size": 2,
+   "value": "0x0"
+  },
+  {
+   "addr": "0x3000A52",
+   "mask": "0xFF",
+   "size": 1,
+   "value": "0x0"
+  },
+  {
+   "addr": "0xF0000033",
+   "mask": "0x0",
+   "size": 4,
+   "value": "0x0"
+  }
+ ],
+ "stillPick": "STILL_FIRST",
+ "title": "Tactics Ogre: The Knight of Lodis",
+ "virt": {
+  "@fn": "to_virt"
+ }
+}

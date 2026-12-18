@@ -1,0 +1,12 @@
+{
+ "code": "A4NJ",
+ "format": 2,
+ "memShift": 0,
+ "patch": {
+  "logo.maxY": 113,
+  "logo.minX": 0
+ },
+ "patchNoShift": [],
+ "title": "Harvest Moon: Friends of Mineral Town",
+ "variantOf": "../US/harvest-moon-friends-of-mineral-town.json"
+}

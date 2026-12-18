@@ -1,0 +1,14 @@
+{
+ "code": "AGFJ",
+ "format": 2,
+ "memShift": 0,
+ "patch": {
+  "logo.mask": "logoMaskGS2J",
+  "room.0.addr": "0x2035CFC"
+ },
+ "patchNoShift": [
+  "room.0.addr"
+ ],
+ "title": "Golden Sun: The Lost Age",
+ "variantOf": "../US/golden-sun-the-lost-age.json"
+}

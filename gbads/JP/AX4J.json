@@ -1,0 +1,30 @@
+{
+ "code": "AX4J",
+ "format": 2,
+ "memShift": 0,
+ "patch": {
+  "hud.alt.on.0.addr": "0x3003DDE",
+  "hud.keep.0.addr": "0x3003DDE",
+  "hud.on.0.addr": "0x3003DDE",
+  "live.0.addr": "0x3003DDE",
+  "logoIf.0.addr": "0x3003DDE",
+  "menu.0.addr": "0x3003DDE",
+  "pick": null,
+  "room.0.addr": "0x3003DE0",
+  "room.1.addr": "0x3003DE4",
+  "room.2.addr": "0x3003E46"
+ },
+ "patchNoShift": [
+  "live.0.addr",
+  "room.0.addr",
+  "room.1.addr",
+  "room.2.addr",
+  "menu.0.addr",
+  "hud.on.0.addr",
+  "hud.alt.on.0.addr",
+  "hud.keep.0.addr",
+  "logoIf.0.addr"
+ ],
+ "title": "Super Mario Advance 4: Super Mario Bros. 3",
+ "variantOf": "../US/super-mario-advance-4.json"
+}

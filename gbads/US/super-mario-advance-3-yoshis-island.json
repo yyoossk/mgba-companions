@@ -1,0 +1,144 @@
+{
+ "codes": [
+  "A3AE",
+  "A3AJ"
+ ],
+ "compose": {
+  "@fn": "sm3_compose"
+ },
+ "controls": {
+  "snes": {
+   "bottom": 1,
+   "left": 2,
+   "right": 256,
+   "top": 256,
+   "when": [
+    {
+     "addr": "0x3006AF6",
+     "mask": "0xFF",
+     "size": 1,
+     "value": "0x0"
+    }
+   ]
+  }
+ },
+ "crop": {
+  "h": 160,
+  "w": 240,
+  "x": 0,
+  "y": 0
+ },
+ "format": 2,
+ "live": [
+  {
+   "addr": "0xF0000070",
+   "mask": "0x0",
+   "size": 1,
+   "value": "0x1"
+  }
+ ],
+ "logo": {
+  "layer": 1,
+  "maxY": 64,
+  "steps": [
+   {
+    "frames": 300,
+    "keys": []
+   },
+   {
+    "frames": 5,
+    "keys": [
+     "START"
+    ]
+   },
+   {
+    "frames": 200,
+    "keys": []
+   },
+   {
+    "frames": 5,
+    "keys": [
+     "START"
+    ]
+   },
+   {
+    "frames": 200,
+    "keys": []
+   },
+   {
+    "frames": 5,
+    "keys": [
+     "A"
+    ]
+   },
+   {
+    "frames": 360,
+    "keys": []
+   }
+  ]
+ },
+ "logoIf": [
+  {
+   "addr": "0x4000000",
+   "mask": "0xFFFF",
+   "size": 2,
+   "value": "0x1800"
+  },
+  {
+   "addr": "0x400000E",
+   "mask": "0xFFFF",
+   "size": 2,
+   "value": "0x7A04"
+  }
+ ],
+ "logoIfOr": [
+  {
+   "addr": "0x3006AF6",
+   "mask": "0xFF",
+   "size": 1,
+   "value": "0x6"
+  },
+  {
+   "addr": "0x3002ECF",
+   "alt": "0x2",
+   "hasAlt": true,
+   "mask": "0xFF",
+   "range": true,
+   "size": 1,
+   "value": "0x1"
+  }
+ ],
+ "menu": [
+  {
+   "addr": "0xF0000071",
+   "mask": "0x0",
+   "size": 1,
+   "value": "0x1"
+  }
+ ],
+ "room": [
+  {
+   "addr": "0x3006AF6",
+   "mask": "0x0",
+   "size": 1,
+   "value": "0x0"
+  },
+  {
+   "addr": "0x300633C",
+   "mask": "0x0",
+   "size": 1,
+   "value": "0x0"
+  }
+ ],
+ "title": "Super Mario Advance 3: Yoshi's Island",
+ "variants": [
+  {
+   "code": "A3AP",
+   "memShift": 0,
+   "patchFn": "sm3_eur"
+  }
+ ],
+ "virt": {
+  "@fn": "sm3_virt"
+ }
+}

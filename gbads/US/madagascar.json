@@ -1,0 +1,108 @@
+{
+ "codes": [
+  "BGZE",
+  "BGZP"
+ ],
+ "format": 2,
+ "hud": {
+  "bgMask": 0,
+  "keep": [
+   {
+    "addr": "0x2007FEC",
+    "alt": "0xE",
+    "hasAlt": true,
+    "mask": "0xFF",
+    "range": true,
+    "size": 1,
+    "value": "0x2"
+   },
+   {
+    "addr": "0x4000000",
+    "alt": "0x2",
+    "hasAlt": true,
+    "mask": "0x7",
+    "range": true,
+    "size": 2,
+    "value": "0x0"
+   }
+  ],
+  "logoBelow": true,
+  "objs": [
+   {
+    "palMask": 65024,
+    "prio": 0,
+    "tileMax": 1023,
+    "tileMin": 0,
+    "x0": -64,
+    "x1": 255,
+    "y0": -64,
+    "y1": 47
+   },
+   {
+    "palMask": 65024,
+    "prio": 0,
+    "tileMax": 1023,
+    "tileMin": 0,
+    "x0": -64,
+    "x1": 255,
+    "y0": 120,
+    "y1": 255
+   }
+  ],
+  "on": [
+   {
+    "addr": "0x2007FEC",
+    "alt": "0xF",
+    "hasAlt": true,
+    "mask": "0xFF",
+    "size": 1,
+    "value": "0xD"
+   },
+   {
+    "addr": "0x4000000",
+    "mask": "0x1000",
+    "size": 2,
+    "value": "0x1000"
+   }
+  ]
+ },
+ "logo": {
+  "layers": 16,
+  "maxY": 86,
+  "steps": [
+   {
+    "frames": 1100,
+    "keys": []
+   }
+  ]
+ },
+ "logoOnly": true,
+ "title": "Madagascar",
+ "variants": [
+  {
+   "code": "BGZX",
+   "memShift": 0,
+   "patchFn": "mdg_lang"
+  },
+  {
+   "code": "BGZI",
+   "memShift": 0,
+   "patchFn": "mdg_eu"
+  },
+  {
+   "code": "BGZH",
+   "memShift": 0,
+   "patchFn": "mdg_eu"
+  },
+  {
+   "code": "BGZS",
+   "memShift": 0,
+   "patchFn": "mdg_eu"
+  },
+  {
+   "code": "BGZJ",
+   "memShift": 0,
+   "patchFn": "mdg_jpn"
+  }
+ ]
+}

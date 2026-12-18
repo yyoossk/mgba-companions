@@ -1,0 +1,80 @@
+{
+ "altHere": {
+  "@fn": "m3_alt_here"
+ },
+ "codes": [
+  "A3UJ"
+ ],
+ "composePages": {
+  "@fn": "m3_compose"
+ },
+ "crop": {
+  "h": 160,
+  "w": 240,
+  "x": 0,
+  "y": 0
+ },
+ "format": 2,
+ "live": [
+  {
+   "addr": "0xF0000060",
+   "mask": "0xFF",
+   "size": 4,
+   "value": "0x0"
+  }
+ ],
+ "logo": {
+  "blackIsClear": true,
+  "layer": 3,
+  "maxY": 160,
+  "steps": [
+   {
+    "frames": 200,
+    "keys": []
+   },
+   {
+    "frames": 4,
+    "keys": [
+     "A"
+    ]
+   },
+   {
+    "frames": 400,
+    "keys": []
+   },
+   {
+    "frames": 4,
+    "keys": [
+     "A"
+    ]
+   },
+   {
+    "frames": 1800,
+    "keys": []
+   }
+  ]
+ },
+ "menu": [
+  {
+   "addr": "0xF0000060",
+   "mask": "0xFF",
+   "size": 4,
+   "value": "0x1"
+  }
+ ],
+ "onPress": true,
+ "pages": true,
+ "room": [
+  {
+   "addr": "0x201963C",
+   "mask": "0xFFFF",
+   "size": 2,
+   "value": "0x0"
+  }
+ ],
+ "stillPick": "STILL_FIRST",
+ "title": "MOTHER 3",
+ "virt": {
+  "@fn": "m3_virt"
+ }
+}

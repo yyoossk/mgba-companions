@@ -1,0 +1,70 @@
+{
+ "codes": [
+  "AH6E"
+ ],
+ "format": 2,
+ "logo": {
+  "layer": 2,
+  "mask": "logoMaskAH6",
+  "rev": 1,
+  "steps": [
+   {
+    "frames": 120,
+    "keys": []
+   }
+  ]
+ },
+ "logoOnly": true,
+ "tall": {
+  "hudBg": 0,
+  "hudRow": 160,
+  "live": {
+   "carry": {
+    "bannerTiles": [
+     768,
+     1023
+    ],
+    "banners": true,
+    "cam": 33565784,
+    "cam32": true,
+    "pauseKeep": true,
+    "plain": [
+     {
+      "addr": "0x3000CB8",
+      "mask": "0xFF",
+      "size": 1,
+      "value": "0x1"
+     }
+    ],
+    "viewLag": 1,
+    "wholeScreens": true
+   },
+   "nop": [
+    134270802,
+    134270714,
+    134270722,
+    134270770
+   ],
+   "oam": 117440512,
+   "view": 33565784,
+   "viewBg": -1
+  },
+  "on": [
+   {
+    "addr": "0x4000000",
+    "mask": "0xFFEF",
+    "size": 2,
+    "value": "0x1464"
+   },
+   {
+    "addr": "0x2002C54",
+    "mask": "0xFFFF",
+    "size": 2,
+    "value": "0x1"
+   }
+  ],
+  "onHold": 8,
+  "rows": 384
+ },
+ "title": "Hardcore Pinball"
+}

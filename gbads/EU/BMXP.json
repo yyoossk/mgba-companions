@@ -1,7 +1,22 @@
 {
- "format": 1,
- "variantOf": "../US/metroid-zero-mission.json",
  "code": "BMXP",
+ "format": 2,
  "memShift": 0,
- "title": "Metroid: Zero Mission"
+ "patch": {
+  "logo.steps": [
+   {
+    "frames": 60,
+    "keys": []
+   },
+   {
+    "frames": 4,
+    "keys": [
+     "A"
+    ]
+   }
+  ]
+ },
+ "patchNoShift": [],
+ "title": "Metroid: Zero Mission",
+ "variantOf": "../US/metroid-zero-mission.json"
 }

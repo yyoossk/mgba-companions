@@ -1,0 +1,248 @@
+{
+ "codes": [
+  "AVRE",
+  "AVRP"
+ ],
+ "format": 2,
+ "hud": {
+  "emptyIsOff": true,
+  "map": [
+   176,
+   96,
+   239,
+   159
+  ],
+  "mapAt": [
+   2,
+   120,
+   158
+  ],
+  "moves": [
+   {
+    "how": "L",
+    "toGame": true,
+    "vhow": "T",
+    "x": 7,
+    "x0": 0,
+    "x1": 80,
+    "y": 6,
+    "y0": 26,
+    "y1": 39
+   },
+   {
+    "how": "L",
+    "vhow": "T",
+    "x": 7,
+    "x0": 0,
+    "x1": 80,
+    "y": 30,
+    "y0": 42,
+    "y1": 55
+   }
+  ],
+  "objs": [
+   {
+    "palMask": 32,
+    "prio": 0,
+    "tileMax": 831,
+    "tileMin": 816,
+    "x0": -8,
+    "x1": 80,
+    "y0": -8,
+    "y1": 24
+   },
+   {
+    "palMask": 256,
+    "prio": 0,
+    "tileMax": 1015,
+    "tileMin": 1000,
+    "x0": 150,
+    "x1": 240,
+    "y0": -8,
+    "y1": 24
+   },
+   {
+    "palMask": 32,
+    "prio": 0,
+    "tileMax": 1023,
+    "tileMin": 1016,
+    "x0": -8,
+    "x1": 80,
+    "y0": 24,
+    "y1": 40
+   },
+   {
+    "palMask": 32,
+    "prio": 0,
+    "tileMax": 815,
+    "tileMin": 808,
+    "x0": -8,
+    "x1": 80,
+    "y0": 40,
+    "y1": 56
+   },
+   {
+    "palMask": 256,
+    "prio": 0,
+    "tileMax": 815,
+    "tileMin": 800,
+    "x0": 200,
+    "x1": 239,
+    "y0": 16,
+    "y1": 100
+   },
+   {
+    "palMask": 64,
+    "prio": 0,
+    "tileMax": 832,
+    "tileMin": 832,
+    "x0": 160,
+    "x1": 239,
+    "y0": 80,
+    "y1": 159
+   },
+   {
+    "palMask": 64,
+    "prio": 0,
+    "tileMax": 899,
+    "tileMin": 896,
+    "x0": 160,
+    "x1": 239,
+    "y0": 80,
+    "y1": 159
+   },
+   {
+    "palMask": 128,
+    "prio": 0,
+    "tileMax": 912,
+    "tileMin": 900,
+    "x0": 160,
+    "x1": 239,
+    "y0": 80,
+    "y1": 159
+   }
+  ],
+  "on": [
+   {
+    "addr": "0x4000004",
+    "mask": "0x20",
+    "size": 2,
+    "value": "0x20"
+   },
+   {
+    "addr": "0x4000000",
+    "mask": "0x7",
+    "size": 2,
+    "value": "0x4"
+   }
+  ]
+ },
+ "logo": {
+  "mask": "logoMaskVR3",
+  "steps": [
+   {
+    "frames": 1500,
+    "keys": []
+   },
+   {
+    "frames": 4,
+    "keys": [
+     "START"
+    ]
+   },
+   {
+    "frames": 120,
+    "keys": []
+   },
+   {
+    "frames": 4,
+    "keys": [
+     "A"
+    ]
+   },
+   {
+    "frames": 120,
+    "keys": []
+   },
+   {
+    "frames": 4,
+    "keys": [
+     "A"
+    ]
+   },
+   {
+    "frames": 120,
+    "keys": []
+   },
+   {
+    "frames": 4,
+    "keys": [
+     "A"
+    ]
+   },
+   {
+    "frames": 90,
+    "keys": []
+   },
+   {
+    "frames": 4,
+    "keys": [
+     "A"
+    ]
+   },
+   {
+    "frames": 90,
+    "keys": []
+   },
+   {
+    "frames": 4,
+    "keys": [
+     "START"
+    ]
+   },
+   {
+    "frames": 90,
+    "keys": []
+   },
+   {
+    "frames": 4,
+    "keys": [
+     "A"
+    ]
+   },
+   {
+    "frames": 90,
+    "keys": []
+   },
+   {
+    "frames": 4,
+    "keys": [
+     "A"
+    ]
+   },
+   {
+    "frames": 120,
+    "keys": []
+   },
+   {
+    "frames": 4,
+    "keys": [
+     "A"
+    ]
+   },
+   {
+    "frames": 120,
+    "keys": []
+   }
+  ]
+ },
+ "logoOnly": true,
+ "title": "V-Rally 3",
+ "variants": [
+  {
+   "code": "AVRJ",
+   "memShift": 0,
+   "patchFn": "vr3_jpn"
+  }
+ ]
+}

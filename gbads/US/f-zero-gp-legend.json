@@ -1,0 +1,196 @@
+{
+ "codes": [
+  "BFZE",
+  "BFZJ"
+ ],
+ "format": 2,
+ "hud": {
+  "emptyIsOff": true,
+  "map": [
+   0,
+   88,
+   63,
+   159
+  ],
+  "mapAt": [
+   2,
+   120,
+   159,
+   882,
+   679
+  ],
+  "moves": [
+   {
+    "how": "L",
+    "ifTile": 379,
+    "toGame": true,
+    "vhow": "B",
+    "x": 4,
+    "x0": 0,
+    "x1": 79,
+    "y": 155,
+    "y0": 12,
+    "y1": 31
+   },
+   {
+    "how": "C",
+    "vhow": "T",
+    "x": 120,
+    "x0": 150,
+    "x1": 239,
+    "y": 2,
+    "y0": 0,
+    "y1": 17
+   },
+   {
+    "how": "L",
+    "under": 2,
+    "vhow": "T",
+    "x": 0,
+    "x0": 0,
+    "x1": 79,
+    "y": 2,
+    "y0": 32,
+    "y1": 56
+   },
+   {
+    "how": 0,
+    "vhow": "T",
+    "x": 0,
+    "x0": 150,
+    "x1": 239,
+    "y": 2,
+    "y0": 18,
+    "y1": 80
+   }
+  ],
+  "objs": [
+   {
+    "palMask": 45312,
+    "prio": 0,
+    "tileMax": 380,
+    "tileMin": 350,
+    "x0": -16,
+    "x1": 239,
+    "y0": -16,
+    "y1": 56
+   },
+   {
+    "palMask": 45312,
+    "prio": 0,
+    "tileMax": 687,
+    "tileMin": 680,
+    "x0": -16,
+    "x1": 239,
+    "y0": -16,
+    "y1": 56
+   },
+   {
+    "palMask": 45312,
+    "prio": 0,
+    "tileMax": 720,
+    "tileMin": 689,
+    "x0": -16,
+    "x1": 239,
+    "y0": -16,
+    "y1": 56
+   },
+   {
+    "palMask": 45312,
+    "prio": 0,
+    "tileMax": 780,
+    "tileMin": 760,
+    "x0": -16,
+    "x1": 239,
+    "y0": -16,
+    "y1": 56
+   },
+   {
+    "palMask": 45312,
+    "prio": 0,
+    "tileMax": 1023,
+    "tileMin": 990,
+    "x0": -16,
+    "x1": 239,
+    "y0": -16,
+    "y1": 56
+   },
+   {
+    "palMask": 41216,
+    "prio": 0,
+    "tileMax": 989,
+    "tileMin": 950,
+    "x0": -16,
+    "x1": 239,
+    "y0": -16,
+    "y1": 56
+   },
+   {
+    "palMask": 4096,
+    "prio": 0,
+    "tileMax": 989,
+    "tileMin": 950,
+    "x0": 56,
+    "x1": 80,
+    "y0": -16,
+    "y1": 6
+   },
+   {
+    "palMask": 4096,
+    "prio": 0,
+    "tileMax": 989,
+    "tileMin": 950,
+    "x0": 24,
+    "x1": 48,
+    "y0": 30,
+    "y1": 38
+   },
+   {
+    "palMask": 1024,
+    "prio": 0,
+    "tileMax": 882,
+    "tileMin": 882,
+    "x0": -64,
+    "x1": 64,
+    "y0": 88,
+    "y1": 150
+   },
+   {
+    "prio": 0,
+    "tileMax": 679,
+    "tileMin": 679,
+    "x0": -16,
+    "x1": 64,
+    "y0": 88,
+    "y1": 159
+   }
+  ],
+  "offTile": 579,
+  "on": [
+   {
+    "addr": "0x4000000",
+    "mask": "0xFFFF",
+    "size": 2,
+    "value": "0x3C62"
+   }
+  ]
+ },
+ "logo": {
+  "layer": 1,
+  "steps": [
+   {
+    "frames": 640,
+    "keys": []
+   }
+  ]
+ },
+ "logoOnly": true,
+ "title": "F-Zero: GP Legend",
+ "variants": [
+  {
+   "code": "BFZP",
+   "memShift": 0,
+   "patchFn": "lang_menu"
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "code": "BPPJ",
+ "format": 2,
+ "memShift": -4256,
+ "patch": {
+  "tall.live.bound": 33752216,
+  "tall.live.rev.crc": 2455393924,
+  "tall.live.state": 33752128
+ },
+ "patchNoShift": [],
+ "title": "Pokemon Pinball: Ruby & Sapphire",
+ "variantOf": "../US/pokemon-pinball-ruby-and-sapphire.json"
+}

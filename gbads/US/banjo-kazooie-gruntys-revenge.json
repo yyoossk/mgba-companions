@@ -1,0 +1,75 @@
+{
+ "captureLayers": 16,
+ "codes": [
+  "BKZE"
+ ],
+ "composePages": {
+  "@fn": "bk_compose"
+ },
+ "crop": {
+  "h": 160,
+  "w": 240,
+  "x": 0,
+  "y": 0
+ },
+ "format": 2,
+ "live": [
+  {
+   "addr": "0x2000188",
+   "mask": "0xFF000000",
+   "size": 4,
+   "value": "0x2000000"
+  },
+  {
+   "addr": "0x203F4D8",
+   "mask": "0xFF",
+   "size": 1,
+   "value": "0x0"
+  }
+ ],
+ "logo": {
+  "layer": 1,
+  "steps": [
+   {
+    "frames": 1300,
+    "keys": []
+   }
+  ]
+ },
+ "menu": [
+  {
+   "addr": "0x2000188",
+   "mask": "0xFFFFFFFF",
+   "size": 4,
+   "value": "0x0"
+  }
+ ],
+ "pages": true,
+ "room": [
+  {
+   "addr": "0x2000004",
+   "mask": "0xFF",
+   "size": 1,
+   "value": "0x0"
+  }
+ ],
+ "stillPick": "STILL_FIRST",
+ "title": "Banjo-Kazooie: Grunty's Revenge",
+ "variants": [
+  {
+   "code": "BKZX",
+   "memShift": 0,
+   "patchFn": "bk_lang"
+  },
+  {
+   "code": "BKZI",
+   "memShift": 0,
+   "patchFn": "bk_eu"
+  },
+  {
+   "code": "BKZS",
+   "memShift": 0,
+   "patchFn": "bk_eu"
+  }
+ ]
+}

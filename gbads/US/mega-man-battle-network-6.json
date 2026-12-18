@@ -1,0 +1,97 @@
+{
+ "codes": [
+  "BR5E"
+ ],
+ "compose": {
+  "@fn": "mmbn6_compose"
+ },
+ "crop": {
+  "h": 160,
+  "w": 240,
+  "x": 0,
+  "y": 0
+ },
+ "format": 2,
+ "live": [
+  {
+   "addr": "0xF0000060",
+   "mask": "0xFF",
+   "size": 4,
+   "value": "0x4"
+  }
+ ],
+ "liveView": {
+  "@fn": "mmbn6_desc_live_view"
+ },
+ "logo": {
+  "mask": "logoMaskMMBN6GE",
+  "wait": 450
+ },
+ "menu": [
+  {
+   "addr": "0xF0000060",
+   "alt": "0x18",
+   "hasAlt": true,
+   "mask": "0xFF",
+   "size": 4,
+   "value": "0x0"
+  }
+ ],
+ "room": [
+  {
+   "addr": "0xF0000061",
+   "mask": "0x0",
+   "size": 4,
+   "value": "0x0"
+  },
+  {
+   "addr": "0xF0000062",
+   "mask": "0x0",
+   "size": 4,
+   "value": "0x0"
+  },
+  {
+   "addr": "0xF0000063",
+   "mask": "0x0",
+   "size": 4,
+   "value": "0x0"
+  },
+  {
+   "addr": "0xF0000064",
+   "mask": "0x0",
+   "size": 4,
+   "value": "0x0"
+  }
+ ],
+ "title": "Mega Man Battle Network 6",
+ "variants": [
+  {
+   "code": "BR6E",
+   "memShift": 0,
+   "patchFn": "mmbn6_br6e"
+  },
+  {
+   "code": "BR5P",
+   "memShift": 0,
+   "patchFn": "mmbn6_br5p"
+  },
+  {
+   "code": "BR6P",
+   "memShift": 0,
+   "patchFn": "mmbn6_br6p"
+  },
+  {
+   "code": "BR5J",
+   "memShift": 0,
+   "patchFn": "mmbn6_br5j"
+  },
+  {
+   "code": "BR6J",
+   "memShift": 0,
+   "patchFn": "mmbn6_br6j"
+  }
+ ],
+ "virt": {
+  "@fn": "mmbn6_virt"
+ }
+}

@@ -1,7 +1,127 @@
 {
- "format": 1,
- "variantOf": "../US/zelda-a-link-to-the-past.json",
  "code": "AZLP",
+ "format": 2,
  "memShift": 0,
- "title": "The Legend of Zelda: A Link to the Past"
+ "patch": {
+  "listName": "Legend of Zelda, The - A Link to the Past (Europe)",
+  "logo.steps": [
+   {
+    "frames": 4,
+    "keys": [
+     "A"
+    ]
+   },
+   {
+    "frames": 60,
+    "keys": []
+   },
+   {
+    "frames": 400,
+    "keys": []
+   },
+   {
+    "frames": 4,
+    "keys": [
+     "A"
+    ]
+   },
+   {
+    "frames": 60,
+    "keys": []
+   },
+   {
+    "frames": 4,
+    "keys": [
+     "A"
+    ]
+   },
+   {
+    "frames": 20,
+    "keys": []
+   },
+   {
+    "frames": 4,
+    "keys": [
+     "A"
+    ]
+   },
+   {
+    "frames": 20,
+    "keys": []
+   },
+   {
+    "frames": 4,
+    "keys": [
+     "A"
+    ]
+   },
+   {
+    "frames": 20,
+    "keys": []
+   },
+   {
+    "frames": 4,
+    "keys": [
+     "START"
+    ]
+   },
+   {
+    "frames": 20,
+    "keys": []
+   },
+   {
+    "frames": 4,
+    "keys": [
+     "A"
+    ]
+   },
+   {
+    "frames": 120,
+    "keys": []
+   },
+   {
+    "frames": 4,
+    "keys": [
+     "A"
+    ]
+   },
+   {
+    "frames": 120,
+    "keys": []
+   },
+   {
+    "frames": 4,
+    "keys": [
+     "A"
+    ]
+   },
+   {
+    "frames": 120,
+    "keys": []
+   },
+   {
+    "frames": 4,
+    "keys": [
+     "A"
+    ]
+   },
+   {
+    "frames": 200,
+    "keys": []
+   },
+   {
+    "frames": 4,
+    "keys": [
+     "A"
+    ]
+   },
+   {
+    "frames": 900,
+    "keys": []
+   }
+  ]
+ },
+ "patchNoShift": [],
+ "title": "The Legend of Zelda: A Link to the Past",
+ "variantOf": "../US/zelda-a-link-to-the-past.json"
 }

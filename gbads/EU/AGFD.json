@@ -1,0 +1,11 @@
+{
+ "code": "AGFD",
+ "format": 2,
+ "memShift": 0,
+ "patch": {
+  "logo.mask": "logoMaskGS2D"
+ },
+ "patchNoShift": [],
+ "title": "Golden Sun: The Lost Age",
+ "variantOf": "../US/golden-sun-the-lost-age.json"
+}

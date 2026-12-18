@@ -1,0 +1,162 @@
+{
+ "codes": [
+  "AGWE",
+  "AGWP"
+ ],
+ "format": 2,
+ "hud": {
+  "backdrop": 3,
+  "backdropHud": true,
+  "backdropRows": 66,
+  "backdropTop": 2,
+  "backdropWhen": [
+   {
+    "addr": "0x30069EC",
+    "alt": "0xFF",
+    "hasAlt": true,
+    "mask": "0xFF",
+    "range": true,
+    "size": 1,
+    "value": "0x7"
+   }
+  ],
+  "bgMask": 2,
+  "bgPrioBelow": 1,
+  "black": true,
+  "emptyIsOff": true,
+  "freeze": [
+   {
+    "addr": "0x3000950",
+    "mask": "0xFF",
+    "size": 1,
+    "value": "0x1"
+   }
+  ],
+  "freezeTail": 1,
+  "map": [
+   4,
+   64,
+   19,
+   123
+  ],
+  "mapAt": [
+   2,
+   120,
+   130
+  ],
+  "moves": [
+   {
+    "how": "L",
+    "toGame": true,
+    "vhow": 0,
+    "x": 0,
+    "x0": 148,
+    "x1": 239,
+    "y": 0,
+    "y0": 0,
+    "y1": 16
+   },
+   {
+    "how": 0,
+    "toGame": true,
+    "vhow": 0,
+    "x": 0,
+    "x0": 148,
+    "x1": 239,
+    "y": 0,
+    "y0": 120,
+    "y1": 159
+   },
+   {
+    "how": "C",
+    "vhow": 0,
+    "x": 120,
+    "x0": 0,
+    "x1": 140,
+    "y": 0,
+    "y0": 0,
+    "y1": 16
+   },
+   {
+    "how": "C",
+    "vhow": 0,
+    "x": 120,
+    "x0": 0,
+    "x1": 140,
+    "y": 0,
+    "y0": 136,
+    "y1": 159
+   }
+  ],
+  "objs": [
+   {
+    "palMask": 49152,
+    "prio": 0,
+    "tileMax": 995,
+    "tileMin": 640,
+    "x0": -8,
+    "x1": 239,
+    "y0": -8,
+    "y1": 16
+   },
+   {
+    "palMask": 8192,
+    "prio": 0,
+    "tileMax": 650,
+    "tileMin": 635,
+    "x0": 0,
+    "x1": 24,
+    "y0": 60,
+    "y1": 128
+   },
+   {
+    "palMask": 32768,
+    "prio": 0,
+    "tileMax": 995,
+    "tileMin": 890,
+    "x0": 50,
+    "x1": 239,
+    "y0": 120,
+    "y1": 160
+   }
+  ],
+  "on": [
+   {
+    "addr": "0x4000000",
+    "mask": "0x7",
+    "size": 2,
+    "value": "0x1"
+   },
+   {
+    "addr": "0x400000A",
+    "mask": "0xFFFF",
+    "size": 2,
+    "value": "0x5E48"
+   },
+   {
+    "addr": "0x3001A42",
+    "alt": "0x3",
+    "hasAlt": true,
+    "mask": "0xFF",
+    "range": true,
+    "size": 1,
+    "value": "0x0"
+   }
+  ],
+  "redraw": true
+ },
+ "logo": {
+  "layers": 16,
+  "maxY": 85,
+  "wait": 1200
+ },
+ "logoOnly": true,
+ "title": "GT Advance 2: Rally Racing",
+ "variants": [
+  {
+   "code": "AR7J",
+   "memShift": 0,
+   "patchFn": "gt2_jpn"
+  }
+ ]
+}

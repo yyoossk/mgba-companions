@@ -1,1 +1,91 @@
-{"bgColor":"0x000000","codes":["ASEE"],"crop":{"h":160,"w":240,"x":0,"y":0},"format":1,"live":[{"addr":"0x04000000","mask":"0x1007","size":2,"value":"0x1000"},{"addr":"0x03002170","mask":"0xFFFF","size":2,"value":"0x612C"}],"maxDiff":40,"mem":[{"addr":"0x04000000","mask":"0xFFFF","size":2,"value":"0x1444"},{"addr":"0x03002170","mask":"0xFFFF","size":2,"value":"0x612C"}],"menu":[{"addr":"0x03002170","mask":"0xFFFF","size":2,"value":"0x420C"}],"minForeground":20000,"note":"The captured screen is the Select menu, shown whole.","open":[{"frames":3,"keys":["SELECT"]}],"openWithin":40,"settleMax":120,"stableFrames":4,"title":"Spider-Man: Mysterio's Menace","tolerance":8,"variants":[{"code":"ASEJ","memShift":0}]}
+{
+ "bgColor": "0x0",
+ "codes": [
+  "ASEE"
+ ],
+ "crop": {
+  "h": 160,
+  "w": 240,
+  "x": 0,
+  "y": 0
+ },
+ "format": 2,
+ "live": [
+  {
+   "addr": "0x4000000",
+   "mask": "0x1007",
+   "size": 2,
+   "value": "0x1000"
+  },
+  {
+   "addr": "0x3002170",
+   "mask": "0xFFFF",
+   "size": 2,
+   "value": "0x612C"
+  }
+ ],
+ "logo": {
+  "layers": 16,
+  "maxY": 70,
+  "steps": [
+   {
+    "frames": 560,
+    "keys": []
+   },
+   {
+    "frames": 4,
+    "keys": [
+     "START"
+    ]
+   },
+   {
+    "frames": 150,
+    "keys": []
+   }
+  ]
+ },
+ "maxDiff": 40,
+ "mem": [
+  {
+   "addr": "0x4000000",
+   "mask": "0xFFFF",
+   "size": 2,
+   "value": "0x1444"
+  },
+  {
+   "addr": "0x3002170",
+   "mask": "0xFFFF",
+   "size": 2,
+   "value": "0x612C"
+  }
+ ],
+ "menu": [
+  {
+   "addr": "0x3002170",
+   "mask": "0xFFFF",
+   "size": 2,
+   "value": "0x420C"
+  }
+ ],
+ "minForeground": 20000,
+ "open": [
+  {
+   "frames": 3,
+   "keys": [
+    "SELECT"
+   ]
+  }
+ ],
+ "openWithin": 40,
+ "settleMax": 120,
+ "stableFrames": 4,
+ "title": "Spider-Man: Mysterio's Menace",
+ "tolerance": 8,
+ "variants": [
+  {
+   "code": "ASEJ",
+   "memShift": 0,
+   "patchFn": "smm_jpn"
+  }
+ ]
+}

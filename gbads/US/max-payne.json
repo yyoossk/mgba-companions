@@ -1,0 +1,286 @@
+{
+ "codes": [
+  "BMEE"
+ ],
+ "format": 2,
+ "hud": {
+  "bgMask": 0,
+  "freeze": [
+   {
+    "addr": "0x500021E",
+    "alt": "0x7BDD",
+    "hasAlt": true,
+    "mask": "0x7FFF",
+    "range": true,
+    "size": 2,
+    "value": "0x0"
+   }
+  ],
+  "freezeOr": [
+   {
+    "addr": "0x7000000",
+    "mask": "0xC0FF",
+    "size": 2,
+    "value": "0x4044"
+   },
+   {
+    "addr": "0x7000002",
+    "mask": "0xC1FF",
+    "size": 2,
+    "value": "0x4000"
+   }
+  ],
+  "logoAbove": 21,
+  "logoBelow": true,
+  "logoLeft": 4,
+  "logoTop": 4,
+  "moves": [
+   {
+    "how": "L",
+    "scale": 2,
+    "vhow": "B",
+    "x": 4,
+    "x0": 0,
+    "x1": 119,
+    "y": 157,
+    "y0": 104,
+    "y1": 159
+   },
+   {
+    "how": "R",
+    "scale": 2,
+    "vhow": "B",
+    "x": 237,
+    "x0": 120,
+    "x1": 239,
+    "y": 157,
+    "y0": 104,
+    "y1": 159
+   },
+   {
+    "how": "R",
+    "scale": 2,
+    "vhow": "T",
+    "x": 237,
+    "x0": 120,
+    "x1": 239,
+    "y": 0,
+    "y0": 0,
+    "y1": 20
+   }
+  ],
+  "objs": [
+   {
+    "palMask": 0,
+    "prio": 0,
+    "shapes": 1024,
+    "tagged": 0,
+    "tileMax": 1023,
+    "tileMin": 0,
+    "x0": 2,
+    "x1": 2,
+    "y0": 120,
+    "y1": 120
+   },
+   {
+    "palMask": 0,
+    "prio": 0,
+    "shapes": 256,
+    "tagged": 0,
+    "tileMax": 1023,
+    "tileMin": 0,
+    "x0": 8,
+    "x1": 8,
+    "y0": 120,
+    "y1": 136
+   },
+   {
+    "palMask": 0,
+    "prio": 0,
+    "shapes": 512,
+    "tagged": 0,
+    "tileMax": 1023,
+    "tileMin": 0,
+    "x0": 18,
+    "x1": 18,
+    "y0": 130,
+    "y1": 130
+   },
+   {
+    "palMask": 0,
+    "prio": 0,
+    "shapes": 256,
+    "tagged": 0,
+    "tileMax": 1023,
+    "tileMin": 0,
+    "x0": 26,
+    "x1": 26,
+    "y0": 131,
+    "y1": 131
+   },
+   {
+    "palMask": 0,
+    "prio": 0,
+    "shapes": 1,
+    "tagged": 0,
+    "tileMax": 1023,
+    "tileMin": 0,
+    "x0": 36,
+    "x1": 36,
+    "y0": 139,
+    "y1": 139
+   },
+   {
+    "palMask": 0,
+    "prio": 0,
+    "shapes": 64,
+    "tagged": 0,
+    "tileMax": 1023,
+    "tileMin": 0,
+    "x0": 142,
+    "x1": 142,
+    "y0": 142,
+    "y1": 142
+   },
+   {
+    "palMask": 0,
+    "prio": 0,
+    "shapes": 64,
+    "tagged": 0,
+    "tileMax": 1023,
+    "tileMin": 0,
+    "x0": 174,
+    "x1": 174,
+    "y0": 142,
+    "y1": 142
+   },
+   {
+    "palMask": 0,
+    "prio": 0,
+    "shapes": 64,
+    "tagged": 0,
+    "tileMax": 1023,
+    "tileMin": 0,
+    "x0": 206,
+    "x1": 206,
+    "y0": 142,
+    "y1": 142
+   },
+   {
+    "palMask": 0,
+    "prio": 0,
+    "shapes": 64,
+    "tagged": 0,
+    "tileMax": 1023,
+    "tileMin": 0,
+    "x0": 158,
+    "x1": 158,
+    "y0": 126,
+    "y1": 126
+   },
+   {
+    "palMask": 0,
+    "prio": 0,
+    "shapes": 64,
+    "tagged": 0,
+    "tileMax": 1023,
+    "tileMin": 0,
+    "x0": 190,
+    "x1": 190,
+    "y0": 126,
+    "y1": 126
+   },
+   {
+    "palMask": 0,
+    "prio": 0,
+    "shapes": 2,
+    "tagged": 0,
+    "tileMax": 1023,
+    "tileMin": 0,
+    "x0": 222,
+    "x1": 222,
+    "y0": 126,
+    "y1": 126
+   },
+   {
+    "palMask": 0,
+    "prio": 0,
+    "shapes": 256,
+    "tagged": 0,
+    "tileMax": 1023,
+    "tileMin": 0,
+    "x0": 195,
+    "x1": 227,
+    "y0": 0,
+    "y1": 3
+   }
+  ],
+  "on": [
+   {
+    "addr": "0x4000000",
+    "mask": "0x1007",
+    "size": 2,
+    "value": "0x1000"
+   }
+  ],
+  "onLost": 4,
+  "onWith": [
+   2,
+   120,
+   2,
+   120,
+   0,
+   1023,
+   0,
+   0,
+   0,
+   1024
+  ],
+  "stay": [
+   {
+    "addr": "0x7000000",
+    "mask": "0xC0FF",
+    "size": 2,
+    "value": "0x4044"
+   },
+   {
+    "addr": "0x7000002",
+    "mask": "0xC1FF",
+    "size": 2,
+    "value": "0x4000"
+   }
+  ]
+ },
+ "logo": {
+  "clearBlack": true,
+  "layer": 0,
+  "maxX": 108,
+  "maxY": 40,
+  "rev": 1,
+  "steps": [
+   {
+    "frames": 1100,
+    "keys": []
+   },
+   {
+    "frames": 4,
+    "keys": [
+     "A"
+    ]
+   },
+   {
+    "frames": 150,
+    "keys": []
+   }
+  ]
+ },
+ "logoOnly": true,
+ "title": "Max Payne",
+ "variants": [
+  {
+   "code": "BMEP",
+   "memShift": 0,
+   "patchFn": "mp_eur"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "code": "B8CP",
+ "format": 2,
+ "memShift": 0,
+ "patch": {
+  "combat.0.addr": "0x203A3E7",
+  "live.0.addr": "0x203A3E4",
+  "logo.steps.0": [
+   0,
+   100
+  ],
+  "logo.steps.1": [
+   1,
+   4
+  ],
+  "logo.steps.2": [
+   0,
+   746
+  ],
+  "logo.wait": 0
+ },
+ "patchNoShift": [
+  "live.0.addr",
+  "combat.0.addr"
+ ],
+ "title": "Kingdom Hearts: Chain of Memories",
+ "variantOf": "../US/kingdom-hearts-chain-of-memories.json"
+}

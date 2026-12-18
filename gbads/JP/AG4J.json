@@ -1,0 +1,21 @@
+{
+ "code": "AG4J",
+ "format": 2,
+ "memShift": 0,
+ "patch": {
+  "hud.logoTop": 2,
+  "listName": "Gojira: Kaijuu Dairantou Advance (Japan)",
+  "logo.edgeClear": [],
+  "logo.hide.0.tileMin": 538,
+  "logo.maxY": 119,
+  "logo.steps": [
+   {
+    "frames": 1500,
+    "keys": []
+   }
+  ]
+ },
+ "patchNoShift": [],
+ "title": "Godzilla: Domination!",
+ "variantOf": "../US/godzilla-domination.json"
+}

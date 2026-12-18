@@ -1,0 +1,13 @@
+{
+ "code": "AGSD",
+ "format": 2,
+ "memShift": 0,
+ "patch": {
+  "combat.1.addr": "0x3001822"
+ },
+ "patchNoShift": [
+  "combat.1.addr"
+ ],
+ "title": "Golden Sun",
+ "variantOf": "../US/golden-sun.json"
+}

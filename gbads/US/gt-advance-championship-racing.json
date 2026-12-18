@@ -1,0 +1,174 @@
+{
+ "codes": [
+  "ACAE"
+ ],
+ "format": 2,
+ "hud": {
+  "backdrop": 3,
+  "backdropHud": true,
+  "backdropRows": 64,
+  "backdropWhen": [
+   {
+    "addr": "0x3005628",
+    "mask": "0xFF",
+    "size": 1,
+    "value": "0x0"
+   },
+   {
+    "addr": "0x4000054",
+    "mask": "0x1F",
+    "size": 2,
+    "value": "0x0"
+   }
+  ],
+  "bgMask": 2,
+  "bgPrioBelow": 1,
+  "black": true,
+  "emptyIsOff": true,
+  "freeze": [
+   {
+    "addr": "0x3005D0C",
+    "mask": "0xFF",
+    "size": 1,
+    "value": "0x1"
+   }
+  ],
+  "freezeTail": 1,
+  "map": [
+   0,
+   16,
+   63,
+   79
+  ],
+  "mapAt": {
+   "bottom": 142,
+   "cx": 120,
+   "scale": 2,
+   "slide": [
+    -256,
+    8,
+    72,
+    88,
+    780,
+    860,
+    0,
+    3072
+   ],
+   "top": 15,
+   "under": true,
+   "with": [
+    0,
+    16,
+    0,
+    16,
+    788,
+    788,
+    0,
+    1024
+   ]
+  },
+  "moves": [
+   {
+    "how": "L",
+    "toGame": true,
+    "vhow": 0,
+    "x": 0,
+    "x0": 117,
+    "x1": 179,
+    "y": 0,
+    "y0": 0,
+    "y1": 15
+   },
+   {
+    "how": 0,
+    "toGame": true,
+    "vhow": 0,
+    "x": 0,
+    "x0": 140,
+    "x1": 239,
+    "y": 0,
+    "y0": 100,
+    "y1": 159
+   }
+  ],
+  "objs": [
+   {
+    "palMask": 384,
+    "prio": 0,
+    "tileMax": 770,
+    "tileMin": 660,
+    "x0": -8,
+    "x1": 239,
+    "y0": -8,
+    "y1": 16
+   },
+   {
+    "palMask": 3072,
+    "prio": 0,
+    "tileMax": 860,
+    "tileMin": 780,
+    "x0": -256,
+    "x1": 72,
+    "y0": 8,
+    "y1": 88
+   },
+   {
+    "palMask": 128,
+    "prio": 0,
+    "tileMax": 710,
+    "tileMin": 660,
+    "x0": -8,
+    "x1": 139,
+    "y0": 130,
+    "y1": 160
+   },
+   {
+    "palMask": 640,
+    "prio": 0,
+    "tileMax": 780,
+    "tileMin": 660,
+    "x0": 140,
+    "x1": 239,
+    "y0": 100,
+    "y1": 160
+   }
+  ],
+  "on": [
+   {
+    "addr": "0x4000000",
+    "mask": "0x7",
+    "size": 2,
+    "value": "0x1"
+   },
+   {
+    "addr": "0x400000A",
+    "mask": "0xFFFF",
+    "size": 2,
+    "value": "0x5E48"
+   },
+   {
+    "addr": "0x3001220",
+    "alt": "0x2",
+    "hasAlt": true,
+    "mask": "0xFF",
+    "range": true,
+    "size": 1,
+    "value": "0x0"
+   }
+  ],
+  "redraw": true
+ },
+ "logo": {
+  "mask": "logoMaskGT1",
+  "wait": 840
+ },
+ "logoOnly": true,
+ "title": "GT Advance Championship Racing",
+ "variants": [
+  {
+   "code": "AG7J",
+   "memShift": 0,
+   "patchFn": "gt1_jpn"
+  }
+ ]
+}

@@ -1,0 +1,208 @@
+{
+ "codes": [
+  "B3SE",
+  "B3SP",
+  "B3SJ"
+ ],
+ "format": 2,
+ "hud": {
+  "card": {
+   "at": 165,
+   "drop": [
+    {
+     "addr": "0x30008AA",
+     "alt": "0x2",
+     "hasAlt": true,
+     "mask": "0xFF",
+     "range": true,
+     "size": 1,
+     "value": "0x1"
+    }
+   ],
+   "hide": [
+    {
+     "palMask": 0,
+     "prio": 1,
+     "tileMax": 1023,
+     "tileMin": 0,
+     "x0": -64,
+     "x1": 255,
+     "y0": -64,
+     "y1": 175
+    },
+    {
+     "palMask": 0,
+     "prio": 2,
+     "tileMax": 1023,
+     "tileMin": 0,
+     "x0": -64,
+     "x1": 255,
+     "y0": -64,
+     "y1": 175
+    },
+    {
+     "palMask": 192,
+     "prio": 0,
+     "tileMax": 711,
+     "tileMin": 0,
+     "x0": -64,
+     "x1": 255,
+     "y0": -64,
+     "y1": 175
+    },
+    {
+     "palMask": 65023,
+     "prio": 3,
+     "tileMax": 1023,
+     "tileMin": 0,
+     "x0": -64,
+     "x1": 255,
+     "y0": -64,
+     "y1": 175
+    },
+    {
+     "palMask": 64831,
+     "prio": 0,
+     "tileMax": 1023,
+     "tileMin": 0,
+     "x0": -64,
+     "x1": 255,
+     "y0": -64,
+     "y1": 175
+    }
+   ],
+   "hideTillTake": true,
+   "pal": 9,
+   "poke": [
+    50342908,
+    16
+   ],
+   "pre": [
+    {
+     "addr": "0x3002BF8",
+     "mask": "0xFFFF",
+     "size": 2,
+     "value": "0x3FEF"
+    },
+    {
+     "addr": "0x3002BFC",
+     "mask": "0x1F",
+     "size": 2,
+     "value": "0x10"
+    }
+   ],
+   "prio1": 4,
+   "tile": 620,
+   "tileMax": 623,
+   "whole": true
+  },
+  "objs": [
+   {
+    "palMask": 192,
+    "prio": 0,
+    "tileMax": 511,
+    "tileMin": 448,
+    "x0": -64,
+    "x1": 255,
+    "y0": -64,
+    "y1": 175
+   },
+   {
+    "palMask": 64,
+    "prio": 0,
+    "tileMax": 711,
+    "tileMin": 600,
+    "x0": -64,
+    "x1": 255,
+    "y0": -64,
+    "y1": 175
+   }
+  ],
+  "on": [
+   {
+    "addr": "0x4000000",
+    "alt": "0x201",
+    "hasAlt": true,
+    "mask": "0xE07",
+    "size": 2,
+    "value": "0xE00"
+   },
+   {
+    "addr": "0x4000000",
+    "alt": "0x4800",
+    "hasAlt": true,
+    "mask": "0x4800",
+    "range": true,
+    "size": 2,
+    "value": "0x800"
+   },
+   {
+    "addr": "0x30008A3",
+    "mask": "0xFF",
+    "size": 1,
+    "value": "0x0"
+   },
+   {
+    "addr": "0x30008AA",
+    "alt": "0x7",
+    "hasAlt": true,
+    "mask": "0xFF",
+    "range": true,
+    "size": 1,
+    "value": "0x1"
+   }
+  ]
+ },
+ "logo": {
+  "layer": 1,
+  "maxY": 110,
+  "steps": [
+   {
+    "frames": 60,
+    "keys": []
+   },
+   {
+    "frames": 3,
+    "keys": [
+     "A"
+    ]
+   },
+   {
+    "frames": 69,
+    "keys": []
+   },
+   {
+    "frames": 3,
+    "keys": [
+     "A"
+    ]
+   },
+   {
+    "frames": 29,
+    "keys": []
+   },
+   {
+    "frames": 3,
+    "keys": [
+     "START"
+    ]
+   },
+   {
+    "frames": 29,
+    "keys": []
+   },
+   {
+    "frames": 3,
+    "keys": [
+     "A"
+    ]
+   },
+   {
+    "frames": 2650,
+    "keys": []
+   }
+  ]
+ },
+ "logoOnly": true,
+ "title": "Sonic Advance 3"
+}

@@ -1,0 +1,131 @@
+{
+ "codes": [
+  "AGFE"
+ ],
+ "combat": [
+  {
+   "addr": "0x2030012",
+   "mask": "0xFF",
+   "size": 1,
+   "value": "0x0"
+  },
+  {
+   "addr": "0x2000420",
+   "mask": "0xFFFF",
+   "size": 2,
+   "value": "0x1FE"
+  }
+ ],
+ "composePages": {
+  "@fn": "gs2_compose"
+ },
+ "crop": {
+  "h": 160,
+  "w": 240,
+  "x": 0,
+  "y": 0
+ },
+ "format": 2,
+ "live": [
+  {
+   "addr": "0xF0000050",
+   "mask": "0xFF",
+   "size": 4,
+   "value": "0x0"
+  }
+ ],
+ "logo": {
+  "mask": "logoMaskGS2E",
+  "patch": [
+   {
+    "addr": "0x80382F0",
+    "bytes": [
+     1,
+     32,
+     112,
+     71
+    ],
+    "len": 4,
+    "orig": [
+     0,
+     76,
+     32,
+     71
+    ]
+   }
+  ],
+  "rev": 3,
+  "steps": [
+   {
+    "frames": 600,
+    "keys": []
+   },
+   {
+    "frames": 4,
+    "keys": [
+     "START"
+    ]
+   },
+   {
+    "frames": 120,
+    "keys": []
+   }
+  ]
+ },
+ "menu": [
+  {
+   "addr": "0xF0000051",
+   "mask": "0xFF",
+   "size": 4,
+   "value": "0x1"
+  }
+ ],
+ "pages": true,
+ "pagesRestart": true,
+ "room": [
+  {
+   "addr": "0x2035EFC",
+   "mask": "0xFF",
+   "size": 1,
+   "value": "0x0"
+  },
+  {
+   "addr": "0x2030012",
+   "mask": "0xFF",
+   "size": 1,
+   "value": "0x0"
+  }
+ ],
+ "stillPick": "STILL_FIRST",
+ "title": "Golden Sun: The Lost Age",
+ "variants": [
+  {
+   "code": "AGFD",
+   "memShift": 0,
+   "patchFn": "gs2_ger"
+  },
+  {
+   "code": "AGFF",
+   "memShift": 0,
+   "patchFn": "gs2_fra"
+  },
+  {
+   "code": "AGFI",
+   "memShift": 0,
+   "patchFn": "gs2_ita"
+  },
+  {
+   "code": "AGFS",
+   "memShift": 0,
+   "patchFn": "gs2_spa"
+  },
+  {
+   "code": "AGFJ",
+   "memShift": 0,
+   "patchFn": "gs2_jpn"
+  }
+ ],
+ "virt": {
+  "@fn": "gs2_virt"
+ }
+}

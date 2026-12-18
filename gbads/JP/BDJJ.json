@@ -1,0 +1,16 @@
+{
+ "code": "BDJJ",
+ "format": 2,
+ "memShift": 0,
+ "patch": {
+  "logo.steps": [
+   {
+    "frames": 1000,
+    "keys": []
+   }
+  ]
+ },
+ "patchNoShift": [],
+ "title": "Digimon Racing",
+ "variantOf": "../US/digimon-racing.json"
+}

@@ -1,0 +1,91 @@
+{
+ "codes": [
+  "B4WE"
+ ],
+ "compose": {
+  "@fn": "mmbn4_compose"
+ },
+ "crop": {
+  "h": 160,
+  "w": 240,
+  "x": 0,
+  "y": 0
+ },
+ "format": 2,
+ "live": [
+  {
+   "addr": "0x200A7E0",
+   "mask": "0xFF",
+   "size": 1,
+   "value": "0x4"
+  }
+ ],
+ "liveView": {
+  "@fn": "mmbn4_desc_live_view"
+ },
+ "logo": {
+  "mask": "logoMaskMMBN4WE",
+  "wait": 450
+ },
+ "menu": [
+  {
+   "addr": "0x200A7E0",
+   "alt": "0x18",
+   "hasAlt": true,
+   "mask": "0xFF",
+   "size": 1,
+   "value": "0x0"
+  }
+ ],
+ "room": [
+  {
+   "addr": "0xF0000040",
+   "mask": "0x0",
+   "size": 4,
+   "value": "0x0"
+  },
+  {
+   "addr": "0xF0000041",
+   "mask": "0x0",
+   "size": 4,
+   "value": "0x0"
+  },
+  {
+   "addr": "0xF0000042",
+   "mask": "0x0",
+   "size": 4,
+   "value": "0x0"
+  }
+ ],
+ "title": "Mega Man Battle Network 4",
+ "variants": [
+  {
+   "code": "B4BE",
+   "memShift": 0,
+   "patchFn": "mmbn4_b4be"
+  },
+  {
+   "code": "B4WP",
+   "memShift": 0,
+   "patchFn": "mmbn4_b4wp"
+  },
+  {
+   "code": "B4BP",
+   "memShift": 0,
+   "patchFn": "mmbn4_b4bp"
+  },
+  {
+   "code": "B4WJ",
+   "memShift": 0,
+   "patchFn": "mmbn4_b4wj"
+  },
+  {
+   "code": "B4BJ",
+   "memShift": 0,
+   "patchFn": "mmbn4_b4bj"
+  }
+ ],
+ "virt": {
+  "@fn": "mmbn4_virt"
+ }
+}

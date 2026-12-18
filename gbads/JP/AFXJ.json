@@ -1,0 +1,15 @@
+{
+ "code": "AFXJ",
+ "format": 2,
+ "memShift": 0,
+ "patch": {
+  "room.0.addr": "0x200F674",
+  "room.1.addr": "0x200F596"
+ },
+ "patchNoShift": [
+  "room.0.addr",
+  "room.1.addr"
+ ],
+ "title": "Final Fantasy Tactics Advance",
+ "variantOf": "../US/final-fantasy-tactics-advance.json"
+}

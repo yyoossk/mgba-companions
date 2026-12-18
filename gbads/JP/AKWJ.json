@@ -1,0 +1,13 @@
+{
+ "code": "AKWJ",
+ "format": 2,
+ "memShift": 0,
+ "patch": {
+  "hud.backdropWhen.0.addr": "0x201BF22"
+ },
+ "patchNoShift": [
+  "hud.backdropWhen.0.addr"
+ ],
+ "title": "Konami Krazy Racers",
+ "variantOf": "../US/konami-krazy-racers.json"
+}

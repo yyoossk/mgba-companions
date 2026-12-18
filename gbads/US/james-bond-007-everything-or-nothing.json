@@ -1,0 +1,131 @@
+{
+ "codes": [
+  "BJBE"
+ ],
+ "compose": {
+  "@fn": "eon_compose"
+ },
+ "crop": {
+  "h": 160,
+  "w": 240,
+  "x": 0,
+  "y": 0
+ },
+ "format": 2,
+ "hud": {
+  "black": true,
+  "freeze": [
+   {
+    "addr": "0xF00000E5",
+    "mask": "0xFF",
+    "size": 4,
+    "value": "0x1"
+   }
+  ],
+  "keep": [
+   {
+    "addr": "0xF00000E2",
+    "mask": "0xFF",
+    "size": 4,
+    "value": "0x1"
+   }
+  ],
+  "mapBelow": true,
+  "objs": [
+   {
+    "palMask": 65527,
+    "prio": 0,
+    "tileMax": 1023,
+    "tileMin": 0,
+    "x0": -64,
+    "x1": 239,
+    "y0": -32,
+    "y1": 48
+   },
+   {
+    "palMask": 8,
+    "prio": 0,
+    "shapes": 1,
+    "tagged": 0,
+    "tileMax": 1023,
+    "tileMin": 0,
+    "x0": -64,
+    "x1": 239,
+    "y0": -32,
+    "y1": 48
+   }
+  ],
+  "on": [
+   {
+    "addr": "0xF00000E1",
+    "mask": "0xFF",
+    "size": 4,
+    "value": "0x1"
+   }
+  ]
+ },
+ "interval": 120,
+ "live": [
+  {
+   "addr": "0xF00000E0",
+   "mask": "0xFF",
+   "size": 4,
+   "value": "0x1"
+  }
+ ],
+ "logo": {
+  "layer": 4,
+  "maxY": 127,
+  "steps": [
+   {
+    "frames": 300,
+    "keys": []
+   },
+   {
+    "frames": 4,
+    "keys": [
+     "A"
+    ]
+   },
+   {
+    "frames": 2000,
+    "keys": []
+   }
+  ]
+ },
+ "logoIf": [
+  {
+   "addr": "0xF00000E4",
+   "mask": "0xFF",
+   "size": 4,
+   "value": "0x1"
+  }
+ ],
+ "menu": [
+  {
+   "addr": "0xF00000E3",
+   "mask": "0xFF",
+   "size": 4,
+   "value": "0x1"
+  }
+ ],
+ "room": [
+  {
+   "addr": "0xF00000E0",
+   "mask": "0x0",
+   "size": 4,
+   "value": "0x0"
+  }
+ ],
+ "title": "James Bond 007: Everything or Nothing",
+ "variants": [
+  {
+   "code": "BJBJ",
+   "memShift": 0,
+   "patchFn": "eon_jpn"
+  }
+ ],
+ "virt": {
+  "@fn": "eon_virt"
+ }
+}

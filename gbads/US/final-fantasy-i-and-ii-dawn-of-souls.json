@@ -1,0 +1,72 @@
+{
+ "codes": [
+  "BFFE"
+ ],
+ "composePages": {
+  "@fn": "ff_pages"
+ },
+ "crop": {
+  "h": 160,
+  "w": 240,
+  "x": 0,
+  "y": 0
+ },
+ "format": 2,
+ "live": [
+  {
+   "addr": "0xF0000080",
+   "mask": "0xFF",
+   "size": 4,
+   "value": "0x0"
+  }
+ ],
+ "logo": {
+  "layers": 10,
+  "maxY": 130,
+  "steps": [
+   {
+    "frames": 1000,
+    "keys": []
+   }
+  ]
+ },
+ "menu": [
+  {
+   "addr": "0xF0000080",
+   "mask": "0xFF",
+   "size": 4,
+   "value": "0x1"
+  }
+ ],
+ "room": [
+  {
+   "addr": "0xF0000084",
+   "mask": "0xFF",
+   "size": 4,
+   "value": "0x0"
+  },
+  {
+   "addr": "0x2000000",
+   "mask": "0xFF",
+   "size": 1,
+   "value": "0x0"
+  }
+ ],
+ "title": "Final Fantasy I & II: Dawn of Souls",
+ "variants": [
+  {
+   "code": "BFFP",
+   "memShift": 0,
+   "patchFn": "ff_eur"
+  },
+  {
+   "code": "BFFJ",
+   "memShift": 0,
+   "patchFn": "ff_jpn"
+  }
+ ],
+ "views": true,
+ "virt": {
+  "@fn": "ff_virt"
+ }
+}

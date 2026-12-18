@@ -1,0 +1,39 @@
+{
+ "code": "ALGP",
+ "format": 2,
+ "memShift": 0,
+ "patch": {
+  "hud.memLayers.when.0.addr": "0x200000C",
+  "logo.steps": [
+   {
+    "frames": 300,
+    "keys": []
+   },
+   {
+    "frames": 6,
+    "keys": [
+     "A"
+    ]
+   },
+   {
+    "frames": 700,
+    "keys": []
+   },
+   {
+    "frames": 9,
+    "keys": [
+     "A"
+    ]
+   },
+   {
+    "frames": 150,
+    "keys": []
+   }
+  ]
+ },
+ "patchNoShift": [
+  "hud.memLayers.when.0.addr"
+ ],
+ "title": "Dragon Ball Z: The Legacy of Goku",
+ "variantOf": "../US/dragon-ball-z-the-legacy-of-goku.json"
+}

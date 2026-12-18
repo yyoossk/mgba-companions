@@ -1,0 +1,11 @@
+{
+ "code": "BR6J",
+ "format": 2,
+ "memShift": 0,
+ "patch": {
+  "logo.mask": "logoMaskMMBN6FJ"
+ },
+ "patchNoShift": [],
+ "title": "Mega Man Battle Network 6",
+ "variantOf": "../US/mega-man-battle-network-6.json"
+}

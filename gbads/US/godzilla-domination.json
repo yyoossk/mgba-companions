@@ -1,0 +1,100 @@
+{
+ "codes": [
+  "AG4E"
+ ],
+ "format": 2,
+ "hud": {
+  "bgMask": 8,
+  "logoBelow": true,
+  "logoTop": 3,
+  "mapBelow": true,
+  "moves": [
+   {
+    "how": 0,
+    "toGame": true,
+    "vhow": 0,
+    "x": 0,
+    "x0": 0,
+    "x1": 239,
+    "y": 0,
+    "y0": 24,
+    "y1": 135
+   }
+  ],
+  "on": [
+   {
+    "addr": "0x4000000",
+    "mask": "0x807",
+    "size": 2,
+    "value": "0x800"
+   },
+   {
+    "addr": "0x400000E",
+    "mask": "0x1F0F",
+    "size": 2,
+    "value": "0x1D0C"
+   },
+   {
+    "addr": "0x600C024",
+    "mask": "0xFFFFFFFF",
+    "size": 4,
+    "value": "0xEEE00000"
+   },
+   {
+    "addr": "0x600C144",
+    "mask": "0xFFFFFFFF",
+    "size": 4,
+    "value": "0xEEEEEEEE"
+   }
+  ]
+ },
+ "liveView": {
+  "@fn": "gzd_live_view"
+ },
+ "logo": {
+  "edgeClear": [
+   2175331,
+   3752580,
+   1579065,
+   528417,
+   2173258,
+   4346516,
+   2701683,
+   5397140
+  ],
+  "hide": [
+   {
+    "prio": -1,
+    "tileMax": 1023,
+    "tileMin": 428,
+    "x0": -64,
+    "x1": 255,
+    "y0": -64,
+    "y1": 255
+   }
+  ],
+  "layers": 16,
+  "maxY": 100,
+  "rev": 1,
+  "steps": [
+   {
+    "frames": 1300,
+    "keys": []
+   }
+  ]
+ },
+ "logoOnly": true,
+ "title": "Godzilla: Domination!",
+ "variants": [
+  {
+   "code": "AG4P",
+   "memShift": 0,
+   "patchFn": "gzd_eur"
+  },
+  {
+   "code": "AG4J",
+   "memShift": 0,
+   "patchFn": "gzd_jpn"
+  }
+ ]
+}

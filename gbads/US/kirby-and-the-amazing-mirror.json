@@ -1,1 +1,136 @@
-{"animFrames":9,"animStep":6,"codes":["B8KE"],"crop":{"h":160,"w":240,"x":0,"y":0},"format":1,"live":[{"addr":"0x0203AD44","alt":"0x04","mask":"0xFF","range":true,"size":1,"value":"0x01"},{"addr":"0x0203AD4C","mask":"0xFFFFFFFF","size":4,"value":"0x00"}],"maxDiff":64,"mem":[{"addr":"0x0203ACCD","mask":"0xFF","size":1,"value":"0x04"},{"addr":"0x03003690","mask":"0x07","size":2,"value":"0x01"}],"menu":[{"addr":"0x0203AD44","mask":"0xFF","size":1,"value":"0x00"}],"open":[{"frames":4,"keys":["START"]}],"openPoke":{"addr":"0x0203ACCD","value":4},"room":[{"addr":"0x02020F40","size":2}],"settleMax":120,"stableFrames":3,"title":"Kirby & The Amazing Mirror","variants":[{"code":"B8KP","memShift":0},{"code":"B8KJ","memShift":0}]}
+{
+ "animFrames": 9,
+ "animStep": 6,
+ "captureHide": [
+  {
+   "prio": 0,
+   "tileMax": 267,
+   "tileMin": 264,
+   "x0": -16,
+   "x1": 255,
+   "y0": -16,
+   "y1": 175
+  }
+ ],
+ "codes": [
+  "B8KE"
+ ],
+ "crop": {
+  "h": 160,
+  "w": 240,
+  "x": 0,
+  "y": 0
+ },
+ "format": 2,
+ "live": [
+  {
+   "addr": "0x203AD44",
+   "alt": "0x4",
+   "hasAlt": true,
+   "mask": "0xFF",
+   "range": true,
+   "size": 1,
+   "value": "0x1"
+  },
+  {
+   "addr": "0x203AD4C",
+   "mask": "0xFFFFFFFF",
+   "size": 4,
+   "value": "0x0"
+  }
+ ],
+ "logo": {
+  "layer": 1,
+  "maxY": 130,
+  "wait": 900
+ },
+ "logoIf": [
+  {
+   "addr": "0x203AD4C",
+   "alt": "0xFFFFFFFF",
+   "hasAlt": true,
+   "mask": "0xFFFFFFFF",
+   "range": true,
+   "size": 4,
+   "value": "0x1"
+  }
+ ],
+ "logoIfLast": true,
+ "maxDiff": 64,
+ "mem": [
+  {
+   "addr": "0x203ACCD",
+   "mask": "0xFF",
+   "size": 1,
+   "value": "0x4"
+  },
+  {
+   "addr": "0x3003690",
+   "mask": "0x7",
+   "size": 2,
+   "value": "0x1"
+  }
+ ],
+ "menu": [
+  {
+   "addr": "0x203AD44",
+   "mask": "0xFF",
+   "size": 1,
+   "value": "0x0"
+  }
+ ],
+ "open": [
+  {
+   "frames": 4,
+   "keys": [
+    "START"
+   ]
+  }
+ ],
+ "openPoke": [
+  33795277,
+  4
+ ],
+ "room": [
+  {
+   "addr": "0x2020F40",
+   "mask": "0xFFFF",
+   "size": 2,
+   "value": "0x0"
+  }
+ ],
+ "settleMax": 120,
+ "stableFrames": 3,
+ "title": "Kirby & The Amazing Mirror",
+ "underLayers": 21,
+ "underRect": [
+  {
+   "x0": 0,
+   "x1": 239,
+   "y0": 143,
+   "y1": 159
+  },
+  {
+   "x0": 0,
+   "x1": 52,
+   "y0": 0,
+   "y1": 16
+  },
+  {
+   "x0": 188,
+   "x1": 239,
+   "y0": 0,
+   "y1": 16
+  }
+ ],
+ "variants": [
+  {
+   "code": "B8KP",
+   "memShift": 0
+  },
+  {
+   "code": "B8KJ",
+   "memShift": 0
+  }
+ ]
+}

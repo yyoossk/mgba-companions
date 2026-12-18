@@ -1,7 +1,13 @@
 {
- "format": 1,
- "variantOf": "../US/metroid-fusion.json",
  "code": "AMTJ",
+ "format": 2,
  "memShift": 52,
- "title": "Metroid Fusion"
+ "patch": {
+  "pageA.1.addr": "p"
+ },
+ "patchNoShift": [
+  "pageA.1.addr"
+ ],
+ "title": "Metroid Fusion",
+ "variantOf": "../US/metroid-fusion.json"
 }

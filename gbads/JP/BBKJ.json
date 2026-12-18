@@ -1,0 +1,19 @@
+{
+ "code": "BBKJ",
+ "format": 2,
+ "memShift": 0,
+ "patch": {
+  "logo.edgeClear": [],
+  "logo.maxY": 58,
+  "logo.steps": [
+   {
+    "frames": 700,
+    "keys": []
+   }
+  ]
+ },
+ "patchNoShift": [],
+ "patchRaw": "dkks_jpn",
+ "title": "DK: King of Swing",
+ "variantOf": "../US/dk-king-of-swing.json"
+}

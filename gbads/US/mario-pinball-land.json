@@ -1,0 +1,126 @@
+{
+ "codes": [
+  "BMVE"
+ ],
+ "format": 2,
+ "hud": {
+  "logoBelow": true,
+  "objs": [
+   {
+    "palMask": 5,
+    "prio": 1,
+    "shapes": 2,
+    "tagged": 0,
+    "tileMax": 1023,
+    "tileMin": 0,
+    "x0": -512,
+    "x1": 511,
+    "y0": -256,
+    "y1": 19
+   },
+   {
+    "palMask": 31,
+    "prio": 1,
+    "shapes": 2,
+    "tagged": 0,
+    "tileMax": 1023,
+    "tileMin": 0,
+    "x0": -512,
+    "x1": 60,
+    "y0": 112,
+    "y1": 255
+   },
+   {
+    "palMask": 31,
+    "prio": 1,
+    "shapes": 2,
+    "tagged": 0,
+    "tileMax": 1023,
+    "tileMin": 0,
+    "x0": 170,
+    "x1": 511,
+    "y0": 112,
+    "y1": 255
+   },
+   {
+    "palMask": 0,
+    "prio": 1,
+    "shapes": 4,
+    "tagged": 0,
+    "tileMax": 399,
+    "tileMin": 0,
+    "x0": 206,
+    "x1": 206,
+    "y0": -32,
+    "y1": 255
+   },
+   {
+    "palMask": 0,
+    "prio": 1,
+    "shapes": 8,
+    "tagged": 0,
+    "tileMax": 1023,
+    "tileMin": 0,
+    "x0": 170,
+    "x1": 511,
+    "y0": 80,
+    "y1": 255
+   }
+  ],
+  "on": [
+   {
+    "addr": "0x4000000",
+    "mask": "0x800",
+    "size": 2,
+    "value": "0x0"
+   }
+  ],
+  "onLost": 30,
+  "onWith": [
+   176,
+   96,
+   176,
+   96,
+   0,
+   1023,
+   1,
+   8,
+   0,
+   8
+  ],
+  "place": {
+   "@fn": "mpl_place"
+  }
+ },
+ "logo": {
+  "layer": 3,
+  "steps": [
+   {
+    "frames": 1200,
+    "keys": []
+   },
+   {
+    "frames": 4,
+    "keys": [
+     "START"
+    ]
+   },
+   {
+    "frames": 300,
+    "keys": []
+   }
+  ]
+ },
+ "logoOnly": true,
+ "title": "Mario Pinball Land",
+ "variants": [
+  {
+   "code": "BMVP",
+   "memShift": 0
+  },
+  {
+   "code": "BMVJ",
+   "memShift": 0
+  }
+ ]
+}

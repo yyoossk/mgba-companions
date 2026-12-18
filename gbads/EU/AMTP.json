@@ -1,7 +1,22 @@
 {
- "format": 1,
- "variantOf": "../US/metroid-fusion.json",
  "code": "AMTP",
+ "format": 2,
  "memShift": 0,
- "title": "Metroid Fusion"
+ "patch": {
+  "logo.steps": [
+   {
+    "frames": 60,
+    "keys": []
+   },
+   {
+    "frames": 4,
+    "keys": [
+     "A"
+    ]
+   }
+  ]
+ },
+ "patchNoShift": [],
+ "title": "Metroid Fusion",
+ "variantOf": "../US/metroid-fusion.json"
 }

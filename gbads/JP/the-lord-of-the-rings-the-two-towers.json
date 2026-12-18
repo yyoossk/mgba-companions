@@ -1,0 +1,64 @@
+{
+ "codes": [
+  "ALPJ"
+ ],
+ "composePages": {
+  "@fn": "tt_pages_j"
+ },
+ "crop": {
+  "h": 160,
+  "w": 240,
+  "x": 0,
+  "y": 0
+ },
+ "format": 2,
+ "live": [
+  {
+   "addr": "0xF00000B0",
+   "mask": "0xFF",
+   "size": 4,
+   "value": "0x1"
+  }
+ ],
+ "logo": {
+  "edgeClear": [
+   3735585
+  ],
+  "holes": [
+   {
+    "x0": 219,
+    "x1": 230,
+    "y0": 91,
+    "y1": 97
+   }
+  ],
+  "layers": 20,
+  "steps": [
+   {
+    "frames": 1100,
+    "keys": []
+   }
+  ]
+ },
+ "menu": [
+  {
+   "addr": "0xF00000B1",
+   "mask": "0xFF",
+   "size": 4,
+   "value": "0x1"
+  }
+ ],
+ "room": [
+  {
+   "addr": "0xF00000B2",
+   "mask": "0xFF",
+   "size": 4,
+   "value": "0x0"
+  }
+ ],
+ "title": "The Lord of the Rings: The Two Towers",
+ "views": true,
+ "virt": {
+  "@fn": "tt_virt_j"
+ }
+}

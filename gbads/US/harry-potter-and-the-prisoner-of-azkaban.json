@@ -1,0 +1,140 @@
+{
+ "codes": [
+  "BHTE"
+ ],
+ "combat": [
+  {
+   "addr": "0xF0000042",
+   "mask": "0xFF",
+   "size": 4,
+   "value": "0x1"
+  }
+ ],
+ "compose": {
+  "@fn": "hpa_compose"
+ },
+ "crop": {
+  "h": 160,
+  "w": 240,
+  "x": 0,
+  "y": 0
+ },
+ "format": 2,
+ "live": [
+  {
+   "addr": "0xF0000040",
+   "mask": "0xFF",
+   "size": 4,
+   "value": "0x1"
+  }
+ ],
+ "logo": {
+  "layer": 2,
+  "maxY": 120,
+  "steps": [
+   {
+    "frames": 600,
+    "keys": []
+   },
+   {
+    "frames": 4,
+    "keys": [
+     "A"
+    ]
+   },
+   {
+    "frames": 100,
+    "keys": []
+   },
+   {
+    "frames": 4,
+    "keys": [
+     "START"
+    ]
+   },
+   {
+    "frames": 90,
+    "keys": []
+   },
+   {
+    "frames": 4,
+    "keys": [
+     "START"
+    ]
+   },
+   {
+    "frames": 90,
+    "keys": []
+   },
+   {
+    "frames": 4,
+    "keys": [
+     "START"
+    ]
+   },
+   {
+    "frames": 90,
+    "keys": []
+   },
+   {
+    "frames": 4,
+    "keys": [
+     "START"
+    ]
+   },
+   {
+    "frames": 90,
+    "keys": []
+   },
+   {
+    "frames": 4,
+    "keys": [
+     "START"
+    ]
+   },
+   {
+    "frames": 240,
+    "keys": []
+   }
+  ]
+ },
+ "menu": [
+  {
+   "addr": "0xF0000041",
+   "mask": "0xFF",
+   "size": 4,
+   "value": "0x1"
+  }
+ ],
+ "room": [
+  {
+   "addr": "0x3003F18",
+   "mask": "0x7F",
+   "size": 1,
+   "value": "0x0"
+  },
+  {
+   "addr": "0x30024F4",
+   "mask": "0xFFFF",
+   "size": 2,
+   "value": "0x0"
+  },
+  {
+   "addr": "0x30024F6",
+   "mask": "0xFFFF",
+   "size": 2,
+   "value": "0x0"
+  }
+ ],
+ "title": "Harry Potter and the Prisoner of Azkaban",
+ "variants": [
+  {
+   "code": "BHTJ",
+   "memShift": 0,
+   "patchFn": "hpa_jpn"
+  }
+ ],
+ "virt": {
+  "@fn": "hpa_virt"
+ }
+}

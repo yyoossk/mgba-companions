@@ -1,0 +1,11 @@
+{
+ "code": "BFFJ",
+ "format": 2,
+ "memShift": 0,
+ "patch": {
+  "logo.layers": 14
+ },
+ "patchNoShift": [],
+ "title": "Final Fantasy I & II: Dawn of Souls",
+ "variantOf": "../US/final-fantasy-i-and-ii-dawn-of-souls.json"
+}

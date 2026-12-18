@@ -1,0 +1,115 @@
+{
+ "codes": [
+  "ANRE"
+ ],
+ "format": 2,
+ "hud": {
+  "backdrop": 14,
+  "backdropHud": true,
+  "backdropRows": 54,
+  "backdropWhen": [
+   {
+    "addr": "0x4000054",
+    "mask": "0x1F",
+    "size": 2,
+    "value": "0x0"
+   }
+  ],
+  "bgMask": 1,
+  "black": true,
+  "goneAfter": 4,
+  "map": [
+   181,
+   108,
+   239,
+   159
+  ],
+  "moves": [
+   {
+    "how": "R",
+    "toGame": true,
+    "vhow": "T",
+    "x": 231,
+    "x0": 198,
+    "x1": 234,
+    "y": 8,
+    "y0": 24,
+    "y1": 58
+   },
+   {
+    "how": "L",
+    "toGame": true,
+    "vhow": "T",
+    "x": 8,
+    "x0": 6,
+    "x1": 44,
+    "y": 8,
+    "y0": 100,
+    "y1": 122
+   },
+   {
+    "how": 0,
+    "toGame": true,
+    "vhow": "F",
+    "x": 0,
+    "x0": 6,
+    "x1": 71,
+    "y": 72,
+    "y0": 16,
+    "y1": 87
+   },
+   {
+    "how": 0,
+    "toGame": true,
+    "vhow": 0,
+    "x": 0,
+    "x0": 72,
+    "x1": 179,
+    "y": 0,
+    "y0": 24,
+    "y1": 159
+   }
+  ],
+  "objs": [
+   {
+    "palMask": 0,
+    "prio": 0,
+    "shapes": 1,
+    "tagged": 0,
+    "tileMax": 1023,
+    "tileMin": 0,
+    "x0": 180,
+    "x1": 239,
+    "y0": 108,
+    "y1": 159
+   }
+  ],
+  "on": [
+   {
+    "addr": "0x4000000",
+    "mask": "0xFFFF",
+    "size": 2,
+    "value": "0x1741"
+   },
+   {
+    "addr": "0x4000008",
+    "mask": "0xFFFF",
+    "size": 2,
+    "value": "0x700"
+   }
+  ],
+  "redraw": true
+ },
+ "logo": {
+  "layers": 16,
+  "maxX": 100,
+  "maxY": 50,
+  "pressStart": true,
+  "rev": 1,
+  "wait": 700,
+  "wait2": 120,
+  "zoom": 2
+ },
+ "logoOnly": true,
+ "title": "Cartoon Network Speedway"
+}

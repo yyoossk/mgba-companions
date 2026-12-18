@@ -1,0 +1,53 @@
+{
+ "code": "BHTJ",
+ "format": 2,
+ "memShift": 0,
+ "patch": {
+  "logo": {
+   "layer": 2,
+   "maxY": 120,
+   "steps": [
+    {
+     "frames": 360,
+     "keys": []
+    },
+    {
+     "frames": 4,
+     "keys": [
+      "START"
+     ]
+    },
+    {
+     "frames": 86,
+     "keys": []
+    },
+    {
+     "frames": 4,
+     "keys": [
+      "START"
+     ]
+    },
+    {
+     "frames": 86,
+     "keys": []
+    },
+    {
+     "frames": 4,
+     "keys": [
+      "START"
+     ]
+    },
+    {
+     "frames": 286,
+     "keys": []
+    }
+   ]
+  },
+  "room.0.addr": "0x3003F78"
+ },
+ "patchNoShift": [
+  "room.0.addr"
+ ],
+ "title": "Harry Potter and the Prisoner of Azkaban",
+ "variantOf": "../US/harry-potter-and-the-prisoner-of-azkaban.json"
+}

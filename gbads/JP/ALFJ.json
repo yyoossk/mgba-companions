@@ -1,0 +1,11 @@
+{
+ "code": "ALFJ",
+ "format": 2,
+ "memShift": 0,
+ "patch": {
+  "logo.mask": "logoMaskDBZ2J"
+ },
+ "patchNoShift": [],
+ "title": "Dragon Ball Z: The Legacy of Goku II",
+ "variantOf": "../US/dragon-ball-z-the-legacy-of-goku-ii.json"
+}

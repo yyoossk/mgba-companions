@@ -1,0 +1,16 @@
+{
+ "code": "BJBJ",
+ "format": 2,
+ "memShift": 0,
+ "patch": {
+  "logo.steps": [
+   {
+    "frames": 2000,
+    "keys": []
+   }
+  ]
+ },
+ "patchNoShift": [],
+ "title": "James Bond 007: Everything or Nothing",
+ "variantOf": "../US/james-bond-007-everything-or-nothing.json"
+}

@@ -1,0 +1,12 @@
+{
+ "code": "ACBJ",
+ "format": 2,
+ "memShift": 0,
+ "patch": {
+  "listName": "Gekitou! Car Battler Go!! (Japan)",
+  "logo.mask": "logoMaskCBJJ"
+ },
+ "patchNoShift": [],
+ "title": "Car Battler Joe",
+ "variantOf": "../US/car-battler-joe.json"
+}

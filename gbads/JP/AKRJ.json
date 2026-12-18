@@ -1,0 +1,14 @@
+{
+ "code": "AKRJ",
+ "format": 2,
+ "memShift": 0,
+ "patch": {
+  "logo.holes.0.x0": 214,
+  "logo.holes.0.x1": 230,
+  "logo.holes.0.y0": 93,
+  "logo.holes.0.y1": 105
+ },
+ "patchNoShift": [],
+ "title": "Kurukuru Kururin",
+ "variantOf": "../EU/kurukuru-kururin.json"
+}

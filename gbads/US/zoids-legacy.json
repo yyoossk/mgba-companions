@@ -1,0 +1,85 @@
+{
+ "captureHide": [
+  {
+   "prio": -1,
+   "tileMax": 1023,
+   "tileMin": 1012,
+   "x0": 100,
+   "x1": 180,
+   "y0": -16,
+   "y1": 159
+  }
+ ],
+ "codes": [
+  "AZ2E"
+ ],
+ "combat": [
+  {
+   "addr": "0xF0000063",
+   "mask": "0xFF",
+   "size": 4,
+   "value": "0x1"
+  }
+ ],
+ "composePages": {
+  "@fn": "zl_compose"
+ },
+ "crop": {
+  "h": 160,
+  "w": 240,
+  "x": 0,
+  "y": 0
+ },
+ "format": 2,
+ "live": [
+  {
+   "addr": "0xF0000060",
+   "mask": "0xFF",
+   "size": 4,
+   "value": "0x1"
+  }
+ ],
+ "logo": {
+  "layers": 16,
+  "maxY": 100,
+  "wait": 1300
+ },
+ "menu": [
+  {
+   "addr": "0xF0000062",
+   "mask": "0xFF",
+   "size": 4,
+   "value": "0x1"
+  }
+ ],
+ "room": [
+  {
+   "addr": "0xF0000064",
+   "mask": "0xFF",
+   "size": 4,
+   "value": "0x0"
+  },
+  {
+   "addr": "0xF0000065",
+   "mask": "0xFFFF",
+   "size": 4,
+   "value": "0x0"
+  },
+  {
+   "addr": "0xF0000066",
+   "mask": "0xFF",
+   "size": 4,
+   "value": "0x0"
+  }
+ ],
+ "title": "Zoids: Legacy",
+ "variants": [
+  {
+   "code": "AZ2J",
+   "memShift": 0
+  }
+ ],
+ "virt": {
+  "@fn": "zl_virt"
+ }
+}

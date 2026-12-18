@@ -1,0 +1,11 @@
+{
+ "code": "BZ6J",
+ "format": 2,
+ "memShift": 0,
+ "patch": {
+  "logo.maxY": 97
+ },
+ "patchNoShift": [],
+ "title": "Final Fantasy VI Advance",
+ "variantOf": "../US/final-fantasy-vi-advance.json"
+}

@@ -1,0 +1,63 @@
+{
+ "codes": [
+  "ABFE",
+  "ABFP",
+  "ABFJ"
+ ],
+ "composePages": {
+  "@fn": "bof_pages"
+ },
+ "crop": {
+  "h": 160,
+  "w": 240,
+  "x": 0,
+  "y": 0
+ },
+ "format": 2,
+ "live": [
+  {
+   "addr": "0xF0000090",
+   "mask": "0xFF",
+   "size": 4,
+   "value": "0x0"
+  }
+ ],
+ "logo": {
+  "layers": 16,
+  "maxY": 112,
+  "steps": [
+   {
+    "frames": 1700,
+    "keys": []
+   }
+  ]
+ },
+ "menu": [
+  {
+   "addr": "0xF0000090",
+   "mask": "0xFF",
+   "size": 4,
+   "value": "0x1"
+  }
+ ],
+ "room": [
+  {
+   "addr": "0xF0000091",
+   "mask": "0xFF",
+   "size": 4,
+   "value": "0x0"
+  }
+ ],
+ "title": "Breath of Fire",
+ "variants": [
+  {
+   "code": "ABFX",
+   "memShift": 0,
+   "patchFn": "bof_lang"
+  }
+ ],
+ "views": true,
+ "virt": {
+  "@fn": "bof_virt"
+ }
+}

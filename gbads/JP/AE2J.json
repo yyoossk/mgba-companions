@@ -1,0 +1,14 @@
+{
+ "code": "AE2J",
+ "format": 2,
+ "memShift": 0,
+ "patch": {
+  "logo.edgeClear.0": 526344,
+  "logo.edgeClear.2": 3236649,
+  "logo.maxY": 140,
+  "logo.wait": 560
+ },
+ "patchNoShift": [],
+ "title": "Mega Man Battle Network 2",
+ "variantOf": "../US/mega-man-battle-network-2.json"
+}

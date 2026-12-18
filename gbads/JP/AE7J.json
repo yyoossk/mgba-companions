@@ -1,0 +1,11 @@
+{
+ "code": "AE7J",
+ "format": 2,
+ "memShift": 0,
+ "patch": {
+  "logo.maxY": 123
+ },
+ "patchNoShift": [],
+ "title": "Fire Emblem",
+ "variantOf": "../US/fire-emblem.json"
+}

@@ -1,0 +1,57 @@
+{
+ "codes": [
+  "CSAE"
+ ],
+ "format": 2,
+ "hud": {
+  "logoBelow": true,
+  "objs": [
+   {
+    "palMask": 1,
+    "prio": 0,
+    "tileMax": 43,
+    "tileMin": 0,
+    "x0": 0,
+    "x1": 239,
+    "y0": -64,
+    "y1": 63
+   }
+  ],
+  "on": [
+   {
+    "addr": "0x4000000",
+    "mask": "0x1007",
+    "size": 2,
+    "value": "0x1000"
+   }
+  ],
+  "onLost": 1,
+  "onWith": [
+   0,
+   -31,
+   239,
+   63,
+   0,
+   43,
+   0,
+   1
+  ]
+ },
+ "logo": {
+  "mask": "logoMaskSAR",
+  "wait": 900
+ },
+ "logoIf": [
+  {
+   "addr": "0x3000F34",
+   "alt": "0x4",
+   "hasAlt": true,
+   "mask": "0xFF",
+   "size": 1,
+   "value": "0x3"
+  }
+ ],
+ "logoIfLast": true,
+ "logoOnly": true,
+ "title": "Shantae Advance: Risky Revolution"
+}

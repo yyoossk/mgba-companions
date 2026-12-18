@@ -1,0 +1,116 @@
+{
+ "codes": [
+  "ALFE"
+ ],
+ "compose": {
+  "@fn": "dbz2_compose"
+ },
+ "crop": {
+  "h": 160,
+  "w": 240,
+  "x": 0,
+  "y": 0
+ },
+ "format": 2,
+ "hud": {
+  "bgMask": 1,
+  "map": [
+   150,
+   0,
+   239,
+   55
+  ],
+  "mapAt": [
+   2,
+   120,
+   125
+  ],
+  "objs": [
+   {
+    "palMask": 0,
+    "prio": -1,
+    "shapes": 1,
+    "tagged": 0,
+    "tileMax": 1023,
+    "tileMin": 0,
+    "x0": 150,
+    "x1": 239,
+    "y0": -8,
+    "y1": 55
+   }
+  ],
+  "on": [
+   {
+    "addr": "0x4000000",
+    "mask": "0xFFFF",
+    "size": 2,
+    "value": "0x1741"
+   },
+   {
+    "addr": "0x3002081",
+    "mask": "0xFF",
+    "size": 1,
+    "value": "0x63"
+   }
+  ],
+  "rows": 56
+ },
+ "live": [
+  {
+   "addr": "0x4000000",
+   "mask": "0xFFFF",
+   "size": 2,
+   "value": "0x1F40"
+  }
+ ],
+ "logo": {
+  "mask": "logoMaskDBZ2",
+  "steps": [
+   {
+    "frames": 900,
+    "keys": []
+   },
+   {
+    "frames": 6,
+    "keys": [
+     "START"
+    ]
+   },
+   {
+    "frames": 150,
+    "keys": []
+   }
+  ]
+ },
+ "menu": [
+  {
+   "addr": "0x3002081",
+   "alt": "0x63",
+   "hasAlt": true,
+   "mask": "0xFF",
+   "size": 1,
+   "value": "0x0"
+  }
+ ],
+ "room": [
+  {
+   "addr": "0x3002080",
+   "mask": "0xFFFF",
+   "size": 2,
+   "value": "0x0"
+  }
+ ],
+ "title": "Dragon Ball Z: The Legacy of Goku II",
+ "variants": [
+  {
+   "code": "ALFP",
+   "memShift": 0,
+   "patchFn": "dbz2_eur"
+  },
+  {
+   "code": "ALFJ",
+   "memShift": 0,
+   "patchFn": "dbz2_jpn"
+  }
+ ]
+}

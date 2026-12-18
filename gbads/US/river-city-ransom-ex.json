@@ -1,1 +1,155 @@
-{"captureLayers":1,"codes":["BDTE","BDTJ"],"crop":{"h":160,"w":240,"x":0,"y":0},"format":1,"live":[{"addr":"0x0300496E","mask":"0xFF","size":1,"value":"0x05"}],"maxDiff":40,"mem":[{"addr":"0x0300496E","mask":"0xFF","size":1,"value":"0x09"}],"menu":[{"addr":"0x0300496E","alt":"0x03","mask":"0xFF","range":true,"size":1,"value":"0x01"}],"note":"The captured screen is the Status screen (pause, RIGHT to Status, A). The original also splits the top bar onto the second screen (hud); that is a different mechanism and is not part of this data file.","open":[{"frames":3,"keys":["START"]},{"frames":30,"keys":[]},{"frames":3,"keys":["RIGHT"]},{"frames":8,"keys":[]},{"frames":3,"keys":["A"]}],"openWithin":60,"settleMax":90,"stableFrames":3,"title":"River City Ransom EX"}
+{
+ "captureBack": "0x4800",
+ "captureHide": [
+  {
+   "prio": -1,
+   "tileMax": 1023,
+   "tileMin": 0,
+   "x0": -512,
+   "x1": 511,
+   "y0": -256,
+   "y1": 255
+  }
+ ],
+ "captureLayers": 1,
+ "codes": [
+  "BDTE",
+  "BDTJ"
+ ],
+ "crop": {
+  "h": 160,
+  "w": 240,
+  "x": 0,
+  "y": 0
+ },
+ "format": 2,
+ "glyphs": [
+  {
+   "h": 32,
+   "n": -1,
+   "rgb": [
+    "0x0"
+   ],
+   "w": 240,
+   "x": 0,
+   "y": 128
+  }
+ ],
+ "hud": {
+  "bgMask": 1,
+  "drop": [],
+  "on": [
+   {
+    "addr": "0x300496E",
+    "alt": "0xF",
+    "hasAlt": true,
+    "mask": "0xFF",
+    "range": true,
+    "size": 1,
+    "value": "0x5"
+   }
+  ],
+  "rows": 16
+ },
+ "live": [
+  {
+   "addr": "0x300496E",
+   "mask": "0xFF",
+   "size": 1,
+   "value": "0x5"
+  }
+ ],
+ "logo": {
+  "blackIsClear": true,
+  "layer": 1,
+  "maxY": 128,
+  "steps": [
+   {
+    "frames": 400,
+    "keys": []
+   },
+   {
+    "frames": 4,
+    "keys": [
+     "A"
+    ]
+   },
+   {
+    "frames": 140,
+    "keys": []
+   },
+   {
+    "frames": 4,
+    "keys": [
+     "A"
+    ]
+   },
+   {
+    "frames": 130,
+    "keys": []
+   },
+   {
+    "frames": 6,
+    "keys": [
+     "START"
+    ]
+   },
+   {
+    "frames": 120,
+    "keys": []
+   }
+  ]
+ },
+ "maxDiff": 40,
+ "mem": [
+  {
+   "addr": "0x300496E",
+   "mask": "0xFF",
+   "size": 1,
+   "value": "0x9"
+  }
+ ],
+ "menu": [
+  {
+   "addr": "0x300496E",
+   "alt": "0x3",
+   "hasAlt": true,
+   "mask": "0xFF",
+   "range": true,
+   "size": 1,
+   "value": "0x1"
+  }
+ ],
+ "open": [
+  {
+   "frames": 3,
+   "keys": [
+    "START"
+   ]
+  },
+  {
+   "frames": 30,
+   "keys": []
+  },
+  {
+   "frames": 3,
+   "keys": [
+    "RIGHT"
+   ]
+  },
+  {
+   "frames": 8,
+   "keys": []
+  },
+  {
+   "frames": 3,
+   "keys": [
+    "A"
+   ]
+  }
+ ],
+ "openWithin": 60,
+ "settleMax": 90,
+ "stableFrames": 3,
+ "title": "River City Ransom EX"
+}

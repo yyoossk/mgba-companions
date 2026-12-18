@@ -1,0 +1,164 @@
+{
+ "codes": [
+  "A2NE",
+  "A2NP",
+  "A2NJ"
+ ],
+ "format": 2,
+ "hud": {
+  "card": {
+   "at": 61,
+   "pal": 8,
+   "prio1": 1,
+   "tile": 464,
+   "tileMax": 480,
+   "whole": true
+  },
+  "moves": [
+   {
+    "how": 0,
+    "vhow": "B",
+    "x": 0,
+    "x0": 0,
+    "x1": 239,
+    "y": 156,
+    "y0": 0,
+    "y1": 40
+   },
+   {
+    "how": "R",
+    "vhow": 0,
+    "x": 233,
+    "x0": 0,
+    "x1": 60,
+    "y": 0,
+    "y0": 120,
+    "y1": 159
+   }
+  ],
+  "objs": [
+   {
+    "palMask": 192,
+    "prio": 0,
+    "tileMax": 563,
+    "tileMin": 480,
+    "x0": -16,
+    "x1": 160,
+    "y0": -16,
+    "y1": 32
+   },
+   {
+    "palMask": 192,
+    "prio": 0,
+    "shapes": 65527,
+    "tagged": 0,
+    "tileMax": 783,
+    "tileMin": 704,
+    "x0": -16,
+    "x1": 160,
+    "y0": -16,
+    "y1": 32
+   },
+   {
+    "palMask": 1,
+    "prio": 0,
+    "tileMax": 767,
+    "tileMin": 464,
+    "x0": -16,
+    "x1": 48,
+    "y0": 130,
+    "y1": 159
+   },
+   {
+    "palMask": 64,
+    "prio": -1,
+    "tileMax": 1023,
+    "tileMin": 464,
+    "x0": -16,
+    "x1": 48,
+    "y0": 130,
+    "y1": 159
+   }
+  ],
+  "on": [
+   {
+    "addr": "0x4000000",
+    "mask": "0xE07",
+    "size": 2,
+    "value": "0xE00"
+   }
+  ]
+ },
+ "logo": {
+  "layer": 2,
+  "maxY": 120,
+  "steps": [
+   {
+    "frames": 60,
+    "keys": []
+   },
+   {
+    "frames": 4,
+    "keys": [
+     "A"
+    ]
+   },
+   {
+    "frames": 80,
+    "keys": []
+   },
+   {
+    "frames": 5,
+    "keys": [
+     "DOWN"
+    ]
+   },
+   {
+    "frames": 9,
+    "keys": []
+   },
+   {
+    "frames": 6,
+    "keys": [
+     "RIGHT"
+    ]
+   },
+   {
+    "frames": 24,
+    "keys": []
+   },
+   {
+    "frames": 5,
+    "keys": [
+     "A"
+    ]
+   },
+   {
+    "frames": 11,
+    "keys": []
+   },
+   {
+    "frames": 7,
+    "keys": [
+     "START"
+    ]
+   },
+   {
+    "frames": 32,
+    "keys": []
+   },
+   {
+    "frames": 8,
+    "keys": [
+     "A"
+    ]
+   },
+   {
+    "frames": 1000,
+    "keys": []
+   }
+  ]
+ },
+ "logoOnly": true,
+ "title": "Sonic Advance 2"
+}

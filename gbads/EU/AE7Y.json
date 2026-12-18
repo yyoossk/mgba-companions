@@ -1,0 +1,22 @@
+{
+ "code": "AE7Y",
+ "format": 2,
+ "memShift": 0,
+ "patch": {
+  "logo.steps": [
+   {
+    "frames": 60,
+    "keys": []
+   },
+   {
+    "frames": 4,
+    "keys": [
+     "A"
+    ]
+   }
+  ]
+ },
+ "patchNoShift": [],
+ "title": "Fire Emblem",
+ "variantOf": "../US/fire-emblem.json"
+}

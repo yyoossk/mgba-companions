@@ -1,0 +1,213 @@
+{
+ "codes": [
+  "BCNE",
+  "BCNP"
+ ],
+ "format": 2,
+ "hud": {
+  "alt": {
+   "bgMask": 1,
+   "on": [
+    {
+     "addr": "0x4000000",
+     "mask": "0xFFFF",
+     "size": 2,
+     "value": "0x1741"
+    },
+    {
+     "addr": "0x4000008",
+     "mask": "0xFFFF",
+     "size": 2,
+     "value": "0x1800"
+    },
+    {
+     "addr": "0x600C434",
+     "mask": "0x3FF",
+     "size": 2,
+     "value": "0x0"
+    },
+    {
+     "addr": "0x600C0C0",
+     "alt": "0x3FF",
+     "hasAlt": true,
+     "mask": "0x3FF",
+     "range": true,
+     "size": 2,
+     "value": "0x1"
+    }
+   ]
+  },
+  "backdrop": 14,
+  "backdropRows": 70,
+  "bgMask": 1,
+  "keep": [
+   {
+    "addr": "0x30045A1",
+    "mask": "0xFF",
+    "size": 1,
+    "value": "0x1"
+   }
+  ],
+  "layout": [
+   {
+    "addr": "0x600C434",
+    "alt": "0x3FF",
+    "hasAlt": true,
+    "mask": "0x3FF",
+    "range": true,
+    "size": 2,
+    "value": "0x1"
+   }
+  ],
+  "map": [
+   176,
+   90,
+   239,
+   159
+  ],
+  "mapAt": [
+   2,
+   139,
+   156
+  ],
+  "moves": [
+   {
+    "how": 0,
+    "toGame": true,
+    "vhow": 0,
+    "x": 0,
+    "x0": 0,
+    "x1": 60,
+    "y": 0,
+    "y0": 128,
+    "y1": 159
+   },
+   {
+    "how": 0,
+    "toGame": true,
+    "vhow": 0,
+    "x": 0,
+    "x0": 50,
+    "x1": 175,
+    "y": 0,
+    "y0": 36,
+    "y1": 127
+   },
+   {
+    "how": 0,
+    "toGame": true,
+    "vhow": 0,
+    "x": 0,
+    "x0": 61,
+    "x1": 175,
+    "y": 0,
+    "y0": 128,
+    "y1": 159
+   }
+  ],
+  "objs": [
+   {
+    "palMask": 0,
+    "prio": 0,
+    "shapes": 1,
+    "tagged": 0,
+    "tileMax": 1023,
+    "tileMin": 0,
+    "x0": 16,
+    "x1": 40,
+    "y0": -8,
+    "y1": 127
+   },
+   {
+    "palMask": 0,
+    "prio": 0,
+    "shapes": 4,
+    "tagged": 0,
+    "tileMax": 1023,
+    "tileMin": 0,
+    "x0": 126,
+    "x1": 130,
+    "y0": -2,
+    "y1": 3
+   },
+   {
+    "palMask": 0,
+    "prio": 0,
+    "shapes": 3840,
+    "tagged": 0,
+    "tileMax": 1023,
+    "tileMin": 0,
+    "x0": 64,
+    "x1": 80,
+    "y0": 4,
+    "y1": 13
+   },
+   {
+    "palMask": 0,
+    "prio": 0,
+    "shapes": 3840,
+    "tagged": 0,
+    "tileMax": 1023,
+    "tileMin": 0,
+    "x0": 146,
+    "x1": 164,
+    "y0": 4,
+    "y1": 13
+   },
+   {
+    "palMask": 0,
+    "prio": 0,
+    "shapes": 1,
+    "tagged": 0,
+    "tileMax": 1023,
+    "tileMin": 0,
+    "x0": 150,
+    "x1": 239,
+    "y0": 80,
+    "y1": 159
+   }
+  ],
+  "on": [
+   {
+    "addr": "0x4000000",
+    "mask": "0xFFFF",
+    "size": 2,
+    "value": "0x1741"
+   },
+   {
+    "addr": "0x4000008",
+    "mask": "0xFFFF",
+    "size": 2,
+    "value": "0x1800"
+   },
+   {
+    "addr": "0x600C434",
+    "alt": "0x3FF",
+    "hasAlt": true,
+    "mask": "0x3FF",
+    "range": true,
+    "size": 2,
+    "value": "0x1"
+   },
+   {
+    "addr": "0x3002A5B",
+    "mask": "0xFF",
+    "size": 1,
+    "value": "0xFF"
+   }
+  ]
+ },
+ "logo": {
+  "mask": "logoMaskCNK",
+  "wait": 950
+ },
+ "logoOnly": true,
+ "title": "Crash Nitro Kart",
+ "variants": [
+  {
+   "code": "BCNJ",
+   "memShift": 0,
+   "patchFn": "cnk_jpn"
+  }
+ ]
+}

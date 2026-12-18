@@ -1,0 +1,254 @@
+{
+ "codes": [
+  "BDGE",
+  "BDGP"
+ ],
+ "format": 2,
+ "hud": {
+  "backdrop": 14,
+  "backdropKeep": true,
+  "backdropRows": 56,
+  "bgMask": 1,
+  "freeze": [
+   {
+    "addr": "0x4000000",
+    "mask": "0x100",
+    "size": 2,
+    "value": "0x0"
+   }
+  ],
+  "keep": [
+   {
+    "addr": "0x4000000",
+    "mask": "0xFCFF",
+    "size": 2,
+    "value": "0x1C41"
+   },
+   {
+    "addr": "0x30061D8",
+    "mask": "0xFF",
+    "size": 1,
+    "value": "0x2"
+   }
+  ],
+  "layout": [
+   {
+    "addr": "0x600B80A",
+    "mask": "0x3FF",
+    "size": 2,
+    "value": "0x1"
+   }
+  ],
+  "map": [
+   176,
+   96,
+   233,
+   156
+  ],
+  "mapFit": [
+   0,
+   0,
+   239,
+   159
+  ],
+  "moves": [
+   {
+    "how": "R",
+    "vhow": "T",
+    "x": 239,
+    "x0": 202,
+    "x1": 234,
+    "y": 5,
+    "y0": 74,
+    "y1": 95
+   },
+   {
+    "how": 0,
+    "toGame": true,
+    "vhow": 0,
+    "x": 0,
+    "x0": 0,
+    "x1": 239,
+    "y": 0,
+    "y0": 0,
+    "y1": 95
+   },
+   {
+    "how": 0,
+    "toGame": true,
+    "vhow": 0,
+    "x": 0,
+    "x0": 0,
+    "x1": 175,
+    "y": 0,
+    "y0": 96,
+    "y1": 159
+   },
+   {
+    "how": 0,
+    "toGame": true,
+    "vhow": 0,
+    "x": 0,
+    "x0": 234,
+    "x1": 239,
+    "y": 0,
+    "y0": 96,
+    "y1": 159
+   },
+   {
+    "how": 0,
+    "toGame": true,
+    "vhow": 0,
+    "x": 0,
+    "x0": 176,
+    "x1": 233,
+    "y": 0,
+    "y0": 157,
+    "y1": 159
+   },
+   {
+    "copy": true,
+    "how": "L",
+    "toGame": true,
+    "vhow": "T",
+    "x": 235,
+    "x0": 235,
+    "x1": 239,
+    "y": 82,
+    "y0": 71,
+    "y1": 77
+   }
+  ],
+  "objs": [
+   {
+    "palMask": 512,
+    "prio": 0,
+    "shapes": 1,
+    "tagged": 0,
+    "tileMax": 1023,
+    "tileMin": 0,
+    "x0": -16,
+    "x1": 239,
+    "y0": 24,
+    "y1": 159
+   },
+   {
+    "palMask": 16896,
+    "prio": 0,
+    "shapes": 2,
+    "tagged": 0,
+    "tileMax": 1023,
+    "tileMin": 0,
+    "x0": 8,
+    "x1": 40,
+    "y0": 32,
+    "y1": 88
+   },
+   {
+    "palMask": 512,
+    "prio": 0,
+    "shapes": 4,
+    "tagged": 0,
+    "tileMax": 1023,
+    "tileMin": 0,
+    "x0": -32,
+    "x1": 239,
+    "y0": 36,
+    "y1": 159
+   },
+   {
+    "palMask": 126,
+    "prio": 0,
+    "tileMax": 1023,
+    "tileMin": 0,
+    "x0": -16,
+    "x1": 239,
+    "y0": 24,
+    "y1": 159
+   },
+   {
+    "palMask": 8,
+    "prio": 0,
+    "shapes": 64,
+    "tagged": 0,
+    "tileMax": 1023,
+    "tileMin": 0,
+    "x0": -8,
+    "x1": 44,
+    "y0": -8,
+    "y1": 32
+   }
+  ],
+  "on": [
+   {
+    "addr": "0x4000000",
+    "mask": "0xFCFF",
+    "size": 2,
+    "value": "0x1C41"
+   },
+   {
+    "addr": "0x4000008",
+    "mask": "0xFFFF",
+    "size": 2,
+    "value": "0x1704"
+   },
+   {
+    "addr": "0x30061D0",
+    "alt": "0x8",
+    "hasAlt": true,
+    "mask": "0xFF",
+    "range": true,
+    "size": 1,
+    "value": "0x1"
+   },
+   {
+    "addr": "0x30061D8",
+    "mask": "0xFF",
+    "size": 1,
+    "value": "0x0"
+   }
+  ],
+  "redraw": true,
+  "resumeHold": true,
+  "resumeWith": [
+   170,
+   90,
+   239,
+   159,
+   0,
+   1023,
+   0,
+   512,
+   0,
+   1
+  ]
+ },
+ "logo": {
+  "layer": 0,
+  "steps": [
+   {
+    "frames": 300,
+    "keys": []
+   },
+   {
+    "frames": 4,
+    "keys": [
+     "A"
+    ]
+   },
+   {
+    "frames": 1100,
+    "keys": []
+   }
+  ]
+ },
+ "logoOnly": true,
+ "title": "Digimon Racing",
+ "variants": [
+  {
+   "code": "BDJJ",
+   "memShift": 0,
+   "patchFn": "dr_jpn"
+  }
+ ]
+}

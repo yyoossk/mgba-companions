@@ -1,0 +1,52 @@
+{
+ "code": "AT3F",
+ "format": 2,
+ "memShift": 0,
+ "patch": {
+  "probes": [
+   {
+    "rgb": "0xD6FF",
+    "x": 80,
+    "y": 30
+   },
+   {
+    "rgb": "0xD6FF",
+    "x": 91,
+    "y": 32
+   },
+   {
+    "rgb": "0xD6FF",
+    "x": 103,
+    "y": 34
+   },
+   {
+    "rgb": "0xD6FF",
+    "x": 111,
+    "y": 30
+   },
+   {
+    "rgb": "0xD6FF",
+    "x": 124,
+    "y": 30
+   },
+   {
+    "rgb": "0xD6FF",
+    "x": 135,
+    "y": 32
+   },
+   {
+    "rgb": "0xD6FF",
+    "x": 148,
+    "y": 32
+   },
+   {
+    "rgb": "0xD6FF",
+    "x": 159,
+    "y": 32
+   }
+  ]
+ },
+ "patchNoShift": [],
+ "title": "Tony Hawk's Pro Skater 3",
+ "variantOf": "../US/tony-hawks-pro-skater-3.json"
+}

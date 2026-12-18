@@ -1,0 +1,134 @@
+{
+ "codes": [
+  "ACBE"
+ ],
+ "composePages": {
+  "@fn": "cbj_pages"
+ },
+ "crop": {
+  "h": 160,
+  "w": 240,
+  "x": 0,
+  "y": 0
+ },
+ "format": 2,
+ "hud": {
+  "bgMask": 2,
+  "black": true,
+  "keep": [
+   {
+    "addr": "0xF0000002",
+    "mask": "0xFF",
+    "size": 4,
+    "value": "CBJ_BATTLE"
+   }
+  ],
+  "layout": [
+   {
+    "addr": "0xF0000003",
+    "mask": "0xFF",
+    "size": 4,
+    "value": "0x1"
+   }
+  ],
+  "map": [
+   0,
+   96,
+   61,
+   159
+  ],
+  "mapAt": [
+   2,
+   120,
+   134
+  ],
+  "moves": [
+   {
+    "how": "C",
+    "vhow": "T",
+    "x": 120,
+    "x0": 62,
+    "x1": 239,
+    "y": 6,
+    "y0": 128,
+    "y1": 159
+   }
+  ],
+  "objs": [
+   {
+    "palMask": 4,
+    "prio": 1,
+    "tileMax": 575,
+    "tileMin": 575,
+    "x0": -8,
+    "x1": 64,
+    "y0": 96,
+    "y1": 159
+   }
+  ],
+  "on": [
+   {
+    "addr": "0xF0000003",
+    "mask": "0xFF",
+    "size": 4,
+    "value": "0x1"
+   }
+  ]
+ },
+ "live": [
+  {
+   "addr": "0xF0000002",
+   "alt": "CBJ_MACHINE",
+   "hasAlt": true,
+   "mask": "0xFF",
+   "range": true,
+   "size": 4,
+   "value": "CBJ_FREE"
+  }
+ ],
+ "logo": {
+  "hide": [
+   {
+    "palMask": 0,
+    "prio": -1,
+    "tileMax": 1023,
+    "tileMin": 0,
+    "x0": -64,
+    "x1": 255,
+    "y0": 96,
+    "y1": 159
+   }
+  ],
+  "mask": "logoMaskCBJ",
+  "wait": 720
+ },
+ "menu": [
+  {
+   "addr": "0xF0000001",
+   "mask": "0xFF",
+   "size": 4,
+   "value": "0x1"
+  }
+ ],
+ "pages": true,
+ "room": [
+  {
+   "addr": "0xF0000002",
+   "mask": "0xFF",
+   "size": 4,
+   "value": "0x0"
+  }
+ ],
+ "stillPick": "STILL_FIRST",
+ "title": "Car Battler Joe",
+ "variants": [
+  {
+   "code": "ACBJ",
+   "memShift": 0,
+   "patchFn": "cbj_jpn_logo"
+  }
+ ],
+ "virt": {
+  "@fn": "cbj_virt"
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "code": "BPPP",
+ "format": 2,
+ "memShift": 288,
+ "patch": {
+  "logo.steps": [
+   {
+    "frames": 400,
+    "keys": []
+   },
+   {
+    "frames": 4,
+    "keys": [
+     "A"
+    ]
+   },
+   {
+    "frames": 1440,
+    "keys": []
+   }
+  ],
+  "logo.wait": 0,
+  "tall.live.bound": 33756760,
+  "tall.live.jump.plus16Base": 48852,
+  "tall.live.jump.scrollAt.0": 33600434,
+  "tall.live.jump.scrollAt.2": 33600442,
+  "tall.live.state": 33756672,
+  "tall.live.view": 33600442
+ },
+ "patchNoShift": [],
+ "title": "Pokemon Pinball: Ruby & Sapphire",
+ "variantOf": "../US/pokemon-pinball-ruby-and-sapphire.json"
+}

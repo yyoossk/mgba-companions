@@ -1,0 +1,86 @@
+{
+ "codes": [
+  "BENE"
+ ],
+ "compose": {
+  "@fn": "er_compose"
+ },
+ "crop": {
+  "h": 160,
+  "w": 240,
+  "x": 0,
+  "y": 0
+ },
+ "format": 2,
+ "hud": {
+  "bgMask": 8,
+  "keep": [
+   {
+    "addr": "0xF0000083",
+    "mask": "0xFF",
+    "size": 4,
+    "value": "0x1"
+   }
+  ],
+  "logoBelow": true,
+  "objs": [
+   {
+    "prio": 0,
+    "tileMax": 1023,
+    "tileMin": 0,
+    "x0": 0,
+    "x1": 239,
+    "y0": -8,
+    "y1": 23
+   }
+  ],
+  "on": [
+   {
+    "addr": "0x600E002",
+    "mask": "0xFFFF",
+    "size": 2,
+    "value": "0x212"
+   },
+   {
+    "addr": "0x400000E",
+    "mask": "0xFFFC",
+    "size": 2,
+    "value": "0x1C08"
+   }
+  ],
+  "rows": 25
+ },
+ "live": [
+  {
+   "addr": "0xF0000080",
+   "mask": "0xFF",
+   "size": 4,
+   "value": "0x0"
+  }
+ ],
+ "logo": {
+  "mask": "logoMaskER",
+  "rev": 1,
+  "wait": 1000
+ },
+ "menu": [
+  {
+   "addr": "0xF0000081",
+   "mask": "0xFF",
+   "size": 4,
+   "value": "0x1"
+  }
+ ],
+ "room": [
+  {
+   "addr": "0xF0000082",
+   "mask": "0xFF",
+   "size": 4,
+   "value": "0x0"
+  }
+ ],
+ "title": "Eragon",
+ "virt": {
+  "@fn": "er_virt"
+ }
+}

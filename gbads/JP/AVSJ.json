@@ -1,0 +1,11 @@
+{
+ "code": "AVSJ",
+ "format": 2,
+ "memShift": 0,
+ "patch": {
+  "logo.layers": 17
+ },
+ "patchNoShift": [],
+ "title": "Sword of Mana",
+ "variantOf": "../US/sword-of-mana.json"
+}

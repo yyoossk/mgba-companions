@@ -1,0 +1,36 @@
+{
+ "code": "AY5J",
+ "format": 2,
+ "memShift": 0,
+ "patch": {
+  "compose": {
+   "@fn": "eds_compose_jp"
+  },
+  "logo": {
+   "layer": 1,
+   "maxY": 120,
+   "steps": [
+    {
+     "frames": 1440,
+     "keys": []
+    },
+    {
+     "frames": 4,
+     "keys": [
+      "START"
+     ]
+    },
+    {
+     "frames": 120,
+     "keys": []
+    }
+   ]
+  },
+  "virt": {
+   "@fn": "eds_virt_jp"
+  }
+ },
+ "patchNoShift": [],
+ "title": "Yu-Gi-Oh! The Eternal Duelist Soul",
+ "variantOf": "../US/yu-gi-oh-the-eternal-duelist-soul.json"
+}

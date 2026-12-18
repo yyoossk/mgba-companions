@@ -1,0 +1,19 @@
+{
+ "code": "A2GJ",
+ "format": 2,
+ "memShift": 0,
+ "patch": {
+  "logo": {
+   "mask": "logoMaskGT3J",
+   "steps": [
+    {
+     "frames": 750,
+     "keys": []
+    }
+   ]
+  }
+ },
+ "patchNoShift": [],
+ "title": "GT Advance 3: Pro Concept Racing",
+ "variantOf": "../US/gt-advance-3-pro-concept-racing.json"
+}

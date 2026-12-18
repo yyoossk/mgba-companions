@@ -1,0 +1,88 @@
+{
+ "codes": [
+  "BDUE",
+  "BDUP"
+ ],
+ "compose": {
+  "@fn": "dms_compose"
+ },
+ "crop": {
+  "h": 160,
+  "w": 240,
+  "x": 0,
+  "y": 0
+ },
+ "format": 2,
+ "live": [
+  {
+   "addr": "0xF0000060",
+   "mask": "0xFF",
+   "size": 4,
+   "value": "0x1"
+  }
+ ],
+ "logo": {
+  "hide": [
+   {
+    "palMask": 32767,
+    "prio": -1,
+    "shapes": 0,
+    "tagged": 0,
+    "tileMax": 1023,
+    "tileMin": 0,
+    "x0": -64,
+    "x1": 304,
+    "y0": -64,
+    "y1": 224
+   }
+  ],
+  "layers": 17,
+  "maxY": 96,
+  "steps": [
+   {
+    "frames": 900,
+    "keys": []
+   },
+   {
+    "frames": 5,
+    "keys": [
+     "START"
+    ]
+   },
+   {
+    "frames": 320,
+    "keys": []
+   },
+   {
+    "frames": 5,
+    "keys": [
+     "START"
+    ]
+   },
+   {
+    "frames": 300,
+    "keys": []
+   }
+  ]
+ },
+ "menu": [
+  {
+   "addr": "0xF0000061",
+   "mask": "0xFF",
+   "size": 4,
+   "value": "0x1"
+  }
+ ],
+ "room": [
+  {
+   "addr": "0xF0000062",
+   "mask": "0x0",
+   "size": 4,
+   "value": "0x0"
+  }
+ ],
+ "title": "Duel Masters: Shadow of the Code",
+ "virt": {
+  "@fn": "dms_virt"
+ }
+}

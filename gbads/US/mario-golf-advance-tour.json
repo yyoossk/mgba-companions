@@ -1,0 +1,236 @@
+{
+ "captureLayers": 12,
+ "codes": [
+  "BMGE",
+  "BMGP",
+  "BMGU"
+ ],
+ "compose": {
+  "@fn": "mga_compose"
+ },
+ "crop": {
+  "h": 160,
+  "w": 240,
+  "x": 0,
+  "y": 0
+ },
+ "format": 2,
+ "hud": {
+  "bgMask": 0,
+  "freeze": [
+   {
+    "addr": "0xF0000054",
+    "alt": "0x10",
+    "hasAlt": true,
+    "mask": "0x1F",
+    "range": true,
+    "size": 2,
+    "value": "0x1"
+   }
+  ],
+  "hold": [
+   [
+    200,
+    30,
+    239,
+    54,
+    30
+   ]
+  ],
+  "logoBelow": true,
+  "logoScale": [
+   3,
+   5
+  ],
+  "logoScaleHud": true,
+  "mapBelow": true,
+  "mapWithHud": true,
+  "objs": [
+   {
+    "palMask": 0,
+    "prio": 1,
+    "shapes": 516,
+    "tagged": 0,
+    "tileMax": 1023,
+    "tileMin": 0,
+    "x0": -32,
+    "x1": 40,
+    "y0": -32,
+    "y1": 60
+   },
+   {
+    "palMask": 0,
+    "prio": 0,
+    "shapes": 4,
+    "tagged": 0,
+    "tileMax": 1023,
+    "tileMin": 0,
+    "x0": 190,
+    "x1": 239,
+    "y0": -32,
+    "y1": 60
+   },
+   {
+    "palMask": 0,
+    "prio": 1,
+    "shapes": 50,
+    "tagged": 0,
+    "tileMax": 1023,
+    "tileMin": 0,
+    "x0": 190,
+    "x1": 239,
+    "y0": -32,
+    "y1": 60
+   },
+   {
+    "prio": 0,
+    "tileMax": 1023,
+    "tileMin": 0,
+    "x0": -32,
+    "x1": 12,
+    "y0": 90,
+    "y1": 159
+   },
+   {
+    "palMask": 0,
+    "prio": 1,
+    "shapes": 16,
+    "tagged": 0,
+    "tileMax": 1023,
+    "tileMin": 0,
+    "x0": -32,
+    "x1": 14,
+    "y0": 120,
+    "y1": 140
+   },
+   {
+    "prio": 0,
+    "tileMax": 1023,
+    "tileMin": 0,
+    "x0": 176,
+    "x1": 239,
+    "y0": 90,
+    "y1": 159
+   },
+   {
+    "palMask": 0,
+    "prio": 1,
+    "shapes": 32,
+    "tagged": 0,
+    "tileMax": 1023,
+    "tileMin": 0,
+    "x0": 186,
+    "x1": 239,
+    "y0": 90,
+    "y1": 159
+   }
+  ],
+  "on": [
+   {
+    "addr": "0x4000000",
+    "mask": "0x1000",
+    "size": 2,
+    "value": "0x1000"
+   }
+  ],
+  "onLost": 20,
+  "onWith": [
+   -32,
+   32,
+   6,
+   38,
+   0,
+   1023,
+   1,
+   0,
+   0,
+   4
+  ]
+ },
+ "live": [
+  {
+   "addr": "0x2030845",
+   "mask": "0xFF",
+   "size": 1,
+   "value": "0x1"
+  },
+  {
+   "addr": "0x4000000",
+   "alt": "0x0",
+   "hasAlt": true,
+   "mask": "0x7",
+   "size": 2,
+   "value": "0x2"
+  },
+  {
+   "addr": "0x4000000",
+   "mask": "0x800",
+   "size": 2,
+   "value": "0x800"
+  }
+ ],
+ "logo": {
+  "mask": "logoMaskMGAE",
+  "steps": [
+   {
+    "frames": 720,
+    "keys": []
+   },
+   {
+    "frames": 3,
+    "keys": [
+     "START"
+    ]
+   },
+   {
+    "frames": 69,
+    "keys": []
+   },
+   {
+    "frames": 3,
+    "keys": [
+     "A"
+    ]
+   },
+   {
+    "frames": 90,
+    "keys": []
+   }
+  ]
+ },
+ "room": [
+  {
+   "addr": "0x2030845",
+   "mask": "0xFF",
+   "size": 1,
+   "value": "0x1"
+  }
+ ],
+ "title": "Mario Golf: Advance Tour",
+ "variants": [
+  {
+   "code": "BMGF",
+   "memShift": 0
+  },
+  {
+   "code": "BMGD",
+   "memShift": 0
+  },
+  {
+   "code": "BMGI",
+   "memShift": 0
+  },
+  {
+   "code": "BMGS",
+   "memShift": 0
+  },
+  {
+   "code": "BMGJ",
+   "memShift": 0,
+   "patchFn": "mga_jpn"
+  }
+ ],
+ "virt": {
+  "@fn": "mga_virt"
+ }
+}

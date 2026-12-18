@@ -1,0 +1,161 @@
+{
+ "codes": [
+  "BM5E"
+ ],
+ "compose": {
+  "@fn": "mvdk_compose"
+ },
+ "crop": {
+  "h": 160,
+  "w": 240,
+  "x": 0,
+  "y": 0
+ },
+ "format": 2,
+ "hud": {
+  "alt": {
+   "bgMask": 0,
+   "mapBelow": true,
+   "on": [
+    {
+     "addr": "0x30009C0",
+     "mask": "0xFF",
+     "size": 1,
+     "value": "0x21"
+    }
+   ]
+  },
+  "black": true,
+  "emptyIsOff": true,
+  "freeze": [
+   {
+    "addr": "0x30009C0",
+    "mask": "0xFF",
+    "size": 1,
+    "value": "0x10"
+   }
+  ],
+  "keep": [
+   {
+    "addr": "0x30009C0",
+    "alt": "0x11",
+    "hasAlt": true,
+    "mask": "0xFF",
+    "range": true,
+    "size": 1,
+    "value": "0xE"
+   }
+  ],
+  "mapBelow": true,
+  "moves": [
+   {
+    "how": 0,
+    "vhow": "T",
+    "x": 0,
+    "x0": 0,
+    "x1": 239,
+    "y": 6,
+    "y0": 0,
+    "y1": 40
+   }
+  ],
+  "objs": [
+   {
+    "palMask": 0,
+    "prio": 0,
+    "shapes": 3579,
+    "tagged": 0,
+    "tileMax": 1023,
+    "tileMin": 0,
+    "x0": -32,
+    "x1": 239,
+    "y0": -16,
+    "y1": 20
+   }
+  ],
+  "on": [
+   {
+    "addr": "0x30009C0",
+    "alt": "0x10",
+    "hasAlt": true,
+    "mask": "0xFF",
+    "size": 1,
+    "value": "0xD"
+   }
+  ]
+ },
+ "live": [
+  {
+   "addr": "0xF0000080",
+   "mask": "0xFF",
+   "size": 4,
+   "value": "0x1"
+  }
+ ],
+ "logo": {
+  "mask": "logoMaskMVDK",
+  "rev": 1,
+  "steps": [
+   {
+    "frames": 600,
+    "keys": []
+   },
+   {
+    "frames": 4,
+    "keys": [
+     "START"
+    ]
+   },
+   {
+    "frames": 300,
+    "keys": []
+   }
+  ]
+ },
+ "logoIf": [
+  {
+   "addr": "0xF0000081",
+   "mask": "0xFF",
+   "size": 4,
+   "value": "0x1"
+  }
+ ],
+ "menu": [
+  {
+   "addr": "0xF0000081",
+   "mask": "0xFF",
+   "size": 4,
+   "value": "0x1"
+  }
+ ],
+ "room": [
+  {
+   "addr": "0xF0000082",
+   "mask": "0x0",
+   "size": 4,
+   "value": "0x0"
+  },
+  {
+   "addr": "0xF0000080",
+   "mask": "0x0",
+   "size": 4,
+   "value": "0x0"
+  }
+ ],
+ "title": "Mario vs. Donkey Kong",
+ "variants": [
+  {
+   "code": "BM5P",
+   "memShift": 0,
+   "patchFn": "mvdk_eur"
+  },
+  {
+   "code": "BM5J",
+   "memShift": 0,
+   "patchFn": "mvdk_jpn"
+  }
+ ],
+ "virt": {
+  "@fn": "mvdk_virt"
+ }
+}

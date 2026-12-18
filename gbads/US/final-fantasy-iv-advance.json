@@ -1,0 +1,98 @@
+{
+ "codes": [
+  "BZ4E"
+ ],
+ "composePages": {
+  "@fn": "ff4_compose"
+ },
+ "crop": {
+  "h": 160,
+  "w": 240,
+  "x": 0,
+  "y": 0
+ },
+ "format": 2,
+ "live": [
+  {
+   "addr": "0xF0000090",
+   "mask": "0xFF",
+   "size": 4,
+   "value": "0x0"
+  }
+ ],
+ "logo": {
+  "layers": 4,
+  "lightEdgeClear": true,
+  "maxY": 110,
+  "steps": [
+   {
+    "frames": 200,
+    "keys": []
+   },
+   {
+    "frames": 4,
+    "keys": [
+     "START"
+    ]
+   },
+   {
+    "frames": 146,
+    "keys": []
+   },
+   {
+    "frames": 4,
+    "keys": [
+     "START"
+    ]
+   },
+   {
+    "frames": 146,
+    "keys": []
+   },
+   {
+    "frames": 4,
+    "keys": [
+     "START"
+    ]
+   },
+   {
+    "frames": 146,
+    "keys": []
+   },
+   {
+    "frames": 4,
+    "keys": [
+     "START"
+    ]
+   },
+   {
+    "frames": 400,
+    "keys": []
+   }
+  ]
+ },
+ "menu": [
+  {
+   "addr": "0xF0000090",
+   "mask": "0xFF",
+   "size": 4,
+   "value": "0x1"
+  }
+ ],
+ "title": "Final Fantasy IV Advance",
+ "variants": [
+  {
+   "code": "BZ4P",
+   "memShift": 0,
+   "patchFn": "ff4_eur"
+  },
+  {
+   "code": "BZ4J",
+   "memShift": 0
+  }
+ ],
+ "views": true,
+ "virt": {
+  "@fn": "ff4_virt"
+ }
+}

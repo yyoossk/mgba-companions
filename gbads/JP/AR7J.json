@@ -1,0 +1,15 @@
+{
+ "code": "AR7J",
+ "format": 2,
+ "memShift": 0,
+ "patch": {
+  "hud.backdropWhen.0.addr": "0x300626C",
+  "hud.on.2.addr": "0x30019E2"
+ },
+ "patchNoShift": [
+  "hud.on.2.addr",
+  "hud.backdropWhen.0.addr"
+ ],
+ "title": "GT Advance 2: Rally Racing",
+ "variantOf": "../US/gt-advance-2-rally-racing.json"
+}

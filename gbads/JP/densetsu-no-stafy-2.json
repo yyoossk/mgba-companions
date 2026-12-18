@@ -1,0 +1,91 @@
+{
+ "codes": [
+  "AVFJ"
+ ],
+ "format": 2,
+ "hud": {
+  "logoBelow": true,
+  "moves": [
+   {
+    "how": "L",
+    "vhow": "T",
+    "x": 8,
+    "x0": 56,
+    "x1": 83,
+    "y": 4,
+    "y0": 136,
+    "y1": 159
+   },
+   {
+    "how": "C",
+    "vhow": "T",
+    "x": 120,
+    "x0": 84,
+    "x1": 167,
+    "y": 4,
+    "y0": 136,
+    "y1": 159
+   },
+   {
+    "how": "R",
+    "vhow": "T",
+    "x": 231,
+    "x0": 168,
+    "x1": 239,
+    "y": 5,
+    "y0": 136,
+    "y1": 159
+   }
+  ],
+  "objs": [
+   {
+    "prio": 1,
+    "tileMax": 1023,
+    "tileMin": 0,
+    "x0": 0,
+    "x1": 239,
+    "y0": 136,
+    "y1": 159
+   }
+  ],
+  "on": [
+   {
+    "addr": "0x200002C",
+    "mask": "0xFF",
+    "size": 1,
+    "value": "0x0"
+   }
+  ]
+ },
+ "logo": {
+  "layer": 1,
+  "maxY": 96,
+  "steps": [
+   {
+    "frames": 1600,
+    "keys": []
+   },
+   {
+    "frames": 4,
+    "keys": [
+     "START"
+    ]
+   },
+   {
+    "frames": 200,
+    "keys": []
+   }
+  ]
+ },
+ "logoIf": [
+  {
+   "addr": "0x4000000",
+   "mask": "0xFFFF",
+   "size": 2,
+   "value": "0x7F40"
+  }
+ ],
+ "logoIfLast": true,
+ "logoOnly": true,
+ "title": "Densetsu no Stafy 2"
+}

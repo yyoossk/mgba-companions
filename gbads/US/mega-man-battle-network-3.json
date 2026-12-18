@@ -1,0 +1,101 @@
+{
+ "codes": [
+  "A3XE"
+ ],
+ "compose": {
+  "@fn": "mmbn3_compose"
+ },
+ "crop": {
+  "h": 160,
+  "w": 240,
+  "x": 0,
+  "y": 0
+ },
+ "format": 2,
+ "live": [
+  {
+   "addr": "0x20097F8",
+   "mask": "0xFF",
+   "size": 1,
+   "value": "0x4"
+  }
+ ],
+ "liveView": {
+  "@fn": "mmbn3_live_view"
+ },
+ "logo": {
+  "edgeClear": [
+   27602,
+   36066,
+   44531,
+   52991,
+   59391
+  ],
+  "layers": 4,
+  "maxY": 104,
+  "wait": 420
+ },
+ "menu": [
+  {
+   "addr": "0x20097F8",
+   "alt": "0x20",
+   "hasAlt": true,
+   "mask": "0xFF",
+   "size": 1,
+   "value": "0x0"
+  }
+ ],
+ "room": [
+  {
+   "addr": "0x20018A0",
+   "mask": "0xFFFF",
+   "size": 2,
+   "value": "0x0"
+  },
+  {
+   "addr": "0x20018A2",
+   "mask": "0xFFFF",
+   "size": 2,
+   "value": "0x0"
+  },
+  {
+   "addr": "0x2001884",
+   "mask": "0xFFFF",
+   "size": 2,
+   "value": "0x0"
+  },
+  {
+   "addr": "0x20018F4",
+   "mask": "0x0",
+   "size": 4,
+   "value": "0x0"
+  }
+ ],
+ "title": "Mega Man Battle Network 3",
+ "variants": [
+  {
+   "code": "A6BE",
+   "memShift": 0,
+   "patchFn": "mmbn3_white"
+  },
+  {
+   "code": "A3XP",
+   "memShift": 0
+  },
+  {
+   "code": "A6BP",
+   "memShift": 0,
+   "patchFn": "mmbn3_white"
+  },
+  {
+   "code": "A6BJ",
+   "memShift": 0,
+   "patchFn": "mmbn3_jpn"
+  },
+  {
+   "code": "A3XJ",
+   "memShift": 0,
+   "patchFn": "mmbn3_jpn_black"
+  }
+ ]
+}

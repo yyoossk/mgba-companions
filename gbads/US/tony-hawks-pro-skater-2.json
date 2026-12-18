@@ -1,0 +1,132 @@
+{
+ "codes": [
+  "ATHE",
+  "ATHF",
+  "ATHD"
+ ],
+ "controls": {
+  "fourFace": true,
+  "hud": [
+   [
+    2,
+    2
+   ],
+   [
+    2,
+    24
+   ],
+   [
+    4,
+    35
+   ]
+  ],
+  "mode": 2
+ },
+ "format": 2,
+ "logo": {
+  "mask": "logoMaskTHPS2",
+  "wait": 920
+ },
+ "logoOnly": true,
+ "snap": {
+  "backdrop": [
+   7
+  ],
+  "backdropHide": [],
+  "keyRgb": [
+   [
+    [
+     238,
+     6,
+     9741790
+    ],
+    [
+     180,
+     24,
+     8688846
+    ],
+    [
+     203,
+     24,
+     8688846
+    ],
+    [
+     27,
+     69,
+     3225913
+    ],
+    [
+     116,
+     86,
+     3225922
+    ],
+    [
+     194,
+     102,
+     3228234
+    ],
+    [
+     66,
+     131,
+     2089
+    ],
+    [
+     217,
+     136,
+     11386326
+    ]
+   ]
+  ],
+  "mem": [
+   {
+    "addr": "0x10",
+    "mask": "0xC",
+    "value": "0x392931"
+   },
+   {
+    "addr": "0x34",
+    "mask": "0x1D",
+    "value": "0x7B7B7B"
+   },
+   {
+    "addr": "0x5",
+    "mask": "0x31",
+    "value": "0x294252"
+   },
+   {
+    "addr": "0xD6",
+    "mask": "0x47",
+    "value": "0x943908"
+   },
+   {
+    "addr": "0x7",
+    "mask": "0x5C",
+    "value": "0x29949C"
+   },
+   {
+    "addr": "0x1B",
+    "mask": "0x70",
+    "value": "0x9C8410"
+   },
+   {
+    "addr": "0x57",
+    "mask": "0x82",
+    "value": "0xA5ADAD"
+   },
+   {
+    "addr": "0x56",
+    "mask": "0x92",
+    "value": "0xC6CED6"
+   }
+  ],
+  "revert": []
+ },
+ "title": "Tony Hawk's Pro Skater 2",
+ "variants": [
+  {
+   "code": "ATHJ",
+   "memShift": 0,
+   "patchFn": "thps2_jpn"
+  }
+ ]
+}

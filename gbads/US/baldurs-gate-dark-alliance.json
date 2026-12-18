@@ -1,0 +1,41 @@
+{
+ "codes": [
+  "BGDE",
+  "BGDP"
+ ],
+ "crop": {
+  "h": 160,
+  "w": 240,
+  "x": 0,
+  "y": 0
+ },
+ "format": 2,
+ "live": [
+  {
+   "addr": "0xF0000091",
+   "mask": "0xFF",
+   "size": 1,
+   "value": "0x1"
+  }
+ ],
+ "liveView": {
+  "@fn": "bgd_live_view"
+ },
+ "logo": {
+  "mask": "logoMaskBGD",
+  "rev": 1,
+  "wait": 1500
+ },
+ "menu": [
+  {
+   "addr": "0xF0000090",
+   "mask": "0xFF",
+   "size": 4,
+   "value": "0x1"
+  }
+ ],
+ "title": "Baldur's Gate: Dark Alliance",
+ "virt": {
+  "@fn": "bgd_virt"
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "codes": [
+  "A2UJ"
+ ],
+ "format": 2,
+ "logo": {
+  "mask": "logoMaskM12",
+  "steps": [
+   {
+    "frames": 300,
+    "keys": []
+   }
+  ]
+ },
+ "logoFor": [],
+ "logoOnly": true,
+ "nLogoFor": 1,
+ "pick": {
+  "@fn": "m12_pick"
+ },
+ "title": "MOTHER 1+2",
+ "variants": [
+  {
+   "code": "A2U1",
+   "memShift": 0,
+   "patchFn": "m12_m1"
+  }
+ ]
+}

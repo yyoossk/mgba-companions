@@ -2,21 +2,97 @@
  "format": 1,
  "profiles": [
   {
+   "file": "US/capture-test.json",
+   "title": "Capture test",
+   "codes": [
+    "BPEE"
+   ]
+  },
+  {
+   "file": "US/pokemon-firered-leafgreen-preliminary.json",
+   "title": "Pokemon FireRed / LeafGreen (preliminary)",
+   "codes": [
+    "BPRE",
+    "BPGE",
+    "BPRJ",
+    "BPGJ"
+   ]
+  },
+  {
+   "file": "EU/pokemon-firered-leafgreen-preliminary-german-french.json",
+   "title": "Pokemon FireRed / LeafGreen (preliminary, German, French)",
+   "codes": [
+    "BPRD",
+    "BPGD",
+    "BPRF",
+    "BPGF"
+   ]
+  },
+  {
+   "file": "EU/pokemon-firered-leafgreen-preliminary-italian-spanish.json",
+   "title": "Pokemon FireRed / LeafGreen (preliminary, Italian, Spanish)",
+   "codes": [
+    "BPRI",
+    "BPGI",
+    "BPRS",
+    "BPGS"
+   ]
+  },
+  {
+   "file": "US/pokemon-ruby-sapphire-preliminary.json",
+   "title": "Pokemon Ruby / Sapphire (preliminary)",
+   "codes": [
+    "AXVE",
+    "AXPE",
+    "AXVJ",
+    "AXPJ"
+   ]
+  },
+  {
+   "file": "EU/pokemon-ruby-sapphire-preliminary-german-french.json",
+   "title": "Pokemon Ruby / Sapphire (preliminary, German, French)",
+   "codes": [
+    "AXVD",
+    "AXPD",
+    "AXVF",
+    "AXPF"
+   ]
+  },
+  {
+   "file": "EU/pokemon-ruby-sapphire-preliminary-italian-spanish.json",
+   "title": "Pokemon Ruby / Sapphire (preliminary, Italian, Spanish)",
+   "codes": [
+    "AXVI",
+    "AXPI",
+    "AXVS",
+    "AXPS"
+   ]
+  },
+  {
+   "file": "US/pokemon-emerald-preliminary.json",
+   "title": "Pokemon Emerald (preliminary)",
+   "codes": [
+    "BPEE",
+    "BPEJ",
+    "BPED",
+    "BPEF"
+   ]
+  },
+  {
+   "file": "EU/pokemon-emerald-preliminary-italian-spanish.json",
+   "title": "Pokemon Emerald (preliminary, Italian, Spanish)",
+   "codes": [
+    "BPEI",
+    "BPES"
+   ]
+  },
+  {
    "file": "US/castlevania-aria-of-sorrow.json",
    "title": "Castlevania: Aria of Sorrow",
    "codes": [
     "A2CE",
     "A2CP",
     "A2CJ"
-   ]
-  },
-  {
-   "file": "US/castlevania-circle-of-the-moon.json",
-   "title": "Castlevania: Circle of the Moon",
-   "codes": [
-    "AAME",
-    "AAMP",
-    "AAMJ"
    ]
   },
   {
@@ -29,38 +105,12 @@
    ]
   },
   {
-   "file": "US/kirby-and-the-amazing-mirror.json",
-   "title": "Kirby & The Amazing Mirror",
+   "file": "US/castlevania-circle-of-the-moon.json",
+   "title": "Castlevania: Circle of the Moon",
    "codes": [
-    "B8KE",
-    "B8KP",
-    "B8KJ"
-   ]
-  },
-  {
-   "file": "US/kirby-nightmare-in-dream-land.json",
-   "title": "Kirby: Nightmare in Dream Land",
-   "codes": [
-    "A7KE",
-    "A7KP",
-    "A7KJ"
-   ]
-  },
-  {
-   "file": "US/lady-sia.json",
-   "title": "Lady Sia",
-   "codes": [
-    "ALDE",
-    "ALDP"
-   ]
-  },
-  {
-   "file": "US/metroid-fusion.json",
-   "title": "Metroid Fusion",
-   "codes": [
-    "AMTE",
-    "AMTP",
-    "AMTJ"
+    "AAME",
+    "AAMP",
+    "AAMJ"
    ]
   },
   {
@@ -73,19 +123,226 @@
    ]
   },
   {
-   "file": "US/river-city-ransom-ex.json",
-   "title": "River City Ransom EX",
+   "file": "US/metroid-fusion.json",
+   "title": "Metroid Fusion",
    "codes": [
-    "BDTE",
-    "BDTJ"
+    "AMTE",
+    "AMTP",
+    "AMTJ"
    ]
   },
   {
-   "file": "US/spider-man-mysterios-menace.json",
-   "title": "Spider-Man: Mysterio's Menace",
+   "file": "US/kirby-and-the-amazing-mirror.json",
+   "title": "Kirby & The Amazing Mirror",
    "codes": [
-    "ASEE",
-    "ASEJ"
+    "B8KE",
+    "B8KP",
+    "B8KJ"
+   ]
+  },
+  {
+   "file": "US/zelda-a-link-to-the-past.json",
+   "title": "The Legend of Zelda: A Link to the Past",
+   "codes": [
+    "AZLE",
+    "AZLP",
+    "AZLJ"
+   ]
+  },
+  {
+   "file": "US/the-legend-of-zelda-the-minish-cap.json",
+   "title": "The Legend of Zelda: The Minish Cap",
+   "codes": [
+    "BZME",
+    "BZMP",
+    "BZMJ"
+   ]
+  },
+  {
+   "file": "US/sword-of-mana.json",
+   "title": "Sword of Mana",
+   "codes": [
+    "AVSE",
+    "AVSY",
+    "AVSJ"
+   ]
+  },
+  {
+   "file": "US/tactics-ogre-the-knight-of-lodis.json",
+   "title": "Tactics Ogre: The Knight of Lodis",
+   "codes": [
+    "ATOE"
+   ]
+  },
+  {
+   "file": "JP/tactics-ogre-the-knight-of-lodis.json",
+   "title": "Tactics Ogre: The Knight of Lodis",
+   "codes": [
+    "ATOJ"
+   ]
+  },
+  {
+   "file": "US/golden-sun.json",
+   "title": "Golden Sun",
+   "codes": [
+    "AGSE",
+    "AGSF",
+    "AGSI",
+    "AGSD"
+   ]
+  },
+  {
+   "file": "EU/golden-sun.json",
+   "title": "Golden Sun",
+   "codes": [
+    "AGSS",
+    "AGSJ"
+   ]
+  },
+  {
+   "file": "US/golden-sun-the-lost-age.json",
+   "title": "Golden Sun: The Lost Age",
+   "codes": [
+    "AGFE",
+    "AGFD",
+    "AGFF",
+    "AGFI",
+    "AGFS",
+    "AGFJ"
+   ]
+  },
+  {
+   "file": "US/summon-night-swordcraft-story.json",
+   "title": "Summon Night: Swordcraft Story",
+   "codes": [
+    "AB4E",
+    "AB4J"
+   ]
+  },
+  {
+   "file": "US/pokemon-pinball-ruby-and-sapphire.json",
+   "title": "Pokemon Pinball: Ruby & Sapphire",
+   "codes": [
+    "BPPE",
+    "BPPJ",
+    "BPPP"
+   ]
+  },
+  {
+   "file": "US/sonic-pinball-party.json",
+   "title": "Sonic Pinball Party",
+   "codes": [
+    "A3VE",
+    "A3VP"
+   ]
+  },
+  {
+   "file": "US/mario-power-tennis.json",
+   "title": "Mario Power Tennis",
+   "codes": [
+    "BTME",
+    "BTMP",
+    "BTMJ"
+   ]
+  },
+  {
+   "file": "US/muppet-pinball-mayhem.json",
+   "title": "Muppet Pinball Mayhem",
+   "codes": [
+    "AMWE",
+    "AMWP"
+   ]
+  },
+  {
+   "file": "US/pinball-tycoon.json",
+   "title": "Pinball Tycoon",
+   "codes": [
+    "A2TE",
+    "A2TP"
+   ]
+  },
+  {
+   "file": "US/pac-man-pinball-advance.json",
+   "title": "Pac-Man Pinball Advance",
+   "codes": [
+    "BP8E",
+    "BP8P"
+   ]
+  },
+  {
+   "file": "EU/ottifanten-pinball.json",
+   "title": "Ottifanten Pinball",
+   "codes": [
+    "BOFD"
+   ]
+  },
+  {
+   "file": "US/hardcore-pinball.json",
+   "title": "Hardcore Pinball",
+   "codes": [
+    "AH6E"
+   ]
+  },
+  {
+   "file": "EU/pinball-challenge-deluxe.json",
+   "title": "Pinball Challenge Deluxe",
+   "codes": [
+    "APLP"
+   ]
+  },
+  {
+   "file": "US/the-pinball-of-the-dead.json",
+   "title": "The Pinball of the Dead",
+   "codes": [
+    "APDE",
+    "AZOJ",
+    "APDP"
+   ]
+  },
+  {
+   "file": "US/sonic-advance.json",
+   "title": "Sonic Advance",
+   "codes": [
+    "ASOE",
+    "ASOP",
+    "ASOJ"
+   ]
+  },
+  {
+   "file": "US/sonic-advance-2.json",
+   "title": "Sonic Advance 2",
+   "codes": [
+    "A2NE",
+    "A2NP",
+    "A2NJ"
+   ]
+  },
+  {
+   "file": "US/sonic-advance-3.json",
+   "title": "Sonic Advance 3",
+   "codes": [
+    "B3SE",
+    "B3SP",
+    "B3SJ"
+   ]
+  },
+  {
+   "file": "US/tony-hawks-pro-skater-2.json",
+   "title": "Tony Hawk's Pro Skater 2",
+   "codes": [
+    "ATHE",
+    "ATHF",
+    "ATHD",
+    "ATHJ"
+   ]
+  },
+  {
+   "file": "US/tony-hawks-pro-skater-3.json",
+   "title": "Tony Hawk's Pro Skater 3",
+   "codes": [
+    "AT3E",
+    "AT3F",
+    "AT3D"
    ]
   },
   {
@@ -102,7 +359,412 @@
    "title": "Super Mario Advance 4: Super Mario Bros. 3",
    "codes": [
     "AX4E",
-    "AX4P"
+    "AX4P",
+    "AX4J",
+    "AX4R"
+   ]
+  },
+  {
+   "file": "US/final-fantasy-tactics-advance.json",
+   "title": "Final Fantasy Tactics Advance",
+   "codes": [
+    "AFXE",
+    "AFXP",
+    "AFXJ"
+   ]
+  },
+  {
+   "file": "US/mario-kart-super-circuit.json",
+   "title": "Mario Kart: Super Circuit",
+   "codes": [
+    "AMKE",
+    "AMKP",
+    "AMKJ"
+   ]
+  },
+  {
+   "file": "US/nicktoons-racing.json",
+   "title": "Nicktoons Racing",
+   "codes": [
+    "ANQE",
+    "ANQP"
+   ]
+  },
+  {
+   "file": "US/f-zero-gp-legend.json",
+   "title": "F-Zero: GP Legend",
+   "codes": [
+    "BFZE",
+    "BFZJ",
+    "BFZP"
+   ]
+  },
+  {
+   "file": "US/konami-krazy-racers.json",
+   "title": "Konami Krazy Racers",
+   "codes": [
+    "AKWE",
+    "AKWP",
+    "AKWJ"
+   ]
+  },
+  {
+   "file": "JP/f-zero-climax.json",
+   "title": "F-Zero Climax",
+   "codes": [
+    "BFTJ"
+   ]
+  },
+  {
+   "file": "US/banjo-pilot.json",
+   "title": "Banjo-Pilot",
+   "codes": [
+    "BAJE",
+    "BAJP"
+   ]
+  },
+  {
+   "file": "US/f-zero-maximum-velocity.json",
+   "title": "F-Zero: Maximum Velocity",
+   "codes": [
+    "AFZE",
+    "AFZJ",
+    "AFZC"
+   ]
+  },
+  {
+   "file": "US/cartoon-network-speedway.json",
+   "title": "Cartoon Network Speedway",
+   "codes": [
+    "ANRE"
+   ]
+  },
+  {
+   "file": "US/crash-nitro-kart.json",
+   "title": "Crash Nitro Kart",
+   "codes": [
+    "BCNE",
+    "BCNP",
+    "BCNJ"
+   ]
+  },
+  {
+   "file": "US/digimon-racing.json",
+   "title": "Digimon Racing",
+   "codes": [
+    "BDGE",
+    "BDGP",
+    "BDJJ"
+   ]
+  },
+  {
+   "file": "US/v-rally-3.json",
+   "title": "V-Rally 3",
+   "codes": [
+    "AVRE",
+    "AVRP",
+    "AVRJ"
+   ]
+  },
+  {
+   "file": "US/gt-advance-championship-racing.json",
+   "title": "GT Advance Championship Racing",
+   "codes": [
+    "ACAE",
+    "AG7J"
+   ]
+  },
+  {
+   "file": "US/gt-advance-3-pro-concept-racing.json",
+   "title": "GT Advance 3: Pro Concept Racing",
+   "codes": [
+    "A2GE",
+    "A2GP",
+    "A2GJ"
+   ]
+  },
+  {
+   "file": "US/gt-advance-2-rally-racing.json",
+   "title": "GT Advance 2: Rally Racing",
+   "codes": [
+    "AGWE",
+    "AGWP",
+    "AR7J"
+   ]
+  },
+  {
+   "file": "US/summon-night-swordcraft-story-2.json",
+   "title": "Summon Night: Swordcraft Story 2",
+   "codes": [
+    "BSKE",
+    "BSKJ"
+   ]
+  },
+  {
+   "file": "US/spider-man-mysterios-menace.json",
+   "title": "Spider-Man: Mysterio's Menace",
+   "codes": [
+    "ASEE",
+    "ASEJ"
+   ]
+  },
+  {
+   "file": "US/lady-sia.json",
+   "title": "Lady Sia",
+   "codes": [
+    "ALDE",
+    "ALDP"
+   ]
+  },
+  {
+   "file": "US/banjo-kazooie-gruntys-revenge.json",
+   "title": "Banjo-Kazooie: Grunty's Revenge",
+   "codes": [
+    "BKZE",
+    "BKZX",
+    "BKZI",
+    "BKZS"
+   ]
+  },
+  {
+   "file": "US/ninja-five-o.json",
+   "title": "Ninja Five-O",
+   "codes": [
+    "ANXE",
+    "ANXP"
+   ]
+  },
+  {
+   "file": "US/warioware-inc-mega-microgame.json",
+   "title": "WarioWare, Inc.: Mega Microgame$!",
+   "codes": [
+    "AZWE",
+    "AZWP",
+    "AZWJ"
+   ]
+  },
+  {
+   "file": "US/warioware-twisted.json",
+   "title": "WarioWare: Twisted!",
+   "codes": [
+    "RZWE",
+    "RZWJ"
+   ]
+  },
+  {
+   "file": "US/wario-land-4.json",
+   "title": "Wario Land 4",
+   "codes": [
+    "AWAE",
+    "AWAJ"
+   ]
+  },
+  {
+   "file": "US/kirby-nightmare-in-dream-land.json",
+   "title": "Kirby: Nightmare in Dream Land",
+   "codes": [
+    "A7KE",
+    "A7KP",
+    "A7KJ"
+   ]
+  },
+  {
+   "file": "US/super-mario-advance-3-yoshis-island.json",
+   "title": "Super Mario Advance 3: Yoshi's Island",
+   "codes": [
+    "A3AE",
+    "A3AJ",
+    "A3AP"
+   ]
+  },
+  {
+   "file": "US/mario-and-luigi-superstar-saga.json",
+   "title": "Mario & Luigi: Superstar Saga",
+   "codes": [
+    "A88E",
+    "A88P",
+    "A88J"
+   ]
+  },
+  {
+   "file": "US/dragon-ball-z-the-legacy-of-goku.json",
+   "title": "Dragon Ball Z: The Legacy of Goku",
+   "codes": [
+    "ALGE",
+    "ALGP"
+   ]
+  },
+  {
+   "file": "US/dragon-ball-z-the-legacy-of-goku-ii.json",
+   "title": "Dragon Ball Z: The Legacy of Goku II",
+   "codes": [
+    "ALFE",
+    "ALFP",
+    "ALFJ"
+   ]
+  },
+  {
+   "file": "US/dragon-ball-z-buus-fury.json",
+   "title": "Dragon Ball Z: Buu's Fury",
+   "codes": [
+    "BG3E"
+   ]
+  },
+  {
+   "file": "US/river-city-ransom-ex.json",
+   "title": "River City Ransom EX",
+   "codes": [
+    "BDTE",
+    "BDTJ"
+   ]
+  },
+  {
+   "file": "US/fire-emblem.json",
+   "title": "Fire Emblem",
+   "codes": [
+    "AE7E",
+    "AE7X",
+    "AE7Y",
+    "AE7J"
+   ]
+  },
+  {
+   "file": "US/fire-emblem-the-sacred-stones.json",
+   "title": "Fire Emblem: The Sacred Stones",
+   "codes": [
+    "BE8E",
+    "BE8P",
+    "BE8J"
+   ]
+  },
+  {
+   "file": "JP/fire-emblem-fuuin-no-tsurugi.json",
+   "title": "Fire Emblem: Fuuin no Tsurugi",
+   "codes": [
+    "AFEJ"
+   ]
+  },
+  {
+   "file": "US/advance-wars.json",
+   "title": "Advance Wars",
+   "codes": [
+    "AWRE",
+    "AWRP",
+    "BGW1"
+   ]
+  },
+  {
+   "file": "US/advance-wars-2-black-hole-rising.json",
+   "title": "Advance Wars 2: Black Hole Rising",
+   "codes": [
+    "AW2E",
+    "AW2P",
+    "BGW2"
+   ]
+  },
+  {
+   "file": "JP/game-boy-wars-advance-1-2.json",
+   "title": "Game Boy Wars Advance 1+2",
+   "codes": [
+    "BGWJ"
+   ]
+  },
+  {
+   "file": "US/kingdom-hearts-chain-of-memories.json",
+   "title": "Kingdom Hearts: Chain of Memories",
+   "codes": [
+    "B8CE",
+    "B8CP",
+    "B8CJ"
+   ]
+  },
+  {
+   "file": "US/yu-gi-oh-the-eternal-duelist-soul.json",
+   "title": "Yu-Gi-Oh! The Eternal Duelist Soul",
+   "codes": [
+    "AY5E",
+    "AY5J"
+   ]
+  },
+  {
+   "file": "US/yu-gi-oh-world-championship-tournament-2004.json",
+   "title": "Yu-Gi-Oh! World Championship Tournament 2004",
+   "codes": [
+    "BYWE",
+    "BYWP",
+    "BY3J"
+   ]
+  },
+  {
+   "file": "US/yu-gi-oh-ultimate-masters-world-championship-tournament-2006.json",
+   "title": "Yu-Gi-Oh! Ultimate Masters: World Championship Tournament 2006",
+   "codes": [
+    "BY6E",
+    "BY6P"
+   ]
+  },
+  {
+   "file": "US/duel-masters-kaijudo-showdown.json",
+   "title": "Duel Masters: Kaijudo Showdown",
+   "codes": [
+    "BD6E",
+    "BD6P"
+   ]
+  },
+  {
+   "file": "US/duel-masters-sempai-legends.json",
+   "title": "Duel Masters: Sempai Legends",
+   "codes": [
+    "AA9E"
+   ]
+  },
+  {
+   "file": "EU/duel-masters-sempai-legends.json",
+   "title": "Duel Masters: Sempai Legends",
+   "codes": [
+    "AA9P"
+   ]
+  },
+  {
+   "file": "US/duel-masters-shadow-of-the-code.json",
+   "title": "Duel Masters: Shadow of the Code",
+   "codes": [
+    "BDUE",
+    "BDUP"
+   ]
+  },
+  {
+   "file": "US/yu-gi-oh-7-trials-to-glory.json",
+   "title": "Yu-Gi-Oh! 7 Trials to Glory",
+   "codes": [
+    "BY7E",
+    "BYIJ"
+   ]
+  },
+  {
+   "file": "US/zoids-legacy.json",
+   "title": "Zoids: Legacy",
+   "codes": [
+    "AZ2E",
+    "AZ2J"
+   ]
+  },
+  {
+   "file": "US/harvest-moon-friends-of-mineral-town.json",
+   "title": "Harvest Moon: Friends of Mineral Town",
+   "codes": [
+    "A4NE",
+    "A4NP",
+    "A4ND",
+    "A4NJ"
+   ]
+  },
+  {
+   "file": "US/harvest-moon-more-friends-of-mineral-town.json",
+   "title": "Harvest Moon: More Friends of Mineral Town",
+   "codes": [
+    "BFGE",
+    "BFGJ"
    ]
   },
   {
@@ -114,26 +776,435 @@
    ]
   },
   {
-   "file": "US/tony-hawks-pro-skater-3.json",
-   "title": "Tony Hawk's Pro Skater 3",
+   "file": "US/mega-man-battle-network.json",
+   "title": "Mega Man Battle Network",
    "codes": [
-    "AT3E"
+    "AREE",
+    "AREP",
+    "AREJ"
    ]
   },
   {
-   "file": "US/wario-land-4.json",
-   "title": "Wario Land 4",
+   "file": "US/mega-man-battle-network-2.json",
+   "title": "Mega Man Battle Network 2",
    "codes": [
-    "AWAE"
+    "AE2E",
+    "AM2P",
+    "AE2J"
    ]
   },
   {
-   "file": "US/zelda-a-link-to-the-past.json",
-   "title": "The Legend of Zelda: A Link to the Past",
+   "file": "US/mega-man-battle-network-3.json",
+   "title": "Mega Man Battle Network 3",
    "codes": [
-    "AZLE",
-    "AZLP",
-    "AZLJ"
+    "A3XE",
+    "A6BE",
+    "A3XP",
+    "A6BP",
+    "A6BJ",
+    "A3XJ"
+   ]
+  },
+  {
+   "file": "US/mega-man-battle-network-4.json",
+   "title": "Mega Man Battle Network 4",
+   "codes": [
+    "B4WE",
+    "B4BE",
+    "B4WP",
+    "B4BP",
+    "B4WJ",
+    "B4BJ"
+   ]
+  },
+  {
+   "file": "US/mega-man-battle-network-6.json",
+   "title": "Mega Man Battle Network 6",
+   "codes": [
+    "BR5E",
+    "BR6E",
+    "BR5P",
+    "BR6P",
+    "BR5J",
+    "BR6J"
+   ]
+  },
+  {
+   "file": "US/eragon.json",
+   "title": "Eragon",
+   "codes": [
+    "BENE"
+   ]
+  },
+  {
+   "file": "US/the-nightmare-before-christmas-the-pumpkin-king.json",
+   "title": "The Nightmare Before Christmas: The Pumpkin King",
+   "codes": [
+    "BNCE",
+    "BNCJ"
+   ]
+  },
+  {
+   "file": "US/final-fantasy-vi-advance.json",
+   "title": "Final Fantasy VI Advance",
+   "codes": [
+    "BZ6E",
+    "BZ6P",
+    "BZ6J"
+   ]
+  },
+  {
+   "file": "EU/eragon.json",
+   "title": "Eragon",
+   "codes": [
+    "BENP"
+   ]
+  },
+  {
+   "file": "US/baldurs-gate-dark-alliance.json",
+   "title": "Baldur's Gate: Dark Alliance",
+   "codes": [
+    "BGDE",
+    "BGDP"
+   ]
+  },
+  {
+   "file": "US/harry-potter-and-the-prisoner-of-azkaban.json",
+   "title": "Harry Potter and the Prisoner of Azkaban",
+   "codes": [
+    "BHTE",
+    "BHTJ"
+   ]
+  },
+  {
+   "file": "US/james-bond-007-everything-or-nothing.json",
+   "title": "James Bond 007: Everything or Nothing",
+   "codes": [
+    "BJBE",
+    "BJBJ"
+   ]
+  },
+  {
+   "file": "US/mario-vs-donkey-kong.json",
+   "title": "Mario vs. Donkey Kong",
+   "codes": [
+    "BM5E",
+    "BM5P",
+    "BM5J"
+   ]
+  },
+  {
+   "file": "JP/mother-3.json",
+   "title": "MOTHER 3",
+   "codes": [
+    "A3UJ"
+   ]
+  },
+  {
+   "file": "JP/mother-1-2.json",
+   "title": "MOTHER 1+2",
+   "codes": [
+    "A2UJ",
+    "A2U1"
+   ]
+  },
+  {
+   "file": "US/boktai-the-sun-is-in-your-hand.json",
+   "title": "Boktai: The Sun Is in Your Hand",
+   "codes": [
+    "U3IE",
+    "U3IP",
+    "U3IJ"
+   ]
+  },
+  {
+   "file": "US/final-fantasy-i-and-ii-dawn-of-souls.json",
+   "title": "Final Fantasy I & II: Dawn of Souls",
+   "codes": [
+    "BFFE",
+    "BFFP",
+    "BFFJ"
+   ]
+  },
+  {
+   "file": "US/final-fantasy-iv-advance.json",
+   "title": "Final Fantasy IV Advance",
+   "codes": [
+    "BZ4E",
+    "BZ4P",
+    "BZ4J"
+   ]
+  },
+  {
+   "file": "US/final-fantasy-v-advance.json",
+   "title": "Final Fantasy V Advance",
+   "codes": [
+    "BZ5E",
+    "BZ5P",
+    "BZ5J"
+   ]
+  },
+  {
+   "file": "US/rebelstar-tactical-command.json",
+   "title": "Rebelstar: Tactical Command",
+   "codes": [
+    "BRLE"
+   ]
+  },
+  {
+   "file": "EU/rebelstar-tactical-command.json",
+   "title": "Rebelstar: Tactical Command",
+   "codes": [
+    "BRLP"
+   ]
+  },
+  {
+   "file": "JP/shin-megami-tensei.json",
+   "title": "Shin Megami Tensei",
+   "codes": [
+    "AAUJ"
+   ]
+  },
+  {
+   "file": "US/breath-of-fire.json",
+   "title": "Breath of Fire",
+   "codes": [
+    "ABFE",
+    "ABFP",
+    "ABFJ",
+    "ABFX"
+   ]
+  },
+  {
+   "file": "US/breath-of-fire-ii.json",
+   "title": "Breath of Fire II",
+   "codes": [
+    "AB2E",
+    "AB2P",
+    "AB2J"
+   ]
+  },
+  {
+   "file": "US/pokemon-mystery-dungeon-red-rescue-team.json",
+   "title": "Pokemon Mystery Dungeon: Red Rescue Team",
+   "codes": [
+    "B24E",
+    "B24P",
+    "B24J"
+   ]
+  },
+  {
+   "file": "US/dk-king-of-swing.json",
+   "title": "DK: King of Swing",
+   "codes": [
+    "BBKE",
+    "BBKP",
+    "BBKJ"
+   ]
+  },
+  {
+   "file": "JP/densetsu-no-stafy.json",
+   "title": "Densetsu no Stafy",
+   "codes": [
+    "ASTJ"
+   ]
+  },
+  {
+   "file": "JP/densetsu-no-stafy-2.json",
+   "title": "Densetsu no Stafy 2",
+   "codes": [
+    "AVFJ"
+   ]
+  },
+  {
+   "file": "JP/densetsu-no-stafy-3.json",
+   "title": "Densetsu no Stafy 3",
+   "codes": [
+    "B3DJ"
+   ]
+  },
+  {
+   "file": "US/mario-pinball-land.json",
+   "title": "Mario Pinball Land",
+   "codes": [
+    "BMVE",
+    "BMVP",
+    "BMVJ"
+   ]
+  },
+  {
+   "file": "US/cruisn-velocity.json",
+   "title": "Cruis'n Velocity",
+   "codes": [
+    "ACFE"
+   ]
+  },
+  {
+   "file": "JP/shin-megami-tensei-ii.json",
+   "title": "Shin Megami Tensei II",
+   "codes": [
+    "A5TJ"
+   ]
+  },
+  {
+   "file": "US/mario-party-advance.json",
+   "title": "Mario Party Advance",
+   "codes": [
+    "B8ME",
+    "B8MP",
+    "B8MJ"
+   ]
+  },
+  {
+   "file": "JP/slime-morimori-dragon-quest.json",
+   "title": "Slime Morimori Dragon Quest",
+   "codes": [
+    "A9KJ"
+   ]
+  },
+  {
+   "file": "JP/custom-robo-gx.json",
+   "title": "Custom Robo GX",
+   "codes": [
+    "ARJJ"
+   ]
+  },
+  {
+   "file": "US/car-battler-joe.json",
+   "title": "Car Battler Joe",
+   "codes": [
+    "ACBE",
+    "ACBJ"
+   ]
+  },
+  {
+   "file": "US/shantae-advance-risky-revolution.json",
+   "title": "Shantae Advance: Risky Revolution",
+   "codes": [
+    "CSAE"
+   ]
+  },
+  {
+   "file": "EU/kurukuru-kururin.json",
+   "title": "Kurukuru Kururin",
+   "codes": [
+    "AKRP",
+    "AKRJ"
+   ]
+  },
+  {
+   "file": "US/grand-theft-auto-advance.json",
+   "title": "Grand Theft Auto Advance",
+   "codes": [
+    "BGTE",
+    "BGTP"
+   ]
+  },
+  {
+   "file": "US/max-payne.json",
+   "title": "Max Payne",
+   "codes": [
+    "BMEE",
+    "BMEP"
+   ]
+  },
+  {
+   "file": "US/tom-clancys-rainbow-six-rogue-spear.json",
+   "title": "Tom Clancy's Rainbow Six: Rogue Spear",
+   "codes": [
+    "AR6E",
+    "AR6P"
+   ]
+  },
+  {
+   "file": "US/mario-golf-advance-tour.json",
+   "title": "Mario Golf: Advance Tour",
+   "codes": [
+    "BMGE",
+    "BMGP",
+    "BMGU",
+    "BMGF",
+    "BMGD",
+    "BMGI",
+    "BMGS",
+    "BMGJ"
+   ]
+  },
+  {
+   "file": "US/godzilla-domination.json",
+   "title": "Godzilla: Domination!",
+   "codes": [
+    "AG4E",
+    "AG4P",
+    "AG4J"
+   ]
+  },
+  {
+   "file": "US/madagascar.json",
+   "title": "Madagascar",
+   "codes": [
+    "BGZE",
+    "BGZP",
+    "BGZX",
+    "BGZI",
+    "BGZH",
+    "BGZS",
+    "BGZJ"
+   ]
+  },
+  {
+   "file": "US/street-fighter-alpha-3.json",
+   "title": "Street Fighter Alpha 3",
+   "codes": [
+    "AZUE",
+    "AZUP",
+    "AZUJ"
+   ]
+  },
+  {
+   "file": "US/the-lord-of-the-rings-the-return-of-the-king.json",
+   "title": "The Lord of the Rings: The Return of the King",
+   "codes": [
+    "BLRE"
+   ]
+  },
+  {
+   "file": "JP/the-lord-of-the-rings-the-return-of-the-king.json",
+   "title": "The Lord of the Rings: The Return of the King",
+   "codes": [
+    "BLRJ"
+   ]
+  },
+  {
+   "file": "US/racing-gears-advance.json",
+   "title": "Racing Gears Advance",
+   "codes": [
+    "BRAE",
+    "BRAP"
+   ]
+  },
+  {
+   "file": "US/dragon-ball-advanced-adventure.json",
+   "title": "Dragon Ball: Advanced Adventure",
+   "codes": [
+    "BDVE",
+    "BDVJ",
+    "BDVK",
+    "BDVP"
+   ]
+  },
+  {
+   "file": "US/the-lord-of-the-rings-the-two-towers.json",
+   "title": "The Lord of the Rings: The Two Towers",
+   "codes": [
+    "ALPE"
+   ]
+  },
+  {
+   "file": "JP/the-lord-of-the-rings-the-two-towers.json",
+   "title": "The Lord of the Rings: The Two Towers",
+   "codes": [
+    "ALPJ"
    ]
   }
  ]

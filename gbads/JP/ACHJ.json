@@ -1,7 +1,7 @@
 {
- "format": 1,
- "variantOf": "../US/castlevania-harmony-of-dissonance.json",
  "code": "ACHJ",
+ "format": 2,
  "memShift": -48,
- "title": "Castlevania: Harmony of Dissonance"
+ "title": "Castlevania: Harmony of Dissonance",
+ "variantOf": "../US/castlevania-harmony-of-dissonance.json"
 }

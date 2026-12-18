@@ -1,0 +1,141 @@
+{
+ "codes": [
+  "A5TJ"
+ ],
+ "compose": {
+  "@fn": "smt2_compose"
+ },
+ "crop": {
+  "h": 160,
+  "w": 240,
+  "x": 0,
+  "y": 0
+ },
+ "format": 2,
+ "live": [
+  {
+   "addr": "0x3004550",
+   "mask": "0xFF",
+   "size": 1,
+   "value": "0x1"
+  }
+ ],
+ "logo": {
+  "layers": 16,
+  "maxY": 80,
+  "steps": [
+   {
+    "frames": 300,
+    "keys": []
+   },
+   {
+    "frames": 4,
+    "keys": [
+     "START"
+    ]
+   },
+   {
+    "frames": 120,
+    "keys": []
+   },
+   {
+    "frames": 4,
+    "keys": [
+     "START"
+    ]
+   },
+   {
+    "frames": 200,
+    "keys": []
+   }
+  ]
+ },
+ "maxDiff": 700,
+ "mem": [
+  {
+   "addr": "0x3004550",
+   "mask": "0xFF",
+   "size": 1,
+   "value": "0x10"
+  }
+ ],
+ "menu": [
+  {
+   "addr": "0x3004550",
+   "mask": "0xFF",
+   "size": 1,
+   "value": "0x0"
+  }
+ ],
+ "open": [
+  {
+   "frames": 4,
+   "keys": [
+    "L"
+   ]
+  }
+ ],
+ "openWithin": 140,
+ "probes": [
+  {
+   "rgb": "0x31316B",
+   "x": 10,
+   "y": 3
+  },
+  {
+   "rgb": "0x42429C",
+   "x": 10,
+   "y": 60
+  },
+  {
+   "rgb": "0x492BE7",
+   "x": 212,
+   "y": 6
+  },
+  {
+   "rgb": "0xE74200",
+   "x": 205,
+   "y": 10
+  },
+  {
+   "rgb": "0x73738C",
+   "x": 216,
+   "y": 98
+  },
+  {
+   "rgb": "0x292929",
+   "x": 232,
+   "y": 60
+  }
+ ],
+ "room": [
+  {
+   "addr": "0x3004562",
+   "mask": "0x0",
+   "size": 1,
+   "value": "0x0"
+  },
+  {
+   "addr": "0x3004564",
+   "mask": "0x0",
+   "size": 1,
+   "value": "0x0"
+  },
+  {
+   "addr": "0x3004552",
+   "mask": "0x0",
+   "size": 1,
+   "value": "0x0"
+  },
+  {
+   "addr": "0x3004614",
+   "mask": "0x0",
+   "size": 1,
+   "value": "0x0"
+  }
+ ],
+ "settleMax": 200,
+ "stableFrames": 4,
+ "title": "Shin Megami Tensei II",
+ "tolerance": 8
+}

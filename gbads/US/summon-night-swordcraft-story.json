@@ -1,0 +1,48 @@
+{
+ "codes": [
+  "AB4E",
+  "AB4J"
+ ],
+ "composePages": {
+  "@fn": "sn_compose"
+ },
+ "crop": {
+  "h": 160,
+  "w": 240,
+  "x": 0,
+  "y": 0
+ },
+ "format": 2,
+ "interval": 30,
+ "live": [
+  {
+   "addr": "0xF0000020",
+   "mask": "0xFF",
+   "size": 4,
+   "value": "0x0"
+  }
+ ],
+ "logo": {
+  "layers": 28,
+  "maxY": 146,
+  "objMaxY": 124,
+  "pressStart": true,
+  "rev": 1,
+  "wait": 800,
+  "wait2": 200
+ },
+ "menu": [
+  {
+   "addr": "0xF0000020",
+   "mask": "0xFF",
+   "size": 4,
+   "value": "0x1"
+  }
+ ],
+ "pages": true,
+ "stillPick": "STILL_FIRST",
+ "title": "Summon Night: Swordcraft Story",
+ "virt": {
+  "@fn": "sn_virt"
+ }
+}

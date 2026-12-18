@@ -1,0 +1,91 @@
+{
+ "codes": [
+  "AW2E"
+ ],
+ "combat": [
+  {
+   "addr": "0x30005D0",
+   "alt": "0x4",
+   "hasAlt": true,
+   "mask": "0xFF",
+   "range": true,
+   "size": 1,
+   "value": "0x1"
+  },
+  {
+   "addr": "0x4000000",
+   "mask": "0x4000",
+   "size": 2,
+   "value": "0x4000"
+  }
+ ],
+ "combatOr": [
+  {
+   "addr": "0xF0000050",
+   "mask": "0xFF",
+   "size": 4,
+   "value": "0x1"
+  }
+ ],
+ "compose": {
+  "@fn": "aw_compose"
+ },
+ "crop": {
+  "h": 160,
+  "w": 240,
+  "x": 0,
+  "y": 0
+ },
+ "format": 2,
+ "live": [
+  {
+   "addr": "0x30005D0",
+   "alt": "0x4",
+   "hasAlt": true,
+   "mask": "0xFF",
+   "range": true,
+   "size": 1,
+   "value": "0x1"
+  }
+ ],
+ "logo": {
+  "layers": 16,
+  "maxY": 92,
+  "pressStart": true,
+  "rev": 1,
+  "wait": 240,
+  "wait2": 100
+ },
+ "menu": [
+  {
+   "addr": "0xF0000051",
+   "mask": "0xFF",
+   "size": 4,
+   "value": "0x1"
+  }
+ ],
+ "room": [
+  {
+   "addr": "0x3003140",
+   "mask": "0xFFFF",
+   "size": 2,
+   "value": "0x0"
+  }
+ ],
+ "title": "Advance Wars 2: Black Hole Rising",
+ "variants": [
+  {
+   "code": "AW2P",
+   "memShift": 0,
+   "patchFn": "aw_eur"
+  },
+  {
+   "code": "BGW2",
+   "memShift": 0,
+   "patchFn": "gbw2"
+  }
+ ],
+ "virt": {
+  "@fn": "aw_virt"
+ }
+}

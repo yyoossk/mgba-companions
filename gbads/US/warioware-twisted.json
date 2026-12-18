@@ -1,0 +1,101 @@
+{
+ "codes": [
+  "RZWE"
+ ],
+ "format": 2,
+ "gyroDial": true,
+ "logo": {
+  "layers": 5,
+  "maxY": 151,
+  "rev": 1,
+  "steps": [
+   {
+    "frames": 200,
+    "keys": []
+   },
+   {
+    "frames": 4,
+    "keys": [
+     "A"
+    ]
+   },
+   {
+    "frames": 36,
+    "keys": []
+   },
+   {
+    "frames": 4,
+    "keys": [
+     "A"
+    ]
+   },
+   {
+    "frames": 36,
+    "keys": []
+   },
+   {
+    "frames": 4,
+    "keys": [
+     "A"
+    ]
+   },
+   {
+    "frames": 36,
+    "keys": []
+   },
+   {
+    "frames": 4,
+    "keys": [
+     "A"
+    ]
+   },
+   {
+    "frames": 36,
+    "keys": []
+   },
+   {
+    "frames": 4,
+    "keys": [
+     "A"
+    ]
+   },
+   {
+    "frames": 36,
+    "keys": []
+   },
+   {
+    "frames": 4,
+    "keys": [
+     "A"
+    ]
+   },
+   {
+    "frames": 36,
+    "keys": []
+   },
+   {
+    "frames": 4,
+    "keys": [
+     "A"
+    ]
+   },
+   {
+    "frames": 36,
+    "keys": []
+   },
+   {
+    "frames": 20,
+    "keys": []
+   }
+  ]
+ },
+ "logoOnly": true,
+ "title": "WarioWare: Twisted!",
+ "variants": [
+  {
+   "code": "RZWJ",
+   "memShift": 0,
+   "patchFn": "ww_jpn"
+  }
+ ]
+}

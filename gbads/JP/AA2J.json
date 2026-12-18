@@ -1,7 +1,33 @@
 {
- "format": 1,
- "variantOf": "../US/super-mario-advance-2.json",
  "code": "AA2J",
+ "format": 2,
  "memShift": 0,
- "title": "Super Mario Advance 2: Super Mario World"
+ "patch": {
+  "controls.snes.pan": 50348017,
+  "controls.snes.when.0.addr": "0x3002BB6",
+  "controls.snes.when.2.addr": "0x3002BB3",
+  "hud.keep.0.addr": "0x3002BB6",
+  "hud.on.0.addr": "0x3002BB6",
+  "hud.stay.0.addr": "0x3002BB6",
+  "live.0.addr": "0x3002BB6",
+  "live.2": [
+   0
+  ],
+  "menu.0.addr": "0x3002BB6",
+  "room.0.addr": "0x300429C",
+  "room.1.addr": "0x30042A0"
+ },
+ "patchNoShift": [
+  "room.0.addr",
+  "room.1.addr",
+  "live.0.addr",
+  "hud.on.0.addr",
+  "hud.keep.0.addr",
+  "hud.stay.0.addr",
+  "menu.0.addr",
+  "controls.snes.when.0.addr",
+  "controls.snes.when.2.addr"
+ ],
+ "title": "Super Mario Advance 2: Super Mario World",
+ "variantOf": "../US/super-mario-advance-2.json"
 }

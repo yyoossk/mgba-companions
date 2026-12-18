@@ -1,0 +1,17 @@
+{
+ "code": "AZUP",
+ "format": 2,
+ "memShift": 0,
+ "patch": {
+  "logo.mask": "logoMaskSFA3P",
+  "logo.steps": [
+   {
+    "frames": 1440,
+    "keys": []
+   }
+  ]
+ },
+ "patchNoShift": [],
+ "title": "Street Fighter Alpha 3",
+ "variantOf": "../US/street-fighter-alpha-3.json"
+}

@@ -1,0 +1,55 @@
+{
+ "altHere": {
+  "@fn": "hm_alt_here"
+ },
+ "codes": [
+  "A4NE",
+  "A4NP",
+  "A4ND"
+ ],
+ "compose": {
+  "@fn": "hm_compose"
+ },
+ "crop": {
+  "h": 160,
+  "w": 240,
+  "x": 0,
+  "y": 0
+ },
+ "format": 2,
+ "interval": 30,
+ "live": [
+  {
+   "addr": "0xF0000001",
+   "mask": "0xFF",
+   "size": 4,
+   "value": "0x0"
+  }
+ ],
+ "logo": {
+  "layer": 4,
+  "maxY": 96,
+  "minX": 46,
+  "wait": 1000
+ },
+ "menu": [
+  {
+   "addr": "0xF0000001",
+   "mask": "0xFF",
+   "size": 4,
+   "value": "0x1"
+  }
+ ],
+ "onPress": true,
+ "title": "Harvest Moon: Friends of Mineral Town",
+ "variants": [
+  {
+   "code": "A4NJ",
+   "memShift": 0,
+   "patchFn": "hm_jpn"
+  }
+ ],
+ "virt": {
+  "@fn": "hm_virt"
+ }
+}

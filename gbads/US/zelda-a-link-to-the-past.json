@@ -1,1 +1,220 @@
-{"animFrames":8,"animStep":4,"bgColor":"0x000000","codes":["AZLE"],"crop":{"h":160,"w":240,"x":0,"y":0},"dimWhenUnavailable":true,"format":1,"live":[{"addr":"0x03000010","mask":"0xFF","size":1,"value":"0x02"},{"addr":"0x03002BDC","alt":"0x07","mask":"0xFF","size":1,"value":"0x09"},{"addr":"0x03002BDD","mask":"0xFF","size":1,"value":"0x00"}],"maxDiff":300,"mem":[{"addr":"0x03002BDC","mask":"0xFF","size":1,"value":"0x0E"},{"addr":"0x03002BDD","alt":"0x03","mask":"0xFF","size":1,"value":"0x07"}],"menu":[{"addr":"0x03000010","mask":"0xFF","size":1,"value":"0x01"}],"minForeground":2000,"note":"The original shows this map as a still picture (mapStill). This app plays the recorded frame loop; the capture data is unchanged.","open":[{"frames":4,"keys":["L"]}],"open2":[{"frames":4,"keys":["L"]}],"open2Delay":30,"open2If":[{"addr":"0x03002BDD","mask":"0xFF","size":1,"value":"0x07"}],"openWithin":30,"settleMax":150,"stableFrames":3,"title":"The Legend of Zelda: A Link to the Past","tolerance":8,"variants":[{"code":"AZLP","memShift":0},{"code":"AZLJ","memShift":0}]}
+{
+ "animFrames": 8,
+ "animStep": 4,
+ "bgColor": "0x0",
+ "codes": [
+  "AZLE"
+ ],
+ "crop": {
+  "h": 160,
+  "w": 240,
+  "x": 0,
+  "y": 0
+ },
+ "dimWhenUnavailable": true,
+ "format": 2,
+ "listName": "Legend of Zelda, The - A Link to the Past (USA)",
+ "live": [
+  {
+   "addr": "0x3000010",
+   "mask": "0xFF",
+   "size": 1,
+   "value": "0x2"
+  },
+  {
+   "addr": "0x3002BDC",
+   "alt": "0x7",
+   "hasAlt": true,
+   "mask": "0xFF",
+   "size": 1,
+   "value": "0x9"
+  },
+  {
+   "addr": "0x3002BDD",
+   "mask": "0xFF",
+   "size": 1,
+   "value": "0x0"
+  }
+ ],
+ "logo": {
+  "blackIsClear": true,
+  "layer": 1,
+  "maxY": 130,
+  "steps": [
+   {
+    "frames": 400,
+    "keys": []
+   },
+   {
+    "frames": 4,
+    "keys": [
+     "A"
+    ]
+   },
+   {
+    "frames": 60,
+    "keys": []
+   },
+   {
+    "frames": 4,
+    "keys": [
+     "A"
+    ]
+   },
+   {
+    "frames": 20,
+    "keys": []
+   },
+   {
+    "frames": 4,
+    "keys": [
+     "A"
+    ]
+   },
+   {
+    "frames": 20,
+    "keys": []
+   },
+   {
+    "frames": 4,
+    "keys": [
+     "A"
+    ]
+   },
+   {
+    "frames": 20,
+    "keys": []
+   },
+   {
+    "frames": 4,
+    "keys": [
+     "START"
+    ]
+   },
+   {
+    "frames": 20,
+    "keys": []
+   },
+   {
+    "frames": 4,
+    "keys": [
+     "A"
+    ]
+   },
+   {
+    "frames": 120,
+    "keys": []
+   },
+   {
+    "frames": 4,
+    "keys": [
+     "A"
+    ]
+   },
+   {
+    "frames": 120,
+    "keys": []
+   },
+   {
+    "frames": 4,
+    "keys": [
+     "A"
+    ]
+   },
+   {
+    "frames": 120,
+    "keys": []
+   },
+   {
+    "frames": 4,
+    "keys": [
+     "A"
+    ]
+   },
+   {
+    "frames": 200,
+    "keys": []
+   },
+   {
+    "frames": 4,
+    "keys": [
+     "A"
+    ]
+   },
+   {
+    "frames": 900,
+    "keys": []
+   }
+  ]
+ },
+ "mapStill": true,
+ "maxDiff": 300,
+ "mem": [
+  {
+   "addr": "0x3002BDC",
+   "mask": "0xFF",
+   "size": 1,
+   "value": "0xE"
+  },
+  {
+   "addr": "0x3002BDD",
+   "alt": "0x3",
+   "hasAlt": true,
+   "mask": "0xFF",
+   "size": 1,
+   "value": "0x7"
+  }
+ ],
+ "menu": [
+  {
+   "addr": "0x3000010",
+   "mask": "0xFF",
+   "size": 1,
+   "value": "0x1"
+  }
+ ],
+ "minForeground": 2000,
+ "open": [
+  {
+   "frames": 4,
+   "keys": [
+    "L"
+   ]
+  }
+ ],
+ "open2": [
+  {
+   "frames": 4,
+   "keys": [
+    "L"
+   ]
+  }
+ ],
+ "open2Delay": 30,
+ "open2If": [
+  {
+   "addr": "0x3002BDD",
+   "mask": "0xFF",
+   "size": 1,
+   "value": "0x7"
+  }
+ ],
+ "openWithin": 30,
+ "settleMax": 150,
+ "stableFrames": 3,
+ "stillPick": "STILL_RED",
+ "title": "The Legend of Zelda: A Link to the Past",
+ "tolerance": 8,
+ "variants": [
+  {
+   "code": "AZLP",
+   "memShift": 0,
+   "patchFn": "zelda_eur"
+  },
+  {
+   "code": "AZLJ",
+   "memShift": 0,
+   "patchFn": "zelda_jpn"
+  }
+ ]
+}

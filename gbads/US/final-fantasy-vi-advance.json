@@ -1,0 +1,96 @@
+{
+ "codes": [
+  "BZ6E"
+ ],
+ "composePages": {
+  "@fn": "ff6_pages"
+ },
+ "crop": {
+  "h": 160,
+  "w": 240,
+  "x": 0,
+  "y": 0
+ },
+ "format": 2,
+ "hideSprites": [
+  "FF6_HIDE_MINIMAP"
+ ],
+ "live": [
+  {
+   "addr": "0xF0000090",
+   "mask": "0xFF",
+   "size": 4,
+   "value": "0x0"
+  }
+ ],
+ "logo": {
+  "layers": 1,
+  "lightEdgeClear": true,
+  "maxY": 100,
+  "steps": [
+   {
+    "frames": 500,
+    "keys": []
+   },
+   {
+    "frames": 4,
+    "keys": [
+     "A"
+    ]
+   },
+   {
+    "frames": 1500,
+    "keys": []
+   },
+   {
+    "frames": 4,
+    "keys": [
+     "A"
+    ]
+   },
+   {
+    "frames": 300,
+    "keys": []
+   }
+  ]
+ },
+ "menu": [
+  {
+   "addr": "0xF0000090",
+   "mask": "0xFF",
+   "size": 4,
+   "value": "0x1"
+  }
+ ],
+ "room": [
+  {
+   "addr": "0x2000082",
+   "mask": "0xFFFF",
+   "size": 2,
+   "value": "0x0"
+  },
+  {
+   "addr": "0xF0000091",
+   "mask": "0xFF",
+   "size": 1,
+   "value": "0x0"
+  }
+ ],
+ "title": "Final Fantasy VI Advance",
+ "variants": [
+  {
+   "code": "BZ6P",
+   "memShift": 0,
+   "patchFn": "ff6_eur"
+  },
+  {
+   "code": "BZ6J",
+   "memShift": 0,
+   "patchFn": "ff6_jpn"
+  }
+ ],
+ "views": true,
+ "virt": {
+  "@fn": "ff6_virt"
+ }
+}

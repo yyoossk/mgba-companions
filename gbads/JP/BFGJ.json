@@ -1,0 +1,11 @@
+{
+ "code": "BFGJ",
+ "format": 2,
+ "memShift": 0,
+ "patch": {
+  "logo.maxY": 126
+ },
+ "patchNoShift": [],
+ "title": "Harvest Moon: More Friends of Mineral Town",
+ "variantOf": "../US/harvest-moon-more-friends-of-mineral-town.json"
+}

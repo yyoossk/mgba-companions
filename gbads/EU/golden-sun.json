@@ -1,0 +1,76 @@
+{
+ "codes": [
+  "AGSS",
+  "AGSJ"
+ ],
+ "combat": [
+  {
+   "addr": "0x300037A",
+   "mask": "0xFF",
+   "size": 1,
+   "value": "0x0"
+  },
+  {
+   "addr": "0x3001812",
+   "alt": "0x5E",
+   "hasAlt": true,
+   "mask": "0xFF",
+   "range": true,
+   "size": 1,
+   "value": "0x0"
+  }
+ ],
+ "composePages": {
+  "@fn": "gs_compose"
+ },
+ "crop": {
+  "h": 160,
+  "w": 240,
+  "x": 0,
+  "y": 0
+ },
+ "format": 2,
+ "live": [
+  {
+   "addr": "0xF0000040",
+   "mask": "0xFF",
+   "size": 4,
+   "value": "0x0"
+  }
+ ],
+ "logo": {
+  "blackIsClear": true,
+  "layer": 2,
+  "maxY": 160,
+  "wait": 420
+ },
+ "menu": [
+  {
+   "addr": "0xF0000041",
+   "mask": "0xFF",
+   "size": 4,
+   "value": "0x1"
+  }
+ ],
+ "pages": true,
+ "pagesRestart": true,
+ "room": [
+  {
+   "addr": "0x2030343",
+   "mask": "0xFF",
+   "size": 1,
+   "value": "0x0"
+  },
+  {
+   "addr": "0x300037A",
+   "mask": "0xFF",
+   "size": 1,
+   "value": "0x0"
+  }
+ ],
+ "stillPick": "STILL_FIRST",
+ "title": "Golden Sun",
+ "virt": {
+  "@fn": "gs_virt"
+ }
+}

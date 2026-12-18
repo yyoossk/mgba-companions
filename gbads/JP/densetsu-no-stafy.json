@@ -1,0 +1,97 @@
+{
+ "codes": [
+  "ASTJ"
+ ],
+ "format": 2,
+ "hud": {
+  "logoBelow": true,
+  "moves": [
+   {
+    "how": "L",
+    "vhow": "T",
+    "x": 8,
+    "x0": 56,
+    "x1": 99,
+    "y": 4,
+    "y0": 136,
+    "y1": 159
+   },
+   {
+    "how": "C",
+    "vhow": "T",
+    "x": 120,
+    "x0": 100,
+    "x1": 179,
+    "y": 4,
+    "y0": 136,
+    "y1": 159
+   },
+   {
+    "how": "R",
+    "vhow": "T",
+    "x": 231,
+    "x0": 180,
+    "x1": 239,
+    "y": 5,
+    "y0": 136,
+    "y1": 159
+   }
+  ],
+  "objs": [
+   {
+    "prio": 0,
+    "tileMax": 1023,
+    "tileMin": 0,
+    "x0": 0,
+    "x1": 239,
+    "y0": 136,
+    "y1": 159
+   }
+  ],
+  "on": [
+   {
+    "addr": "0x3000EC1",
+    "mask": "0xFF",
+    "size": 1,
+    "value": "0x0"
+   }
+  ]
+ },
+ "logo": {
+  "layer": 0,
+  "maxY": 96,
+  "steps": [
+   {
+    "frames": 600,
+    "keys": []
+   },
+   {
+    "frames": 4,
+    "keys": [
+     "START"
+    ]
+   },
+   {
+    "frames": 200,
+    "keys": []
+   }
+  ]
+ },
+ "logoIf": [
+  {
+   "addr": "0x3000EB0",
+   "mask": "0xFF",
+   "size": 1,
+   "value": "0x2"
+  },
+  {
+   "addr": "0x3000EB1",
+   "mask": "0xFF",
+   "size": 1,
+   "value": "0x10"
+  }
+ ],
+ "logoIfLast": true,
+ "logoOnly": true,
+ "title": "Densetsu no Stafy"
+}

@@ -1,0 +1,22 @@
+{
+ "code": "BYIJ",
+ "format": 2,
+ "memShift": 0,
+ "patch": {
+  "compose": {
+   "@fn": "yw_compose_jp"
+  },
+  "logo": {
+   "layers": 16,
+   "maxY": 112,
+   "wait": 1700
+  },
+  "title": "Yu-Gi-Oh! Duel Monsters International 2",
+  "virt": {
+   "@fn": "yw_virt_jp"
+  }
+ },
+ "patchNoShift": [],
+ "title": "Yu-Gi-Oh! 7 Trials to Glory",
+ "variantOf": "../US/yu-gi-oh-7-trials-to-glory.json"
+}

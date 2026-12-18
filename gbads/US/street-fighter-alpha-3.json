@@ -1,0 +1,219 @@
+{
+ "codes": [
+  "AZUE"
+ ],
+ "format": 2,
+ "hud": {
+  "bgMask": 1,
+  "held": {
+   "at": 0,
+   "edit": {
+    "@fn": "sfa3_vs_card"
+   },
+   "hide": [
+    {
+     "palMask": 60,
+     "prio": -1,
+     "tileMax": 1023,
+     "tileMin": 0,
+     "x0": -64,
+     "x1": 255,
+     "y0": 110,
+     "y1": 255
+    }
+   ],
+   "probes": [
+    {
+     "rgb": "0x212194",
+     "x": 120,
+     "y": 44
+    },
+    {
+     "rgb": "0x212194",
+     "x": 120,
+     "y": 94
+    },
+    {
+     "rgb": "0x21FFFF",
+     "x": 128,
+     "y": 76
+    },
+    {
+     "rgb": "0xFF6B00",
+     "x": 136,
+     "y": 70
+    },
+    {
+     "rgb": "0xFF6B00",
+     "x": 100,
+     "y": 86
+    },
+    {
+     "rgb": "0xFF6B00",
+     "x": 136,
+     "y": 86
+    }
+   ],
+   "tol": 8,
+   "when": [
+    {
+     "addr": "0x4000008",
+     "mask": "0x1F03",
+     "size": 2,
+     "value": "0x603"
+    }
+   ],
+   "y0": 0,
+   "y1": 159
+  },
+  "keep": [
+   {
+    "addr": "0x2000199",
+    "mask": "0x20",
+    "size": 1,
+    "value": "0x20"
+   },
+   {
+    "addr": "0x4000000",
+    "mask": "0x107",
+    "size": 2,
+    "value": "0x100"
+   },
+   {
+    "addr": "0x4000008",
+    "mask": "0x3",
+    "size": 2,
+    "value": "0x0"
+   },
+   {
+    "addr": "0x4000008",
+    "alt": "0x700",
+    "hasAlt": true,
+    "mask": "0x1F00",
+    "range": true,
+    "size": 2,
+    "value": "0x600"
+   }
+  ],
+  "logoBelow": true,
+  "logoScale": [
+   7,
+   8
+  ],
+  "logoScaleHud": true,
+  "logoTop": 1,
+  "moves": [
+   {
+    "how": 0,
+    "toGame": true,
+    "vhow": 0,
+    "x": 0,
+    "x0": 0,
+    "x1": 239,
+    "y": 0,
+    "y0": 32,
+    "y1": 127
+   }
+  ],
+  "objs": [
+   {
+    "palMask": 1,
+    "prio": -1,
+    "tileMax": 95,
+    "tileMin": 0,
+    "x0": -64,
+    "x1": 255,
+    "y0": -64,
+    "y1": 31
+   },
+   {
+    "palMask": 1,
+    "prio": -1,
+    "tileMax": 95,
+    "tileMin": 0,
+    "x0": -64,
+    "x1": 255,
+    "y0": 128,
+    "y1": 255
+   },
+   {
+    "palMask": 0,
+    "prio": -1,
+    "shapes": 2,
+    "tagged": 0,
+    "tileMax": 43,
+    "tileMin": 36,
+    "x0": -8,
+    "x1": 8,
+    "y0": 0,
+    "y1": 15
+   },
+   {
+    "palMask": 0,
+    "prio": -1,
+    "shapes": 2,
+    "tagged": 0,
+    "tileMax": 43,
+    "tileMin": 36,
+    "x0": 216,
+    "x1": 232,
+    "y0": 0,
+    "y1": 15
+   }
+  ],
+  "on": [
+   {
+    "addr": "0x2000199",
+    "mask": "0x20",
+    "size": 1,
+    "value": "0x20"
+   },
+   {
+    "addr": "0x4000000",
+    "mask": "0x107",
+    "size": 2,
+    "value": "0x100"
+   },
+   {
+    "addr": "0x4000008",
+    "mask": "0x3",
+    "size": 2,
+    "value": "0x1"
+   },
+   {
+    "addr": "0x4000008",
+    "alt": "0x600",
+    "hasAlt": true,
+    "mask": "0x1F00",
+    "range": true,
+    "size": 2,
+    "value": "0x500"
+   }
+  ]
+ },
+ "logo": {
+  "clearBlack": true,
+  "mask": "logoMaskSFA3E",
+  "rev": 1,
+  "steps": [
+   {
+    "frames": 1100,
+    "keys": []
+   }
+  ]
+ },
+ "logoOnly": true,
+ "title": "Street Fighter Alpha 3",
+ "variants": [
+  {
+   "code": "AZUP",
+   "memShift": 0,
+   "patchFn": "sfa3_eur"
+  },
+  {
+   "code": "AZUJ",
+   "memShift": 0,
+   "patchFn": "sfa3_jpn"
+  }
+ ]
+}

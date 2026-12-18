@@ -1,0 +1,80 @@
+{
+ "codes": [
+  "A9KJ"
+ ],
+ "composePages": {
+  "@fn": "slm_pages"
+ },
+ "crop": {
+  "h": 160,
+  "w": 240,
+  "x": 0,
+  "y": 0
+ },
+ "format": 2,
+ "keepPage": true,
+ "live": [
+  {
+   "addr": "0xF0000102",
+   "alt": "SLM_LETTERS",
+   "hasAlt": true,
+   "mask": "0xFF",
+   "range": true,
+   "size": 4,
+   "value": "SLM_FIELD"
+  }
+ ],
+ "logo": {
+  "layers": 17,
+  "maxY": 97,
+  "objMaxY": 97,
+  "steps": [
+   {
+    "frames": 120,
+    "keys": []
+   },
+   {
+    "frames": 4,
+    "keys": [
+     "START"
+    ]
+   },
+   {
+    "frames": 60,
+    "keys": []
+   },
+   {
+    "frames": 4,
+    "keys": [
+     "START"
+    ]
+   },
+   {
+    "frames": 200,
+    "keys": []
+   }
+  ]
+ },
+ "menu": [
+  {
+   "addr": "0xF0000101",
+   "mask": "0xFF",
+   "size": 4,
+   "value": "0x1"
+  }
+ ],
+ "pages": true,
+ "room": [
+  {
+   "addr": "0xF0000102",
+   "mask": "0xFF",
+   "size": 4,
+   "value": "0x0"
+  }
+ ],
+ "stillPick": "STILL_FIRST",
+ "title": "Slime Morimori Dragon Quest",
+ "virt": {
+  "@fn": "slm_virt"
+ }
+}

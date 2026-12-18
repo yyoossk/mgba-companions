@@ -1,0 +1,11 @@
+{
+ "code": "BM5J",
+ "format": 2,
+ "memShift": 0,
+ "patch": {
+  "logo.mask": "logoMaskMVDKJ"
+ },
+ "patchNoShift": [],
+ "title": "Mario vs. Donkey Kong",
+ "variantOf": "../US/mario-vs-donkey-kong.json"
+}

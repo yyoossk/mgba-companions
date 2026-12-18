@@ -1,1 +1,311 @@
-{"animFrames":8,"animStep":8,"codes":["AA2E","AA2P"],"crop":{"h":160,"w":240,"x":0,"y":0},"format":1,"live":[{"addr":"0x03002BC6","mask":"0xFF","size":1,"value":"0x1E"},{"addr":"0x04000000","mask":"0xFFFF","size":2,"value":"0x3E00"},{"addr":"0x03002C74","mask":"0xFF","size":1,"value":"0x02"}],"maxDiff":400,"mem":[{"addr":"0x04000000","mask":"0xFFFF","size":2,"value":"0x1700"}],"menu":[{"addr":"0x03002BC6","alt":"0x17","mask":"0xFF","range":true,"size":1,"value":"0x00"}],"note":"The captured screen is the SELECT menu (level list) on the world map. The original also splits the in-level status bar onto the second screen (hud); that is a different mechanism and is not part of this data file.","open":[{"frames":4,"keys":["SELECT"]}],"openTries":4,"openWithin":40,"probes":[{"rgb":"0xF7DE6B","x":2,"y":2},{"rgb":"0xF7DE6B","x":237,"y":2},{"rgb":"0xFFFF9C","x":2,"y":157},{"rgb":"0xFFFF9C","x":237,"y":157},{"rgb":"0xD6BD4A","x":120,"y":1},{"rgb":"0xFFFF9C","x":4,"y":80},{"rgb":"0xFFFF9C","x":235,"y":80},{"rgb":"0xCEDE73","x":120,"y":158}],"room":[{"addr":"0x030042AC","size":2},{"addr":"0x030042B0","size":2}],"settleMax":200,"stableFrames":3,"title":"Super Mario Advance 2: Super Mario World","tolerance":8,"variants":[{"code":"AA2J","memShift":0}]}
+{
+ "animFrames": 8,
+ "animStep": 8,
+ "captureHide": [
+  {
+   "prio": -1,
+   "tileMax": 1023,
+   "tileMin": 0,
+   "x0": -16,
+   "x1": 8,
+   "y0": 80,
+   "y1": 116
+  },
+  {
+   "prio": -1,
+   "tileMax": 1023,
+   "tileMin": 0,
+   "x0": 222,
+   "x1": 255,
+   "y0": 80,
+   "y1": 116
+  }
+ ],
+ "codes": [
+  "AA2E",
+  "AA2P"
+ ],
+ "controls": {
+  "snes": {
+   "bottom": 1,
+   "left": 2,
+   "pan": 50348037,
+   "right": 256,
+   "top": 256,
+   "when": [
+    {
+     "addr": "0x3002BC6",
+     "mask": "0xFF",
+     "size": 1,
+     "value": "0x24"
+    },
+    {
+     "addr": "0x400000E",
+     "mask": "0xFFFC",
+     "size": 2,
+     "value": "0xDC44"
+    },
+    {
+     "addr": "0x3002BC3",
+     "mask": "0xFF",
+     "size": 1,
+     "value": "0x0"
+    }
+   ]
+  }
+ },
+ "crop": {
+  "h": 160,
+  "w": 240,
+  "x": 0,
+  "y": 0
+ },
+ "format": 2,
+ "hud": {
+  "alt": {
+   "bgMask": 1,
+   "on": [
+    {
+     "addr": "0x3002BC6",
+     "mask": "0xFF",
+     "size": 1,
+     "value": "0x24"
+    },
+    {
+     "addr": "0x4000000",
+     "mask": "0x107",
+     "size": 2,
+     "value": "0x101"
+    },
+    {
+     "addr": "0x4000008",
+     "mask": "0xFFFC",
+     "size": 2,
+     "value": "0xD044"
+    }
+   ]
+  },
+  "bgMask": 8,
+  "keep": [
+   {
+    "addr": "0x3002BC6",
+    "alt": "0x23",
+    "hasAlt": true,
+    "mask": "0xFF",
+    "range": true,
+    "size": 1,
+    "value": "0x1F"
+   }
+  ],
+  "logoBelow": true,
+  "mapTitleRows": 14,
+  "moves": [
+   {
+    "how": 0,
+    "toGame": true,
+    "vhow": 0,
+    "x": 0,
+    "x0": 104,
+    "x1": 135,
+    "y": 0,
+    "y0": 0,
+    "y1": 15
+   }
+  ],
+  "on": [
+   {
+    "addr": "0x3002BC6",
+    "mask": "0xFF",
+    "size": 1,
+    "value": "0x24"
+   },
+   {
+    "addr": "0x400000E",
+    "mask": "0xFFFC",
+    "size": 2,
+    "value": "0xDC44"
+   },
+   {
+    "addr": "0x4000000",
+    "mask": "0x800",
+    "size": 2,
+    "value": "0x800"
+   }
+  ],
+  "rows": 16,
+  "stay": [
+   {
+    "addr": "0x3002BC6",
+    "alt": "0x23",
+    "hasAlt": true,
+    "mask": "0xFF",
+    "range": true,
+    "size": 1,
+    "value": "0x1F"
+   }
+  ]
+ },
+ "live": [
+  {
+   "addr": "0x3002BC6",
+   "mask": "0xFF",
+   "size": 1,
+   "value": "0x1E"
+  },
+  {
+   "addr": "0x4000000",
+   "mask": "0xFFFF",
+   "size": 2,
+   "value": "0x3E00"
+  },
+  {
+   "addr": "0x3002C74",
+   "mask": "0xFF",
+   "size": 1,
+   "value": "0x2"
+  }
+ ],
+ "logo": {
+  "layer": 3,
+  "maxX": 224,
+  "maxY": 100,
+  "minX": 16,
+  "minY": 17,
+  "rev": 1,
+  "steps": [
+   {
+    "frames": 400,
+    "keys": []
+   },
+   {
+    "frames": 4,
+    "keys": [
+     "START"
+    ]
+   },
+   {
+    "frames": 200,
+    "keys": []
+   },
+   {
+    "frames": 4,
+    "keys": [
+     "START"
+    ]
+   },
+   {
+    "frames": 120,
+    "keys": []
+   },
+   {
+    "frames": 4,
+    "keys": [
+     "A"
+    ]
+   },
+   {
+    "frames": 200,
+    "keys": []
+   }
+  ]
+ },
+ "mapStill": true,
+ "maxDiff": 400,
+ "mem": [
+  {
+   "addr": "0x4000000",
+   "mask": "0xFFFF",
+   "size": 2,
+   "value": "0x1700"
+  }
+ ],
+ "menu": [
+  {
+   "addr": "0x3002BC6",
+   "alt": "0x17",
+   "hasAlt": true,
+   "mask": "0xFF",
+   "range": true,
+   "size": 1,
+   "value": "0x0"
+  }
+ ],
+ "open": [
+  {
+   "frames": 4,
+   "keys": [
+    "SELECT"
+   ]
+  }
+ ],
+ "openTries": 4,
+ "openWithin": 40,
+ "probes": [
+  {
+   "rgb": "0xF7DE6B",
+   "x": 2,
+   "y": 2
+  },
+  {
+   "rgb": "0xF7DE6B",
+   "x": 237,
+   "y": 2
+  },
+  {
+   "rgb": "0xFFFF9C",
+   "x": 2,
+   "y": 157
+  },
+  {
+   "rgb": "0xFFFF9C",
+   "x": 237,
+   "y": 157
+  },
+  {
+   "rgb": "0xD6BD4A",
+   "x": 120,
+   "y": 1
+  },
+  {
+   "rgb": "0xFFFF9C",
+   "x": 4,
+   "y": 80
+  },
+  {
+   "rgb": "0xFFFF9C",
+   "x": 235,
+   "y": 80
+  },
+  {
+   "rgb": "0xCEDE73",
+   "x": 120,
+   "y": 158
+  }
+ ],
+ "room": [
+  {
+   "addr": "0x30042AC",
+   "mask": "0xFFFF",
+   "size": 2,
+   "value": "0x0"
+  },
+  {
+   "addr": "0x30042B0",
+   "mask": "0xFFFF",
+   "size": 2,
+   "value": "0x0"
+  }
+ ],
+ "settleMax": 200,
+ "stableFrames": 3,
+ "stillPick": "STILL_COVER",
+ "title": "Super Mario Advance 2: Super Mario World",
+ "tolerance": 8,
+ "variants": [
+  {
+   "code": "AA2J",
+   "memShift": 0,
+   "patchFn": "sma2_jpn"
+  }
+ ]
+}

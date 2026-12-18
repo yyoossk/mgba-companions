@@ -1,0 +1,27 @@
+{
+ "code": "BBKP",
+ "format": 2,
+ "memShift": 0,
+ "patch": {
+  "logo.steps": [
+   {
+    "frames": 300,
+    "keys": []
+   },
+   {
+    "frames": 8,
+    "keys": [
+     "A"
+    ]
+   },
+   {
+    "frames": 700,
+    "keys": []
+   }
+  ]
+ },
+ "patchNoShift": [],
+ "patchRaw": "dkks_eur",
+ "title": "DK: King of Swing",
+ "variantOf": "../US/dk-king-of-swing.json"
+}

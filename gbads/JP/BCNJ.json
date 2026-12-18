@@ -1,0 +1,17 @@
+{
+ "code": "BCNJ",
+ "format": 2,
+ "memShift": 0,
+ "patch": {
+  "hud.keep.0.addr": "0x30045D1",
+  "hud.on.3.addr": "0x3002A6B",
+  "logo.mask": "logoMaskCNKJ",
+  "logo.wait": 1110
+ },
+ "patchNoShift": [
+  "hud.on.3.addr",
+  "hud.keep.0.addr"
+ ],
+ "title": "Crash Nitro Kart",
+ "variantOf": "../US/crash-nitro-kart.json"
+}

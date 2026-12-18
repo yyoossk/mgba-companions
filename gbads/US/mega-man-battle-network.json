@@ -1,0 +1,79 @@
+{
+ "codes": [
+  "AREE"
+ ],
+ "compose": {
+  "@fn": "mmbn_compose"
+ },
+ "crop": {
+  "h": 160,
+  "w": 240,
+  "x": 0,
+  "y": 0
+ },
+ "format": 2,
+ "live": [
+  {
+   "addr": "0x2006CB8",
+   "mask": "0xFF",
+   "size": 1,
+   "value": "0x4"
+  }
+ ],
+ "liveView": {
+  "@fn": "mmbn1_live_view"
+ },
+ "logo": {
+  "layers": 8,
+  "maxY": 96,
+  "wait": 400
+ },
+ "menu": [
+  {
+   "addr": "0x2006CB8",
+   "alt": "0x20",
+   "hasAlt": true,
+   "mask": "0xFF",
+   "size": 1,
+   "value": "0x0"
+  }
+ ],
+ "room": [
+  {
+   "addr": "0x200022C",
+   "mask": "0xFFFF",
+   "size": 2,
+   "value": "0x0"
+  },
+  {
+   "addr": "0x200022E",
+   "mask": "0xFFFF",
+   "size": 2,
+   "value": "0x0"
+  },
+  {
+   "addr": "0x2000214",
+   "mask": "0xFFFF",
+   "size": 2,
+   "value": "0x0"
+  },
+  {
+   "addr": "0x2000284",
+   "mask": "0x0",
+   "size": 4,
+   "value": "0x0"
+  }
+ ],
+ "title": "Mega Man Battle Network",
+ "variants": [
+  {
+   "code": "AREP",
+   "memShift": 0
+  },
+  {
+   "code": "AREJ",
+   "memShift": 0,
+   "patchFn": "mmbn_jpn"
+  }
+ ]
+}

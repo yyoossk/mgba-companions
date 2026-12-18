@@ -1,0 +1,164 @@
+{
+ "codes": [
+  "BAJE",
+  "BAJP"
+ ],
+ "format": 2,
+ "hud": {
+  "backdrop": 7,
+  "backdropFresh": true,
+  "backdropHud": true,
+  "backdropHudMax": 6,
+  "backdropRows": 62,
+  "backdropSky": true,
+  "backdropWhen": [
+   {
+    "addr": "0x20024C0",
+    "alt": "0x3E8",
+    "hasAlt": true,
+    "mask": "0xFFFF",
+    "range": true,
+    "size": 2,
+    "value": "0x2E4"
+   }
+  ],
+  "black": true,
+  "freeze": [
+   {
+    "addr": "0x201749C",
+    "mask": "0xFF",
+    "size": 1,
+    "value": "0x8"
+   }
+  ],
+  "hideBefore": [
+   {
+    "addr": "0x4000000",
+    "mask": "0x7",
+    "size": 2,
+    "value": "0x1"
+   },
+   {
+    "addr": "0x201749C",
+    "mask": "0xFF",
+    "size": 1,
+    "value": "0x5"
+   }
+  ],
+  "map": [
+   164,
+   84,
+   239,
+   159
+  ],
+  "mapAt": [
+   2,
+   120,
+   156
+  ],
+  "objs": [
+   {
+    "palMask": 0,
+    "plain": [],
+    "prio": 0,
+    "shapes": 2,
+    "tagged": 0,
+    "tileMax": 1023,
+    "tileMin": 0,
+    "x0": -64,
+    "x1": 100,
+    "y0": 4,
+    "y1": 4
+   },
+   {
+    "palMask": 0,
+    "plain": [],
+    "prio": 0,
+    "shapes": 258,
+    "tagged": 0,
+    "tileMax": 1023,
+    "tileMin": 0,
+    "x0": 136,
+    "x1": 239,
+    "y0": 4,
+    "y1": 4
+   },
+   {
+    "palMask": 0,
+    "plain": [],
+    "prio": 0,
+    "shapes": 68,
+    "tagged": 0,
+    "tileMax": 1023,
+    "tileMin": 0,
+    "x0": 0,
+    "x1": 8,
+    "y0": 68,
+    "y1": 108
+   },
+   {
+    "palMask": 0,
+    "plain": [],
+    "prio": 0,
+    "shapes": 8,
+    "tagged": 0,
+    "tileMax": 1023,
+    "tileMin": 0,
+    "x0": 172,
+    "x1": 239,
+    "y0": 92,
+    "y1": 92
+   },
+   {
+    "palMask": 0,
+    "plain": [],
+    "prio": 0,
+    "shapes": 1,
+    "tagged": 0,
+    "tileMax": 255,
+    "tileMin": 44,
+    "x0": 164,
+    "x1": 239,
+    "y0": 84,
+    "y1": 159
+   }
+  ],
+  "on": [
+   {
+    "addr": "0x4000000",
+    "mask": "0x7",
+    "size": 2,
+    "value": "0x1"
+   },
+   {
+    "addr": "0x201749C",
+    "alt": "0x8",
+    "hasAlt": true,
+    "mask": "0xFF",
+    "range": true,
+    "size": 1,
+    "value": "0x5"
+   }
+  ],
+  "onLost": 30,
+  "onWith": [
+   172,
+   92,
+   172,
+   92,
+   0,
+   1023,
+   0,
+   0,
+   0,
+   8
+  ],
+  "redraw": true
+ },
+ "logo": {
+  "layers": 16,
+  "wait": 1580
+ },
+ "logoOnly": true,
+ "title": "Banjo-Pilot"
+}

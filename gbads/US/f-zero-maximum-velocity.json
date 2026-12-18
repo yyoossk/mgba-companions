@@ -1,0 +1,225 @@
+{
+ "codes": [
+  "AFZE",
+  "AFZJ"
+ ],
+ "format": 2,
+ "hud": {
+  "map": [
+   0,
+   90,
+   63,
+   159
+  ],
+  "mapAt": [
+   2,
+   120,
+   159,
+   884,
+   675
+  ],
+  "moves": [
+   {
+    "how": "L",
+    "ifTile": 399,
+    "toGame": true,
+    "vhow": "B",
+    "x": 4,
+    "x0": 0,
+    "x1": 50,
+    "y": 155,
+    "y0": 10,
+    "y1": 34
+   },
+   {
+    "how": "C",
+    "vhow": "T",
+    "x": 120,
+    "x0": 130,
+    "x1": 239,
+    "y": 2,
+    "y0": 0,
+    "y1": 13
+   },
+   {
+    "how": "L",
+    "under": 2,
+    "vhow": "T",
+    "x": 2,
+    "x0": 0,
+    "x1": 50,
+    "y": 2,
+    "y0": 35,
+    "y1": 45
+   },
+   {
+    "how": 0,
+    "vhow": "T",
+    "x": 0,
+    "x0": 150,
+    "x1": 250,
+    "y": 2,
+    "y0": 18,
+    "y1": 56
+   },
+   {
+    "how": "C",
+    "vhow": "T",
+    "x": 120,
+    "x0": 170,
+    "x1": 239,
+    "y": 12,
+    "y0": 140,
+    "y1": 159
+   }
+  ],
+  "objs": [
+   {
+    "prio": 0,
+    "tileMax": 393,
+    "tileMin": 376,
+    "x0": 130,
+    "x1": 239,
+    "y0": -8,
+    "y1": 12
+   },
+   {
+    "prio": 0,
+    "tileMax": 687,
+    "tileMin": 676,
+    "x0": -8,
+    "x1": 72,
+    "y0": -8,
+    "y1": 9
+   },
+   {
+    "prio": 0,
+    "tileMax": 399,
+    "tileMin": 399,
+    "x0": -8,
+    "x1": 50,
+    "y0": 8,
+    "y1": 34
+   },
+   {
+    "prio": 0,
+    "tileMax": 770,
+    "tileMin": 750,
+    "x0": -8,
+    "x1": 50,
+    "y0": 8,
+    "y1": 34
+   },
+   {
+    "prio": 0,
+    "tileMax": 405,
+    "tileMin": 394,
+    "x0": -8,
+    "x1": 50,
+    "y0": 8,
+    "y1": 34
+   },
+   {
+    "prio": 0,
+    "tileMax": 745,
+    "tileMin": 734,
+    "x0": -8,
+    "x1": 50,
+    "y0": 33,
+    "y1": 44
+   },
+   {
+    "prio": 0,
+    "tileMax": 408,
+    "tileMin": 406,
+    "x0": 170,
+    "x1": 240,
+    "y0": 140,
+    "y1": 159
+   },
+   {
+    "palMask": 36864,
+    "prio": 0,
+    "tileMax": 986,
+    "tileMin": 962,
+    "x0": 150,
+    "x1": 250,
+    "y0": 18,
+    "y1": 56
+   },
+   {
+    "palMask": 32768,
+    "prio": 0,
+    "tileMax": 884,
+    "tileMin": 884,
+    "x0": -64,
+    "x1": 64,
+    "y0": 88,
+    "y1": 159
+   },
+   {
+    "prio": 0,
+    "tileMax": 675,
+    "tileMin": 675,
+    "x0": -16,
+    "x1": 72,
+    "y0": 84,
+    "y1": 159
+   }
+  ],
+  "on": [
+   {
+    "addr": "0x3000BFB",
+    "alt": "0x10",
+    "hasAlt": true,
+    "mask": "0xFF",
+    "range": true,
+    "size": 1,
+    "value": "0x3"
+   },
+   {
+    "addr": "0x3000BFB",
+    "alt": "0x6",
+    "hasAlt": true,
+    "mask": "0x7",
+    "range": true,
+    "size": 1,
+    "value": "0x0"
+   },
+   {
+    "addr": "0x20168C9",
+    "alt": "0x64",
+    "hasAlt": true,
+    "mask": "0xFF",
+    "range": true,
+    "size": 1,
+    "value": "0x63"
+   },
+   {
+    "addr": "0x4000000",
+    "mask": "0x7",
+    "size": 2,
+    "value": "0x2"
+   }
+  ]
+ },
+ "logo": {
+  "layers": 16,
+  "maxY": 115,
+  "steps": [
+   {
+    "frames": 900,
+    "keys": []
+   }
+  ]
+ },
+ "logoOnly": true,
+ "title": "F-Zero: Maximum Velocity",
+ "variants": [
+  {
+   "code": "AFZC",
+   "memShift": 0,
+   "patchFn": "fzm_chn"
+  }
+ ]
+}

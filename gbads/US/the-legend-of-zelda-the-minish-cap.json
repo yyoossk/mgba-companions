@@ -1,0 +1,69 @@
+{
+ "altHere": {
+  "@fn": "tmc_alt_here"
+ },
+ "codes": [
+  "BZME"
+ ],
+ "composePages": {
+  "@fn": "tmc_compose"
+ },
+ "crop": {
+  "h": 160,
+  "w": 240,
+  "x": 0,
+  "y": 0
+ },
+ "format": 2,
+ "live": [
+  {
+   "addr": "0xF00000C0",
+   "mask": "0xFF",
+   "size": 4,
+   "value": "0x0"
+  },
+  {
+   "addr": "0x3001004",
+   "mask": "0xFF",
+   "size": 1,
+   "value": "0x2"
+  }
+ ],
+ "logo": {
+  "layers": 16,
+  "maxY": 96,
+  "wait": 900
+ },
+ "menu": [
+  {
+   "addr": "0xF00000C0",
+   "mask": "0xFF",
+   "size": 4,
+   "value": "0x1"
+  }
+ ],
+ "onPress": true,
+ "room": [
+  {
+   "addr": "0xF00000C1",
+   "mask": "0xFFFFFFFF",
+   "size": 4,
+   "value": "0x0"
+  }
+ ],
+ "title": "The Legend of Zelda: The Minish Cap",
+ "variants": [
+  {
+   "code": "BZMP",
+   "memShift": 0
+  },
+  {
+   "code": "BZMJ",
+   "memShift": 0,
+   "patchFn": "tmc_jpn"
+  }
+ ],
+ "virt": {
+  "@fn": "tmc_virt"
+ }
+}

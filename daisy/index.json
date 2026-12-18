@@ -1,0 +1,4035 @@
+{
+ "format": 1,
+ "attribution": "Based on PokeDaisy by Lidor Itzhari - https://github.com/lidor30/pokedaisy",
+ "shinyRetailSha1s": [
+  "015a5d380afe316a2a6fcc561798ebff9dfb3009",
+  "01f509671445965236ac4c6b5a354fe2f1e69f13",
+  "04139887b6cd8f53269aca098295b006ddba6cfe",
+  "0802d1fb185ee3ed48d9a22afb25e66424076dac",
+  "0fe9ad1e602e2fafa090aee25e43d6980625173c",
+  "1692db322400c3141c5de2db38469913ceb1f4d4",
+  "18a3758ceeef2c77b315144be2c3910d6f1f69fe",
+  "1c2a53332382e14dab8815e3a6dd81ad89534050",
+  "1f49f7289253dcbfecbc4c5ba3e67aa0652ec83c",
+  "2b3134224392f58da00f802faa1bf4b5cf6270be",
+  "3233342c2f3087e6ffe6c1791cd5867db07df842",
+  "3a6489189e581c4b29914071b79207883b8c16d8",
+  "3ccbbd45f8553c36463f13b938e833f652b793e4",
+  "424740be1fc67a5ddb954794443646e6aeee2c1b",
+  "4722efb8cd45772ca32555b98fd3b9719f8e60a9",
+  "4b5758c14d0a07b70ef3ef0bd7fa5e7ce6978672",
+  "574fa542ffebb14be69902d1d36f1ec0a4afd71e",
+  "5946f1b59e8d71cc61249661464d864185c92a5f",
+  "5a087835009d552d4c5c1f96be3be3206e378153",
+  "5b64eacf892920518db4ec664e62a086dd5f5bc8",
+  "5c5e546720300b99ae45d2aa35c646c8b8ff5c56",
+  "610b96a9c9a7d03d2bafb655e7560ccff1a6d894",
+  "61c2eb2b380b1a75f0c94b767a2d4c26cd7ce4e3",
+  "66a9d415205321376b4318534c0dce5f69d28362",
+  "73edf67b9b82ff12795622dca412733755d2c0fe",
+  "7862c67bdecbe21d1d69ce082ce34327e1c6ed5e",
+  "7c7107b87c3ccf6e3dbceb9cf80ceeffb25a1857",
+  "7e6e034f9cdca6d2c4a270fdb50a94def5883d17",
+  "860e93f5ea44f4278132f6c1ee5650d07b852fd8",
+  "89b45fb172e6b55d51fc0e61989775187f6fe63c",
+  "971e0d670a95e5b32240b2deed20405b8daddf47",
+  "9ac73481d7f5d150a018309bba91d185ce99fb7c",
+  "a1dfea1493d26d1f024be8ba1de3d193fcfc651e",
+  "a6ee94202bec0641c55d242757e84dc89336d4cb",
+  "ab8f6bfe0ccdaf41188cd015c8c74c314d02296a",
+  "ba888dfba231a231cbd60fe228e894b54fb1ed79",
+  "c269b5692b2d0e5800ba1ddf117fda95ac648634",
+  "ca666651374d89ca439007bed54d839eb7bd14d0",
+  "d7cf8f156ba9c455d164e1ea780a6bf1945465c2",
+  "de9d5a844f9bfb63a4448cccd4a2d186ecf455c3",
+  "f28b6ffc97847e94a6c21a63cacf633ee5c8df1e",
+  "f729dd571fb2c09e72c5c1d68fe0a21e72713d34",
+  "f9ebee5d228cb695f18ef2ced41630a09fa9eb05",
+  "fc663907256f06a3a09e2d6b967bc9af4919f111",
+  "fe1558a3dcb0360ab558969e09b690888b846dd9"
+ ],
+ "games": [
+  {
+   "id": "gen1_blue",
+   "title": "Pokémon Blue",
+   "system": "gb",
+   "gen": 1,
+   "config": "gen1.json#gen1_blue",
+   "sha1s": [
+    "d7037c83e1ae5b39bde3c30787637ba1d4c48ce2"
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": true,
+    "dex": true,
+    "bag": true,
+    "boxes": false,
+    "card": false
+   },
+   "names": {
+    "species": "speciesNamesYellow",
+    "items": "itemNamesYellow",
+    "moves": "moveDataYellow",
+    "mapsec": null
+   }
+  },
+  {
+   "id": "gen1_blue_de",
+   "title": "Pokémon Blue (DE)",
+   "system": "gb",
+   "gen": 1,
+   "config": "gen1.json#gen1_blue_de",
+   "sha1s": [
+    "20e72dc6f41493eee1fdd0cef54214e6c3389688"
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": true,
+    "dex": true,
+    "bag": true,
+    "boxes": false,
+    "card": false
+   },
+   "names": {
+    "species": "speciesNamesYellowDe",
+    "items": "itemNamesYellowDe",
+    "moves": null,
+    "mapsec": null
+   }
+  },
+  {
+   "id": "gen1_brown",
+   "title": "Pokémon Brown",
+   "system": "gb",
+   "gen": 1,
+   "config": "gen1.json#gen1_brown",
+   "sha1s": [
+    "24eeda80ee78fa214a6f4a85164a2492d2b017ad"
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": false,
+    "dex": false,
+    "bag": true,
+    "boxes": false,
+    "card": false
+   },
+   "names": {
+    "species": "speciesNamesBrown",
+    "items": "itemNamesBrown",
+    "moves": "moveDataBrown",
+    "mapsec": "mapSecDataBrown"
+   }
+  },
+  {
+   "id": "gen1_brown_v601",
+   "title": "Pokémon Brown (6.0.1)",
+   "system": "gb",
+   "gen": 1,
+   "config": "gen1.json#gen1_brown_v601",
+   "sha1s": [
+    "2d6d1f1a6010f578d67045802611a288ebd8748b"
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": false,
+    "dex": false,
+    "bag": true,
+    "boxes": false,
+    "card": false
+   },
+   "names": {
+    "species": "speciesNamesBrown",
+    "items": "itemNamesBrownV601",
+    "moves": "moveDataBrownV601",
+    "mapsec": "mapSecDataBrownV601"
+   }
+  },
+  {
+   "id": "gen1_pure_blue",
+   "title": "Pokémon PureBlue",
+   "system": "gb",
+   "gen": 1,
+   "config": "gen1.json#gen1_pure_blue",
+   "sha1s": [
+    "d419fe244fa17196f7df46ddab47c840e7573652"
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": true,
+    "dex": true,
+    "bag": true,
+    "boxes": false,
+    "card": false
+   },
+   "names": {
+    "species": "speciesNamesPureRgb",
+    "items": "itemNamesPureRgb",
+    "moves": "moveDataPureRgb",
+    "mapsec": "mapSecDataPureRgb"
+   }
+  },
+  {
+   "id": "gen1_pure_red",
+   "title": "Pokémon PureRed",
+   "system": "gb",
+   "gen": 1,
+   "config": "gen1.json#gen1_pure_red",
+   "sha1s": [
+    "2e94d09c1e16a57eb079404c030f26fdeeac949d"
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": true,
+    "dex": true,
+    "bag": true,
+    "boxes": false,
+    "card": false
+   },
+   "names": {
+    "species": "speciesNamesPureRgb",
+    "items": "itemNamesPureRgb",
+    "moves": "moveDataPureRgb",
+    "mapsec": "mapSecDataPureRgb"
+   }
+  },
+  {
+   "id": "gen1_red",
+   "title": "Pokémon Red",
+   "system": "gb",
+   "gen": 1,
+   "config": "gen1.json#gen1_red",
+   "sha1s": [
+    "ea9bcae617fdf159b045185467ae58b2e4a48b9a"
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": true,
+    "dex": true,
+    "bag": true,
+    "boxes": false,
+    "card": false
+   },
+   "names": {
+    "species": "speciesNamesYellow",
+    "items": "itemNamesYellow",
+    "moves": "moveDataYellow",
+    "mapsec": null
+   }
+  },
+  {
+   "id": "gen1_red_de",
+   "title": "Pokémon Red (DE)",
+   "system": "gb",
+   "gen": 1,
+   "config": "gen1.json#gen1_red_de",
+   "sha1s": [
+    "87d523fe1a0c548db7c5477b451ddec1eb083c06"
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": true,
+    "dex": true,
+    "bag": true,
+    "boxes": false,
+    "card": false
+   },
+   "names": {
+    "species": "speciesNamesYellowDe",
+    "items": "itemNamesYellowDe",
+    "moves": null,
+    "mapsec": null
+   }
+  },
+  {
+   "id": "gen1_red_gen2_graphics",
+   "title": "Pokémon Red (Gen 2 Graphics)",
+   "system": "gb",
+   "gen": 1,
+   "config": "gen1.json#gen1_red_gen2_graphics",
+   "sha1s": [
+    "ad1adc824456f593f5bdb4cbfeb0ec12b24abb6d"
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": true,
+    "dex": true,
+    "bag": true,
+    "boxes": false,
+    "card": false
+   },
+   "names": {
+    "species": "speciesNamesYellow",
+    "items": "itemNamesYellow",
+    "moves": "moveDataYellow",
+    "mapsec": null
+   }
+  },
+  {
+   "id": "gen1_yellow",
+   "title": "Pokémon Yellow",
+   "system": "gb",
+   "gen": 1,
+   "config": "gen1.json#gen1_yellow",
+   "sha1s": [
+    "cc7d03262ebfaf2f06772c1a480c7d9d5f4a38e1"
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": true,
+    "dex": true,
+    "bag": true,
+    "boxes": false,
+    "card": false
+   },
+   "names": {
+    "species": "speciesNamesYellow",
+    "items": "itemNamesYellow",
+    "moves": "moveDataYellow",
+    "mapsec": null
+   }
+  },
+  {
+   "id": "gen1_yellow_de",
+   "title": "Pokémon Yellow (DE)",
+   "system": "gb",
+   "gen": 1,
+   "config": "gen1.json#gen1_yellow_de",
+   "sha1s": [
+    "42f3714eec6eca25200d42461ff08d57c98f6d1d"
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": true,
+    "dex": true,
+    "bag": true,
+    "boxes": false,
+    "card": false
+   },
+   "names": {
+    "species": "speciesNamesYellowDe",
+    "items": "itemNamesYellowDe",
+    "moves": null,
+    "mapsec": null
+   }
+  },
+  {
+   "id": "gen1_yellow_es",
+   "title": "Pokémon Yellow (ES)",
+   "system": "gb",
+   "gen": 1,
+   "config": "gen1.json#gen1_yellow_es",
+   "sha1s": [
+    "1dc242039218fba50928d1afb66b70565b6b9daf"
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": true,
+    "dex": true,
+    "bag": true,
+    "boxes": false,
+    "card": false
+   },
+   "names": {
+    "species": "speciesNamesYellowEs",
+    "items": "itemNamesYellowEs",
+    "moves": null,
+    "mapsec": null
+   }
+  },
+  {
+   "id": "gen1_yellow_fr",
+   "title": "Pokémon Yellow (FR)",
+   "system": "gb",
+   "gen": 1,
+   "config": "gen1.json#gen1_yellow_fr",
+   "sha1s": [
+    "0aceec0ef7aa2ca5aa831554598d91f61a925591"
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": true,
+    "dex": true,
+    "bag": true,
+    "boxes": false,
+    "card": false
+   },
+   "names": {
+    "species": "speciesNamesYellowFr",
+    "items": "itemNamesYellowFr",
+    "moves": null,
+    "mapsec": null
+   }
+  },
+  {
+   "id": "gen1_yellow_gen2_graphics",
+   "title": "Pokémon Yellow (Gen 2 Graphics)",
+   "system": "gb",
+   "gen": 1,
+   "config": "gen1.json#gen1_yellow_gen2_graphics",
+   "sha1s": [
+    "8e3d5a2b508ad832b86ae1dea72dd6d646b634c0"
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": true,
+    "dex": true,
+    "bag": true,
+    "boxes": false,
+    "card": false
+   },
+   "names": {
+    "species": "speciesNamesYellow",
+    "items": "itemNamesYellow",
+    "moves": "moveDataYellow",
+    "mapsec": null
+   }
+  },
+  {
+   "id": "gen1_yellow_it",
+   "title": "Pokémon Yellow (IT)",
+   "system": "gb",
+   "gen": 1,
+   "config": "gen1.json#gen1_yellow_it",
+   "sha1s": [
+    "05bb8e99f24d498613930949730afa8024e77d08"
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": true,
+    "dex": true,
+    "bag": true,
+    "boxes": false,
+    "card": false
+   },
+   "names": {
+    "species": "speciesNamesYellowIt",
+    "items": "itemNamesYellowIt",
+    "moves": null,
+    "mapsec": null
+   }
+  },
+  {
+   "id": "gen1_yellow_legacy",
+   "title": "Pokémon Yellow Legacy",
+   "system": "gb",
+   "gen": 1,
+   "config": "gen1.json#gen1_yellow_legacy",
+   "sha1s": [
+    "2ac87de42afc70ef6016805acb3b206644417f97"
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": true,
+    "dex": true,
+    "bag": true,
+    "boxes": false,
+    "card": false
+   },
+   "names": {
+    "species": "speciesNamesYellow",
+    "items": "itemNamesYellow",
+    "moves": "moveDataYellow",
+    "mapsec": null
+   }
+  },
+  {
+   "id": "gen2_crystal",
+   "title": "Pokémon Crystal",
+   "system": "gbc",
+   "gen": 2,
+   "config": "gen2.json#gen2_crystal",
+   "sha1s": [
+    "a0fc810f1d4e124434f7be2c989ab5b5892ddf36",
+    "f2f52230b536214ef7c9924f483392993e226cfb",
+    "f4cd194bdee0d04ca4eac29e09b8e4e9d818c133"
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": true,
+    "dex": true,
+    "bag": true,
+    "boxes": false,
+    "card": false
+   },
+   "names": {
+    "species": "speciesNamesCrystal",
+    "items": "itemNamesCrystal",
+    "moves": "moveDataCrystal",
+    "mapsec": "mapSecDataCrystal"
+   }
+  },
+  {
+   "id": "gen2_crystal_clear_v2_5_11",
+   "title": "Pokémon Crystal Clear v2.5.11",
+   "system": "gbc",
+   "gen": 2,
+   "config": "gen2.json#gen2_crystal_clear_v2_5_11",
+   "sha1s": [
+    "6fc677bf7a9db103cb9ee11ac08d26782e69ae41",
+    "a1c4da6b0057c98fe4ebea45d6812a484fc69abd"
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": true,
+    "dex": true,
+    "bag": true,
+    "boxes": false,
+    "card": false
+   },
+   "names": {
+    "species": "speciesNamesCrystal",
+    "items": "itemNamesCrystalClear",
+    "moves": "moveDataCrystal",
+    "mapsec": "mapSecDataCrystalClear"
+   }
+  },
+  {
+   "id": "gen2_crystal_clear_v2_6_0",
+   "title": "Pokémon Crystal Clear v2.6.0",
+   "system": "gbc",
+   "gen": 2,
+   "config": "gen2.json#gen2_crystal_clear_v2_6_0",
+   "sha1s": [
+    "534876e4e4d0d79a82fef3bbe5bea11c40451727",
+    "84d5c4924c3f1f3fc690669148b7e392948fb23d"
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": true,
+    "dex": true,
+    "bag": true,
+    "boxes": false,
+    "card": false
+   },
+   "names": {
+    "species": "speciesNamesCrystal",
+    "items": "itemNamesCrystalClear",
+    "moves": "moveDataCrystal",
+    "mapsec": "mapSecDataCrystalClear"
+   }
+  },
+  {
+   "id": "gen2_crystal_de",
+   "title": "Pokémon Crystal (DE)",
+   "system": "gbc",
+   "gen": 2,
+   "config": "gen2.json#gen2_crystal_de",
+   "sha1s": [
+    "accb584293ba056152f1fd908439b019017ff2fe"
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": true,
+    "dex": true,
+    "bag": true,
+    "boxes": false,
+    "card": false
+   },
+   "names": {
+    "species": "speciesNamesCrystalDe",
+    "items": "itemNamesCrystalDe",
+    "moves": null,
+    "mapsec": "mapSecDataCrystal"
+   }
+  },
+  {
+   "id": "gen2_crystal_legacy",
+   "title": "Pokémon Crystal Legacy",
+   "system": "gbc",
+   "gen": 2,
+   "config": "gen2.json#gen2_crystal_legacy",
+   "sha1s": [
+    "74a6727e4406c35bc2d4f81347a5c5fdb8970663"
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": true,
+    "dex": true,
+    "bag": true,
+    "boxes": false,
+    "card": false
+   },
+   "names": {
+    "species": null,
+    "items": "itemNamesCrystalLegacy",
+    "moves": "moveDataCrystalLegacy",
+    "mapsec": "mapSecDataCrystal"
+   }
+  },
+  {
+   "id": "gen2_gold",
+   "title": "Pokémon Gold",
+   "system": "gbc",
+   "gen": 2,
+   "config": "gen2.json#gen2_gold",
+   "sha1s": [
+    "d8b8a3600a465308c9953dfa04f0081c05bdcb94"
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": false,
+    "dex": true,
+    "bag": true,
+    "boxes": false,
+    "card": false
+   },
+   "names": {
+    "species": "speciesNamesCrystal",
+    "items": "itemNamesGoldSilver",
+    "moves": "moveDataCrystal",
+    "mapsec": "mapSecDataGoldSilver"
+   }
+  },
+  {
+   "id": "gen2_gold_de",
+   "title": "Pokémon Gold (DE)",
+   "system": "gbc",
+   "gen": 2,
+   "config": "gen2.json#gen2_gold_de",
+   "sha1s": [
+    "9254195d461ea942eaaa08cc4b83de3cf82aea0d"
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": false,
+    "dex": true,
+    "bag": true,
+    "boxes": false,
+    "card": false
+   },
+   "names": {
+    "species": "speciesNamesGoldSilverDe",
+    "items": "itemNamesGoldSilverDe",
+    "moves": null,
+    "mapsec": "mapSecDataGoldSilver"
+   }
+  },
+  {
+   "id": "gen2_polished_crystal",
+   "title": "Pokémon Polished Crystal",
+   "system": "gbc",
+   "gen": 2,
+   "config": "gen2.json#gen2_polished_crystal",
+   "sha1s": [
+    "11d461629363402fc15b5005ef51b8f44e726140",
+    "457d61dfc28a17388b87792595433ba20bd1c1ed",
+    "6930b48af5844d373e3c9130f26d6dd1084cf4ed",
+    "79ebf9984eac8081f488d15a35a6c5d11b4f84e2",
+    "9c13585eb34efdcd881c2e68f029b820bddf349d",
+    "bea9804dc88a4ee370af62ff3139fdf1380277bf",
+    "beb8b38280af59e9ef84be12684a6ecf09021c9b",
+    "e55859484c5cda70e05daed59b14662e0a0f8eac"
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": true,
+    "dex": true,
+    "bag": true,
+    "boxes": false,
+    "card": false
+   },
+   "names": {
+    "species": "speciesNamesCrystal",
+    "items": "itemNamesCrystal",
+    "moves": null,
+    "mapsec": "mapSecDataCrystal"
+   }
+  },
+  {
+   "id": "gen2_polished_crystal_faithful",
+   "title": "Pokémon Polished Crystal (Faithful)",
+   "system": "gbc",
+   "gen": 2,
+   "config": "gen2.json#gen2_polished_crystal_faithful",
+   "sha1s": [
+    "3ff091a8e94a0c031372b6f0275e12620fe3d766",
+    "666f8edfb9efd8c301adbc14d38ccfaae33a047d",
+    "772858dd5a3e66dea4454d5f83b48c83d732ca69",
+    "b012f6d55c34c972778f5566e1cc910962dd7ab5",
+    "b5393eb27fec51970cc9186f36c34e94494bfd39",
+    "c0a2c70d73ce68830a891ddd292300c90766acdd",
+    "c4bd263e58325c6c04c34462c1b4a37fba085e9c",
+    "e63b1e52a9f71c3948e3e7e515e9939d728fc679"
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": true,
+    "dex": true,
+    "bag": true,
+    "boxes": false,
+    "card": false
+   },
+   "names": {
+    "species": "speciesNamesCrystal",
+    "items": "itemNamesCrystal",
+    "moves": null,
+    "mapsec": "mapSecDataCrystal"
+   }
+  },
+  {
+   "id": "gen2_prism",
+   "title": "Pokémon Prism",
+   "system": "gbc",
+   "gen": 2,
+   "config": "gen2.json#gen2_prism",
+   "sha1s": [
+    "752076692ae3387cf426ce5f51a98c6b60e8df6a"
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": false,
+    "dex": false,
+    "bag": true,
+    "boxes": false,
+    "card": false
+   },
+   "names": {
+    "species": "speciesNamesPrism",
+    "items": "itemNamesPrism",
+    "moves": "moveDataPrism",
+    "mapsec": "mapSecDataPrism"
+   }
+  },
+  {
+   "id": "gen2_silver",
+   "title": "Pokémon Silver",
+   "system": "gbc",
+   "gen": 2,
+   "config": "gen2.json#gen2_silver",
+   "sha1s": [
+    "49b163f7e57702bc939d642a18f591de55d92dae"
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": false,
+    "dex": true,
+    "bag": true,
+    "boxes": false,
+    "card": false
+   },
+   "names": {
+    "species": "speciesNamesCrystal",
+    "items": "itemNamesGoldSilver",
+    "moves": "moveDataCrystal",
+    "mapsec": "mapSecDataGoldSilver"
+   }
+  },
+  {
+   "id": "gen2_silver_de",
+   "title": "Pokémon Silver (DE)",
+   "system": "gbc",
+   "gen": 2,
+   "config": "gen2.json#gen2_silver_de",
+   "sha1s": [
+    "8ecc58d621faaedf2a934bd2583d527220df7bb9"
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": false,
+    "dex": true,
+    "bag": true,
+    "boxes": false,
+    "card": false
+   },
+   "names": {
+    "species": "speciesNamesGoldSilverDe",
+    "items": "itemNamesGoldSilverDe",
+    "moves": null,
+    "mapsec": "mapSecDataGoldSilver"
+   }
+  },
+  {
+   "id": "amethyst",
+   "title": "Amethyst",
+   "system": "gba",
+   "gen": 3,
+   "config": "gen3/amethyst.json",
+   "sha1s": [
+    "00e70c0384a5f1698588034201fd5b849d3542e2"
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": true,
+    "dex": true,
+    "bag": true,
+    "boxes": true,
+    "card": false
+   },
+   "names": {
+    "species": "speciesNamesAmethyst",
+    "items": "itemNamesAmethyst",
+    "moves": "moveDataAmethyst",
+    "mapsec": "mapSecData"
+   }
+  },
+  {
+   "id": "amethyst_v1_4_1",
+   "title": "Amethyst V1 4 1",
+   "system": "gba",
+   "gen": 3,
+   "config": "gen3/amethyst_v1_4_1.json",
+   "sha1s": [
+    "91291aade04b4b111cd03ae7b6e2ff460e1edd8a"
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": true,
+    "dex": true,
+    "bag": true,
+    "boxes": true,
+    "card": false
+   },
+   "names": {
+    "species": "speciesNamesAmethystV141",
+    "items": "itemNamesAmethystV141",
+    "moves": "moveData",
+    "mapsec": "mapSecData"
+   }
+  },
+  {
+   "id": "ash_gray",
+   "title": "Ash Gray",
+   "system": "gba",
+   "gen": 3,
+   "config": "gen3/ash_gray.json",
+   "sha1s": [
+    "1ee1557db1e4c2e0e94c6306efcc40506bc40cc9",
+    "92ed82145c013069472153391c7aab1cfbf37b75"
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": true,
+    "dex": true,
+    "bag": true,
+    "boxes": true,
+    "card": false
+   },
+   "names": {
+    "species": "speciesNames",
+    "items": "itemNames",
+    "moves": "moveData",
+    "mapsec": "mapSecData"
+   }
+  },
+  {
+   "id": "celia",
+   "title": "Celia",
+   "system": "gba",
+   "gen": 3,
+   "config": "gen3/celia.json",
+   "sha1s": [
+    "3cbd5a2e72ce60cfae1e0c28d83e01f855c51537"
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": true,
+    "dex": true,
+    "bag": true,
+    "boxes": false,
+    "card": false
+   },
+   "names": {
+    "species": "speciesNamesCelia",
+    "items": "itemNamesCelia",
+    "moves": "moveDataCelia",
+    "mapsec": "mapSecData"
+   }
+  },
+  {
+   "id": "ceruleum",
+   "title": "Ceruleum",
+   "system": "gba",
+   "gen": 3,
+   "config": "gen3/ceruleum.json",
+   "sha1s": [
+    "2b0b608666cc2d553ce08d88fa76dce1fa577e51"
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": false,
+    "dex": false,
+    "bag": true,
+    "boxes": false,
+    "card": false
+   },
+   "names": {
+    "species": "speciesNamesCeruleum",
+    "items": "itemNamesCeruleum",
+    "moves": "moveDataCeruleum",
+    "mapsec": "mapSecDataCeruleum"
+   }
+  },
+  {
+   "id": "clover",
+   "title": "Pokémon Clover",
+   "system": "gba",
+   "gen": 3,
+   "config": "gen3/clover.json",
+   "sha1s": [
+    "7eca3ef1580e21b96027b721ecd3ba1aa36a6ea2"
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": true,
+    "dex": true,
+    "bag": true,
+    "boxes": true,
+    "card": false
+   },
+   "names": {
+    "species": "speciesNames",
+    "items": "itemNames",
+    "moves": "moveData",
+    "mapsec": "mapSecData"
+   }
+  },
+  {
+   "id": "dreamstone",
+   "title": "Dreamstone",
+   "system": "gba",
+   "gen": 3,
+   "config": "gen3/dreamstone.json",
+   "sha1s": [
+    "20e91aecb3243eea7cd610659846f37062f5d709"
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": true,
+    "dex": true,
+    "bag": true,
+    "boxes": false,
+    "card": false
+   },
+   "names": {
+    "species": "speciesNamesDreamstone",
+    "items": "itemNamesDreamstone",
+    "moves": "moveDataDreamstone",
+    "mapsec": "mapSecDataDreamstone"
+   }
+  },
+  {
+   "id": "elite_redux_v2_65_3b",
+   "title": "Elite Redux V2 65 3B",
+   "system": "gba",
+   "gen": 3,
+   "config": "gen3/elite_redux_v2_65_3b.json",
+   "sha1s": [
+    "5b38a681b6924ef3e0bb9f6cfbf22426c4c4e523"
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": true,
+    "dex": true,
+    "bag": true,
+    "boxes": false,
+    "card": false
+   },
+   "names": {
+    "species": "speciesNames",
+    "items": "itemNames",
+    "moves": "moveData",
+    "mapsec": "mapSecData"
+   }
+  },
+  {
+   "id": "elite_redux_v2_65_4_1b",
+   "title": "Elite Redux V2 65 4 1B",
+   "system": "gba",
+   "gen": 3,
+   "config": "gen3/elite_redux_v2_65_4_1b.json",
+   "sha1s": [
+    "2f3e17e55c6afe23da97ec0f96a067eeb142ad15"
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": true,
+    "dex": true,
+    "bag": true,
+    "boxes": false,
+    "card": false
+   },
+   "names": {
+    "species": "speciesNames",
+    "items": "itemNames",
+    "moves": "moveData",
+    "mapsec": "mapSecData"
+   }
+  },
+  {
+   "id": "elysium_a",
+   "title": "Elysium A",
+   "system": "gba",
+   "gen": 3,
+   "config": "gen3/elysium_a.json",
+   "sha1s": [
+    "d2440fd6bae5a12dfc3cecc129b9bbff22d74b2e"
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": true,
+    "dex": true,
+    "bag": true,
+    "boxes": true,
+    "card": false
+   },
+   "names": {
+    "species": "speciesNames",
+    "items": "itemNames",
+    "moves": "moveData",
+    "mapsec": "mapSecData"
+   }
+  },
+  {
+   "id": "elysium_b",
+   "title": "Elysium B",
+   "system": "gba",
+   "gen": 3,
+   "config": "gen3/elysium_b.json",
+   "sha1s": [
+    "71bf40178a1f5c69dc1c22099623434ba1e74318"
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": true,
+    "dex": true,
+    "bag": true,
+    "boxes": true,
+    "card": false
+   },
+   "names": {
+    "species": "speciesNames",
+    "items": "itemNames",
+    "moves": "moveData",
+    "mapsec": "mapSecData"
+   }
+  },
+  {
+   "id": "emerald_kaizo",
+   "title": "Pokémon Emerald Kaizo",
+   "system": "gba",
+   "gen": 3,
+   "config": "gen3/emerald_kaizo.json",
+   "sha1s": [
+    "a7c4e34fafb53f2d5283eb6d43dad285c0dd40a8"
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": true,
+    "dex": true,
+    "bag": true,
+    "boxes": true,
+    "card": true
+   },
+   "names": {
+    "species": "speciesNames",
+    "items": "itemNames",
+    "moves": "moveData",
+    "mapsec": "mapSecData"
+   }
+  },
+  {
+   "id": "emerald_legacy",
+   "title": "Pokémon Emerald Legacy",
+   "system": "gba",
+   "gen": 3,
+   "config": "gen3/emerald_legacy.json",
+   "sha1s": [
+    "cbd71af65ee3dcd53280a6a12014bfb11e8f626a"
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": true,
+    "dex": true,
+    "bag": true,
+    "boxes": false,
+    "card": true
+   },
+   "names": {
+    "species": "speciesNames",
+    "items": "itemNames",
+    "moves": "moveData",
+    "mapsec": "mapSecData"
+   }
+  },
+  {
+   "id": "emerald_rogue",
+   "title": "Pokémon Emerald Rogue",
+   "system": "gba",
+   "gen": 3,
+   "config": "gen3/emerald_rogue.json",
+   "sha1s": [
+    "7600af1fe08444c850c3c1227fd7dfd81336ae8e"
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": false,
+    "dex": true,
+    "bag": true,
+    "boxes": false,
+    "card": false
+   },
+   "names": {
+    "species": "speciesNames",
+    "items": "itemNames",
+    "moves": "moveData",
+    "mapsec": "mapSecData"
+   }
+  },
+  {
+   "id": "emerald_seaglass",
+   "title": "Pokémon Emerald Seaglass",
+   "system": "gba",
+   "gen": 3,
+   "config": "gen3/emerald_seaglass.json",
+   "sha1s": [
+    "b9f4d332d30fc88c379f9e037f9eae3b2755ead4"
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": true,
+    "dex": true,
+    "bag": true,
+    "boxes": false,
+    "card": false
+   },
+   "names": {
+    "species": "speciesNames",
+    "items": "itemNames",
+    "moves": "moveData",
+    "mapsec": "mapSecData"
+   }
+  },
+  {
+   "id": "epsilon_emerald",
+   "title": "Epsilon Emerald",
+   "system": "gba",
+   "gen": 3,
+   "config": "gen3/epsilon_emerald.json",
+   "sha1s": [
+    "8decf0571ba3f17d31c76168346e240a14e248ce"
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": true,
+    "dex": true,
+    "bag": true,
+    "boxes": false,
+    "card": false
+   },
+   "names": {
+    "species": "speciesNames",
+    "items": "itemNames",
+    "moves": "moveData",
+    "mapsec": "mapSecData"
+   }
+  },
+  {
+   "id": "gaia_v3_2",
+   "title": "Pokémon Gaia v3.2",
+   "system": "gba",
+   "gen": 3,
+   "config": "gen3/gaia_v3_2.json",
+   "sha1s": [
+    "d5b1e77975fcda831e0e9a7b527906bf3f40ecd0"
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": true,
+    "dex": true,
+    "bag": true,
+    "boxes": true,
+    "card": false
+   },
+   "names": {
+    "species": "speciesNames",
+    "items": "itemNames",
+    "moves": "moveData",
+    "mapsec": "mapSecData"
+   }
+  },
+  {
+   "id": "ghost_grey",
+   "title": "Ghost Grey",
+   "system": "gba",
+   "gen": 3,
+   "config": "gen3/ghost_grey.json",
+   "sha1s": [
+    "0dafc0116b74406a2df491e26ccb40dd362fb0b7",
+    "74337272566a74625d6dedefe47d2d153eb48ec1"
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": true,
+    "dex": true,
+    "bag": true,
+    "boxes": true,
+    "card": false
+   },
+   "names": {
+    "species": "speciesNames",
+    "items": "itemNames",
+    "moves": "moveData",
+    "mapsec": "mapSecData"
+   }
+  },
+  {
+   "id": "ghost_grey_v1_0_1",
+   "title": "Ghost Grey V1 0 1",
+   "system": "gba",
+   "gen": 3,
+   "config": "gen3/ghost_grey_v1_0_1.json",
+   "sha1s": [
+    "20dfaea1d5317cf95fe0b493208edce7d50b865f"
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": true,
+    "dex": true,
+    "bag": true,
+    "boxes": true,
+    "card": false
+   },
+   "names": {
+    "species": "speciesNames",
+    "items": "itemNames",
+    "moves": "moveData",
+    "mapsec": "mapSecData"
+   }
+  },
+  {
+   "id": "glazed",
+   "title": "Glazed",
+   "system": "gba",
+   "gen": 3,
+   "config": "gen3/glazed.json",
+   "sha1s": [
+    "e10105d8544469c6a11ca2cf510289981df3c3b0"
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": true,
+    "dex": true,
+    "bag": true,
+    "boxes": true,
+    "card": true
+   },
+   "names": {
+    "species": "speciesNamesGlazed",
+    "items": "itemNamesGlazed",
+    "moves": "moveDataGlazed",
+    "mapsec": "mapSecDataGlazed"
+   }
+  },
+  {
+   "id": "gs_chronicles",
+   "title": "Gs Chronicles",
+   "system": "gba",
+   "gen": 3,
+   "config": "gen3/gs_chronicles.json",
+   "sha1s": [
+    "25f8840ecb58e584edf18ffde35f845e94f3f17c"
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": true,
+    "dex": true,
+    "bag": true,
+    "boxes": true,
+    "card": false
+   },
+   "names": {
+    "species": "speciesNamesGsChronicles",
+    "items": "itemNamesGsChronicles",
+    "moves": "moveDataGsChronicles",
+    "mapsec": "mapSecDataGsChronicles"
+   }
+  },
+  {
+   "id": "heart_and_soul",
+   "title": "Heart And Soul",
+   "system": "gba",
+   "gen": 3,
+   "config": "gen3/heart_and_soul.json",
+   "sha1s": [
+    "79ee6df0869c1773c8c6a5f764afc1f8d833d8bb"
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": true,
+    "dex": true,
+    "bag": true,
+    "boxes": false,
+    "card": false
+   },
+   "names": {
+    "species": "speciesNames",
+    "items": "itemNames",
+    "moves": "moveData",
+    "mapsec": "mapSecData"
+   }
+  },
+  {
+   "id": "imperium",
+   "title": "Imperium",
+   "system": "gba",
+   "gen": 3,
+   "config": "gen3/imperium.json",
+   "sha1s": [
+    "1d20091c4d936f5eb122db8780554dd0829ffb63"
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": true,
+    "dex": true,
+    "bag": true,
+    "boxes": false,
+    "card": true
+   },
+   "names": {
+    "species": "speciesNamesImperium",
+    "items": "itemNamesImperium",
+    "moves": "moveDataImperium",
+    "mapsec": "mapSecDataImperium"
+   }
+  },
+  {
+   "id": "lazarus",
+   "title": "Lazarus",
+   "system": "gba",
+   "gen": 3,
+   "config": "gen3/lazarus.json",
+   "sha1s": [
+    "7dcdc7e280bc4631487e13dd37e6e0cea04adea6"
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": true,
+    "dex": true,
+    "bag": true,
+    "boxes": false,
+    "card": true
+   },
+   "names": {
+    "species": "speciesNamesLazarus",
+    "items": "itemNamesLazarus",
+    "moves": "moveDataLazarus",
+    "mapsec": "mapSecDataLazarus"
+   }
+  },
+  {
+   "id": "lets_go_eevee",
+   "title": "Lets Go Eevee",
+   "system": "gba",
+   "gen": 3,
+   "config": "gen3/lets_go_eevee.json",
+   "sha1s": [
+    "4a41d539cbf6108cfe3344db5ba997fc5660d77d",
+    "5b6146adec1a30f88c565e8f555ab7a578825598"
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": true,
+    "dex": true,
+    "bag": true,
+    "boxes": true,
+    "card": false
+   },
+   "names": {
+    "species": "speciesNames",
+    "items": "itemNames",
+    "moves": "moveData",
+    "mapsec": "mapSecData"
+   }
+  },
+  {
+   "id": "lets_go_pikachu",
+   "title": "Lets Go Pikachu",
+   "system": "gba",
+   "gen": 3,
+   "config": "gen3/lets_go_pikachu.json",
+   "sha1s": [
+    "11f6ee3890a0aaeb95903471ec73413c846e86fc",
+    "62bb900925118796fb963b7df92d02cb548c404e"
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": true,
+    "dex": true,
+    "bag": true,
+    "boxes": true,
+    "card": false
+   },
+   "names": {
+    "species": "speciesNames",
+    "items": "itemNames",
+    "moves": "moveData",
+    "mapsec": "mapSecData"
+   }
+  },
+  {
+   "id": "mariomon_v1_2_1",
+   "title": "Mariomon V1 2 1",
+   "system": "gba",
+   "gen": 3,
+   "config": "gen3/mariomon_v1_2_1.json",
+   "sha1s": [
+    "43dd208b23eade69aa3384301e934ecafbf6c2b3"
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": true,
+    "dex": true,
+    "bag": true,
+    "boxes": false,
+    "card": false
+   },
+   "names": {
+    "species": "speciesNames",
+    "items": "itemNames",
+    "moves": "moveData",
+    "mapsec": "mapSecData"
+   }
+  },
+  {
+   "id": "mariomon_v1_2_2",
+   "title": "Mariomon V1 2 2",
+   "system": "gba",
+   "gen": 3,
+   "config": "gen3/mariomon_v1_2_2.json",
+   "sha1s": [
+    "08d1c275c0ba4d559b33427292702d61ad49fb5c"
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": true,
+    "dex": true,
+    "bag": true,
+    "boxes": false,
+    "card": false
+   },
+   "names": {
+    "species": "speciesNames",
+    "items": "itemNames",
+    "moves": "moveData",
+    "mapsec": "mapSecData"
+   }
+  },
+  {
+   "id": "mariomon_v1_3",
+   "title": "Mariomon V1 3",
+   "system": "gba",
+   "gen": 3,
+   "config": "gen3/mariomon_v1_3.json",
+   "sha1s": [
+    "043512c2497871c018df606fb90ffbd4c81430f4"
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": true,
+    "dex": true,
+    "bag": true,
+    "boxes": false,
+    "card": false
+   },
+   "names": {
+    "species": "speciesNamesMariomonV13",
+    "items": "itemNames",
+    "moves": "moveDataMariomonV13",
+    "mapsec": "mapSecDataMariomonV13"
+   }
+  },
+  {
+   "id": "mariomon_v1_5_1",
+   "title": "Mariomon V1 5 1",
+   "system": "gba",
+   "gen": 3,
+   "config": "gen3/mariomon_v1_5_1.json",
+   "sha1s": [
+    "831fe0f97301f17b24a9cd4a64ef0520835c4dde"
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": true,
+    "dex": true,
+    "bag": true,
+    "boxes": false,
+    "card": false
+   },
+   "names": {
+    "species": "speciesNames",
+    "items": "itemNames",
+    "moves": "moveData",
+    "mapsec": "mapSecData"
+   }
+  },
+  {
+   "id": "mariomon_v1_5_2",
+   "title": "Mariomon V1 5 2",
+   "system": "gba",
+   "gen": 3,
+   "config": "gen3/mariomon_v1_5_2.json",
+   "sha1s": [
+    "06e79d12afa578db97c23c1f7ba771fe2f8fe905"
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": true,
+    "dex": true,
+    "bag": true,
+    "boxes": false,
+    "card": false
+   },
+   "names": {
+    "species": "speciesNames",
+    "items": "itemNames",
+    "moves": "moveData",
+    "mapsec": "mapSecData"
+   }
+  },
+  {
+   "id": "modern_emerald",
+   "title": "Modern Emerald",
+   "system": "gba",
+   "gen": 3,
+   "config": "gen3/modern_emerald.json",
+   "sha1s": [
+    "ab3bc012598d73dce965450df79893aeff97c834"
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": false,
+    "dex": false,
+    "bag": true,
+    "boxes": false,
+    "card": false
+   },
+   "names": {
+    "species": "speciesNamesModernEmerald",
+    "items": "itemNamesModernEmerald",
+    "moves": "moveData",
+    "mapsec": "mapSecData"
+   }
+  },
+  {
+   "id": "monomyth",
+   "title": "Pokémon Monomyth",
+   "system": "gba",
+   "gen": 3,
+   "config": "gen3/monomyth.json",
+   "sha1s": [
+    "ae1c4be9be8d706bb989602bc05731203d42860d"
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": true,
+    "dex": true,
+    "bag": true,
+    "boxes": false,
+    "card": false
+   },
+   "names": {
+    "species": "speciesNames",
+    "items": "itemNames",
+    "moves": "moveData",
+    "mapsec": "mapSecData"
+   }
+  },
+  {
+   "id": "monomyth_v1_1",
+   "title": "Monomyth V1 1",
+   "system": "gba",
+   "gen": 3,
+   "config": "gen3/monomyth_v1_1.json",
+   "sha1s": [
+    "eb660caffbc26e1f09f86714d03af4c3eccd9e4d"
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": true,
+    "dex": true,
+    "bag": true,
+    "boxes": false,
+    "card": false
+   },
+   "names": {
+    "species": "speciesNames",
+    "items": "itemNames",
+    "moves": "moveData",
+    "mapsec": "mapSecData"
+   }
+  },
+  {
+   "id": "monomyth_v1_2",
+   "title": "Monomyth V1 2",
+   "system": "gba",
+   "gen": 3,
+   "config": "gen3/monomyth_v1_2.json",
+   "sha1s": [
+    "742e62ffa5a8d607171fdb8477eb1f417dc36086"
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": true,
+    "dex": true,
+    "bag": true,
+    "boxes": false,
+    "card": false
+   },
+   "names": {
+    "species": "speciesNames",
+    "items": "itemNames",
+    "moves": "moveData",
+    "mapsec": "mapSecData"
+   }
+  },
+  {
+   "id": "odyssey",
+   "title": "Odyssey",
+   "system": "gba",
+   "gen": 3,
+   "config": "gen3/odyssey.json",
+   "sha1s": [
+    "8745ddbdbfadf6abaf66de4e9055923b62eb4668"
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": true,
+    "dex": true,
+    "bag": true,
+    "boxes": true,
+    "card": false
+   },
+   "names": {
+    "species": "speciesNames",
+    "items": "itemNames",
+    "moves": "moveData",
+    "mapsec": "mapSecData"
+   }
+  },
+  {
+   "id": "oops_all_eevees",
+   "title": "Oops All Eevees",
+   "system": "gba",
+   "gen": 3,
+   "config": "gen3/oops_all_eevees.json",
+   "sha1s": [
+    "4234507f92101a322aa5c0518a6aa1f1fe807832"
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": false,
+    "dex": false,
+    "bag": true,
+    "boxes": false,
+    "card": false
+   },
+   "names": {
+    "species": "speciesNamesOopsAllEevees",
+    "items": "itemNamesOopsAllEevees",
+    "moves": "moveDataOopsAllEevees",
+    "mapsec": "mapSecDataOopsAllEevees"
+   }
+  },
+  {
+   "id": "orange_islands",
+   "title": "Pokémon Orange Islands",
+   "system": "gba",
+   "gen": 3,
+   "config": "gen3/orange_islands.json",
+   "sha1s": [
+    "8bac897de515f88e6ce92d0712ce2c018a394b37",
+    "d2e3800e69e44c9649c3d9a15dc1cd12c1d90501"
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": true,
+    "dex": true,
+    "bag": true,
+    "boxes": true,
+    "card": false
+   },
+   "names": {
+    "species": "speciesNamesOrangeIslands",
+    "items": "itemNamesOrangeIslands",
+    "moves": "moveDataOrangeIslands",
+    "mapsec": "mapSecDataOrangeIslands"
+   }
+  },
+  {
+   "id": "quetzal",
+   "title": "Pokémon Quetzal",
+   "system": "gba",
+   "gen": 3,
+   "config": "gen3/quetzal.json",
+   "sha1s": [
+    "d0658315da1e8827f66f15c3d3a000fe747e163e"
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": true,
+    "dex": true,
+    "bag": true,
+    "boxes": false,
+    "card": false
+   },
+   "names": {
+    "species": "speciesNamesQuetzal",
+    "items": "itemNamesQuetzal",
+    "moves": "moveDataQuetzal",
+    "mapsec": "mapSecDataQuetzal"
+   }
+  },
+  {
+   "id": "quetzal_es",
+   "title": "Quetzal Es",
+   "system": "gba",
+   "gen": 3,
+   "config": "gen3/quetzal_es.json",
+   "sha1s": [
+    "fe346b5b0eb022e3a103f81e7dcefba6f1dc542f"
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": true,
+    "dex": true,
+    "bag": true,
+    "boxes": false,
+    "card": false
+   },
+   "names": {
+    "species": "speciesNames",
+    "items": "itemNames",
+    "moves": "moveData",
+    "mapsec": "mapSecData"
+   }
+  },
+  {
+   "id": "quetzal_es_v1",
+   "title": "Quetzal Es V1",
+   "system": "gba",
+   "gen": 3,
+   "config": "gen3/quetzal_es_v1.json",
+   "sha1s": [
+    "ff008b70b6f2b330da9ffa8a405fc951a9e54147"
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": true,
+    "dex": true,
+    "bag": true,
+    "boxes": false,
+    "card": false
+   },
+   "names": {
+    "species": "speciesNames",
+    "items": "itemNames",
+    "moves": "moveData",
+    "mapsec": "mapSecData"
+   }
+  },
+  {
+   "id": "quetzal_moemon_v084",
+   "title": "Quetzal Moemon V084",
+   "system": "gba",
+   "gen": 3,
+   "config": "gen3/quetzal_moemon_v084.json",
+   "sha1s": [
+    "f1035f615c13c46394a18fa99181c24c3cd15e12"
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": true,
+    "dex": true,
+    "bag": true,
+    "boxes": false,
+    "card": false
+   },
+   "names": {
+    "species": "speciesNames",
+    "items": "itemNames",
+    "moves": "moveData",
+    "mapsec": "mapSecData"
+   }
+  },
+  {
+   "id": "quetzal_moemon_v084_es",
+   "title": "Quetzal Moemon V084 Es",
+   "system": "gba",
+   "gen": 3,
+   "config": "gen3/quetzal_moemon_v084_es.json",
+   "sha1s": [
+    "ae5d88bb823a8f9d0d07e8784da2376ff7c1ae43"
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": true,
+    "dex": true,
+    "bag": true,
+    "boxes": false,
+    "card": false
+   },
+   "names": {
+    "species": "speciesNames",
+    "items": "itemNames",
+    "moves": "moveData",
+    "mapsec": "mapSecData"
+   }
+  },
+  {
+   "id": "quetzal_v084",
+   "title": "Quetzal V084",
+   "system": "gba",
+   "gen": 3,
+   "config": "gen3/quetzal_v084.json",
+   "sha1s": [
+    "6806c7146aff457a4be85ef2030e9ddcdb17b665"
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": true,
+    "dex": true,
+    "bag": true,
+    "boxes": false,
+    "card": false
+   },
+   "names": {
+    "species": "speciesNames",
+    "items": "itemNames",
+    "moves": "moveData",
+    "mapsec": "mapSecData"
+   }
+  },
+  {
+   "id": "quetzal_v084_es",
+   "title": "Quetzal V084 Es",
+   "system": "gba",
+   "gen": 3,
+   "config": "gen3/quetzal_v084_es.json",
+   "sha1s": [
+    "b6542c7dbb40cf6ea96714a7a0e30cb468102861"
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": true,
+    "dex": true,
+    "bag": true,
+    "boxes": false,
+    "card": false
+   },
+   "names": {
+    "species": "speciesNames",
+    "items": "itemNames",
+    "moves": "moveData",
+    "mapsec": "mapSecData"
+   }
+  },
+  {
+   "id": "quetzal_v1",
+   "title": "Quetzal V1",
+   "system": "gba",
+   "gen": 3,
+   "config": "gen3/quetzal_v1.json",
+   "sha1s": [
+    "c108cec750a35775084c0806cc704d8abd1994e7"
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": true,
+    "dex": true,
+    "bag": true,
+    "boxes": false,
+    "card": false
+   },
+   "names": {
+    "species": "speciesNames",
+    "items": "itemNames",
+    "moves": "moveData",
+    "mapsec": "mapSecData"
+   }
+  },
+  {
+   "id": "radical_red_v4_1",
+   "title": "Pokémon Radical Red v4.1",
+   "system": "gba",
+   "gen": 3,
+   "config": "gen3/radical_red_v4_1.json",
+   "sha1s": [
+    "964f951a0fdaf209e4ea1344883ef0d557bb3a80"
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": true,
+    "dex": true,
+    "bag": true,
+    "boxes": true,
+    "card": false
+   },
+   "names": {
+    "species": "speciesNames",
+    "items": "itemNames",
+    "moves": "moveData",
+    "mapsec": "mapSecData"
+   }
+  },
+  {
+   "id": "recharged_emerald_rebalanced_v2_2_8",
+   "title": "Recharged Emerald Rebalanced V2 2 8",
+   "system": "gba",
+   "gen": 3,
+   "config": "gen3/recharged_emerald_rebalanced_v2_2_8.json",
+   "sha1s": [
+    "08b9c7903ae4c4e26d80ef945a90c004ae1e0ebb"
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": true,
+    "dex": true,
+    "bag": true,
+    "boxes": false,
+    "card": false
+   },
+   "names": {
+    "species": "speciesNames",
+    "items": "itemNames",
+    "moves": "moveData",
+    "mapsec": "mapSecData"
+   }
+  },
+  {
+   "id": "recharged_emerald_v2_2_5",
+   "title": "Recharged Emerald V2 2 5",
+   "system": "gba",
+   "gen": 3,
+   "config": "gen3/recharged_emerald_v2_2_5.json",
+   "sha1s": [
+    "67f44fb4cdbb16c0d1a495ac219f2979b1e3005f"
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": true,
+    "dex": true,
+    "bag": true,
+    "boxes": false,
+    "card": false
+   },
+   "names": {
+    "species": "speciesNames",
+    "items": "itemNames",
+    "moves": "moveData",
+    "mapsec": "mapSecData"
+   }
+  },
+  {
+   "id": "recharged_emerald_v2_2_8",
+   "title": "Recharged Emerald V2 2 8",
+   "system": "gba",
+   "gen": 3,
+   "config": "gen3/recharged_emerald_v2_2_8.json",
+   "sha1s": [
+    "56c9777215f5be627f7c3099e68985aefc10f2b7"
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": true,
+    "dex": true,
+    "bag": true,
+    "boxes": false,
+    "card": false
+   },
+   "names": {
+    "species": "speciesNames",
+    "items": "itemNames",
+    "moves": "moveData",
+    "mapsec": "mapSecData"
+   }
+  },
+  {
+   "id": "recharged_yellow_v1_8_0",
+   "title": "Recharged Yellow V1 8 0",
+   "system": "gba",
+   "gen": 3,
+   "config": "gen3/recharged_yellow_v1_8_0.json",
+   "sha1s": [
+    "be5033598e91d0e80fa93e551406f02a7876d7c2"
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": true,
+    "dex": true,
+    "bag": true,
+    "boxes": false,
+    "card": true
+   },
+   "names": {
+    "species": "speciesNames",
+    "items": "itemNames",
+    "moves": "moveData",
+    "mapsec": "mapSecData"
+   }
+  },
+  {
+   "id": "recharged_yellow_v1_9_0",
+   "title": "Recharged Yellow V1 9 0",
+   "system": "gba",
+   "gen": 3,
+   "config": "gen3/recharged_yellow_v1_9_0.json",
+   "sha1s": [
+    "ac30d1ed80e75104a3fb92f71e2b9a51c26e80c8"
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": true,
+    "dex": true,
+    "bag": true,
+    "boxes": false,
+    "card": true
+   },
+   "names": {
+    "species": "speciesNames",
+    "items": "itemNames",
+    "moves": "moveData",
+    "mapsec": "mapSecData"
+   }
+  },
+  {
+   "id": "recharged_yellow_v1_9_4",
+   "title": "Recharged Yellow V1 9 4",
+   "system": "gba",
+   "gen": 3,
+   "config": "gen3/recharged_yellow_v1_9_4.json",
+   "sha1s": [
+    "7d9fae6cf31c07bc7fa5cf7afe137ad5385cefb1"
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": true,
+    "dex": true,
+    "bag": true,
+    "boxes": false,
+    "card": true
+   },
+   "names": {
+    "species": "speciesNames",
+    "items": "itemNames",
+    "moves": "moveData",
+    "mapsec": "mapSecData"
+   }
+  },
+  {
+   "id": "recharged_yellow_v1_9_7",
+   "title": "Recharged Yellow V1 9 7",
+   "system": "gba",
+   "gen": 3,
+   "config": "gen3/recharged_yellow_v1_9_7.json",
+   "sha1s": [
+    "ed60654d7525ba005bfc8f799bf0ecba2ef08a2e"
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": true,
+    "dex": true,
+    "bag": true,
+    "boxes": false,
+    "card": true
+   },
+   "names": {
+    "species": "speciesNames",
+    "items": "itemNames",
+    "moves": "moveData",
+    "mapsec": "mapSecData"
+   }
+  },
+  {
+   "id": "recordkeepers",
+   "title": "Recordkeepers",
+   "system": "gba",
+   "gen": 3,
+   "config": "gen3/recordkeepers.json",
+   "sha1s": [
+    "8df1c9720842c668448d5ad880e9c48bb29d7200"
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": false,
+    "dex": false,
+    "bag": true,
+    "boxes": false,
+    "card": false
+   },
+   "names": {
+    "species": "speciesNames",
+    "items": "itemNames",
+    "moves": "moveData",
+    "mapsec": "mapSecData"
+   }
+  },
+  {
+   "id": "rhythm",
+   "title": "Rhythm",
+   "system": "gba",
+   "gen": 3,
+   "config": "gen3/rhythm.json",
+   "sha1s": [
+    "b0d6b91356ee4d4c8f8c70020fe0352c391a12e2"
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": false,
+    "dex": false,
+    "bag": true,
+    "boxes": false,
+    "card": false
+   },
+   "names": {
+    "species": "speciesNamesRhythm",
+    "items": "itemNamesRhythm",
+    "moves": "moveDataRhythm",
+    "mapsec": "mapSecDataRhythm"
+   }
+  },
+  {
+   "id": "rocket_edition",
+   "title": "Rocket Edition",
+   "system": "gba",
+   "gen": 3,
+   "config": "gen3/rocket_edition.json",
+   "sha1s": [
+    "033d05374ae34eb84fae62c693ca8f3da23dd1bd"
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": true,
+    "dex": true,
+    "bag": true,
+    "boxes": true,
+    "card": false
+   },
+   "names": {
+    "species": "speciesNames",
+    "items": "itemNames",
+    "moves": "moveData",
+    "mapsec": "mapSecData"
+   }
+  },
+  {
+   "id": "rowe",
+   "title": "Pokémon R.O.W.E.",
+   "system": "gba",
+   "gen": 3,
+   "config": "gen3/rowe.json",
+   "sha1s": [
+    "81bd0f4bfa1c04ab2c6faab1bddd10e8a390ea77"
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": false,
+    "dex": true,
+    "bag": true,
+    "boxes": false,
+    "card": false
+   },
+   "names": {
+    "species": "speciesNamesRowe",
+    "items": "itemNamesRowe",
+    "moves": "moveDataRowe",
+    "mapsec": "mapSecDataRowe"
+   }
+  },
+  {
+   "id": "soulgold",
+   "title": "Pokémon SoulGold",
+   "system": "gba",
+   "gen": 3,
+   "config": "gen3/soulgold.json",
+   "sha1s": [
+    "ea5d369cc8a31cbf1cfacb7c9470ea670f08957b"
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": true,
+    "dex": true,
+    "bag": true,
+    "boxes": true,
+    "card": true
+   },
+   "names": {
+    "species": "speciesNames",
+    "items": "itemNames",
+    "moves": "moveData",
+    "mapsec": "mapSecData"
+   }
+  },
+  {
+   "id": "soulgold_v1_2",
+   "title": "Soulgold V1 2",
+   "system": "gba",
+   "gen": 3,
+   "config": "gen3/soulgold_v1_2.json",
+   "sha1s": [
+    "805d880ee229fb6dc3ce03d7b03baf48f0d759d0"
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": true,
+    "dex": true,
+    "bag": true,
+    "boxes": true,
+    "card": true
+   },
+   "names": {
+    "species": "speciesNames",
+    "items": "itemNames",
+    "moves": "moveData",
+    "mapsec": "mapSecData"
+   }
+  },
+  {
+   "id": "soulgold_v1_2_1",
+   "title": "Soulgold V1 2 1",
+   "system": "gba",
+   "gen": 3,
+   "config": "gen3/soulgold_v1_2_1.json",
+   "sha1s": [
+    "32988f918ca09923466ae3bc5bbfe5f2a771c728",
+    "dacb6e40e7f572ddefd2dfa10e99c0da6835b062"
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": true,
+    "dex": true,
+    "bag": true,
+    "boxes": true,
+    "card": true
+   },
+   "names": {
+    "species": "speciesNames",
+    "items": "itemNames",
+    "moves": "moveData",
+    "mapsec": "mapSecData"
+   }
+  },
+  {
+   "id": "soulgold_v1_2b",
+   "title": "Soulgold V1 2B",
+   "system": "gba",
+   "gen": 3,
+   "config": "gen3/soulgold_v1_2b.json",
+   "sha1s": [
+    "5d6a036260fdbde96f85b5c1b92d0256d3aebafb"
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": true,
+    "dex": true,
+    "bag": true,
+    "boxes": true,
+    "card": true
+   },
+   "names": {
+    "species": "speciesNames",
+    "items": "itemNames",
+    "moves": "moveData",
+    "mapsec": "mapSecData"
+   }
+  },
+  {
+   "id": "soulgold_v1_2c",
+   "title": "Soulgold V1 2C",
+   "system": "gba",
+   "gen": 3,
+   "config": "gen3/soulgold_v1_2c.json",
+   "sha1s": [
+    "2be7c99aa473308debe1d03ff2015bab7d9addb5"
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": true,
+    "dex": true,
+    "bag": true,
+    "boxes": true,
+    "card": true
+   },
+   "names": {
+    "species": "speciesNames",
+    "items": "itemNames",
+    "moves": "moveData",
+    "mapsec": "mapSecData"
+   }
+  },
+  {
+   "id": "sword_shield",
+   "title": "Sword Shield",
+   "system": "gba",
+   "gen": 3,
+   "config": "gen3/sword_shield.json",
+   "sha1s": [
+    "4858cc3d7b335bb5eed553861d7a4a17bad9ce2c",
+    "932323d1fa3732d8673d1319fa86ed4df41087b9",
+    "afe4c8e0f9c7186860fcea5f25d8318f5d7929b9",
+    "daa2f89934d2c0447d5271dabeba86bfba04e1fd"
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": true,
+    "dex": true,
+    "bag": true,
+    "boxes": true,
+    "card": false
+   },
+   "names": {
+    "species": "speciesNamesSwordShield",
+    "items": "itemNamesSwordShield",
+    "moves": "moveDataSwordShield",
+    "mapsec": "mapSecDataSwordShield"
+   }
+  },
+  {
+   "id": "team_rocket",
+   "title": "Team Rocket",
+   "system": "gba",
+   "gen": 3,
+   "config": "gen3/team_rocket.json",
+   "sha1s": [
+    "40780347d0b4df6bf491eaf12603e5422caee677"
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": true,
+    "dex": false,
+    "bag": true,
+    "boxes": false,
+    "card": false
+   },
+   "names": {
+    "species": "speciesNames",
+    "items": "itemNames",
+    "moves": "moveData",
+    "mapsec": "mapSecData"
+   }
+  },
+  {
+   "id": "team_rocket_v3",
+   "title": "Team Rocket V3",
+   "system": "gba",
+   "gen": 3,
+   "config": "gen3/team_rocket_v3.json",
+   "sha1s": [
+    "0d8bdaeeca0856175037a75679c1a2b73ad2b68a"
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": true,
+    "dex": true,
+    "bag": true,
+    "boxes": false,
+    "card": false
+   },
+   "names": {
+    "species": "speciesNamesTeamRocketV3",
+    "items": "itemNamesTeamRocketV3",
+    "moves": "moveDataTeamRocketV3",
+    "mapsec": "mapSecDataTeamRocketV3"
+   }
+  },
+  {
+   "id": "team_rocket_v3_1",
+   "title": "Team Rocket V3 1",
+   "system": "gba",
+   "gen": 3,
+   "config": "gen3/team_rocket_v3_1.json",
+   "sha1s": [
+    "32d9e438ab791a0477fffe9f1cca750cab5a4a80"
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": true,
+    "dex": true,
+    "bag": true,
+    "boxes": false,
+    "card": false
+   },
+   "names": {
+    "species": "speciesNames",
+    "items": "itemNames",
+    "moves": "moveData",
+    "mapsec": "mapSecData"
+   }
+  },
+  {
+   "id": "tmt2",
+   "title": "Tmt2",
+   "system": "gba",
+   "gen": 3,
+   "config": "gen3/tmt2.json",
+   "sha1s": [
+    "3fa8e61ec1727cc51540c54677623f736a446e1b"
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": true,
+    "dex": true,
+    "bag": true,
+    "boxes": false,
+    "card": false
+   },
+   "names": {
+    "species": "speciesNamesTmt2",
+    "items": "itemNamesTmt2",
+    "moves": "moveDataTmt2",
+    "mapsec": "mapSecData"
+   }
+  },
+  {
+   "id": "ultra_violet",
+   "title": "Pokémon Ultra Violet",
+   "system": "gba",
+   "gen": 3,
+   "config": "gen3/ultra_violet.json",
+   "sha1s": [
+    "3b6c51d8fb6b513bdd01b7bda3ed8965bc985d58"
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": true,
+    "dex": true,
+    "bag": true,
+    "boxes": true,
+    "card": false
+   },
+   "names": {
+    "species": "speciesNamesUltraViolet",
+    "items": "itemNamesUltraViolet",
+    "moves": "moveData",
+    "mapsec": "mapSecData"
+   }
+  },
+  {
+   "id": "unbound",
+   "title": "Pokémon Unbound",
+   "system": "gba",
+   "gen": 3,
+   "config": "gen3/unbound.json",
+   "sha1s": [
+    "b4776b82a4c7915d0fadeaa27e013523f99dfd94"
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": false,
+    "dex": false,
+    "bag": true,
+    "boxes": false,
+    "card": false
+   },
+   "names": {
+    "species": "speciesNamesUnbound",
+    "items": "itemNamesUnbound",
+    "moves": "moveDataUnbound",
+    "mapsec": "mapSecDataUnbound"
+   }
+  },
+  {
+   "id": "unbound_fr",
+   "title": "Pokémon Unbound (FR)",
+   "system": "gba",
+   "gen": 3,
+   "config": "gen3/unbound_fr.json",
+   "sha1s": [
+    "0ce2a880aa097f1dce4e1db8ee513d0e82d15859"
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": true,
+    "dex": true,
+    "bag": true,
+    "boxes": true,
+    "card": true
+   },
+   "names": {
+    "species": "speciesNames",
+    "items": "itemNames",
+    "moves": "moveData",
+    "mapsec": "mapSecData"
+   }
+  },
+  {
+   "id": "unbound_it",
+   "title": "Pokémon Unbound (IT)",
+   "system": "gba",
+   "gen": 3,
+   "config": "gen3/unbound_it.json",
+   "sha1s": [
+    "8114e0f81eb3581f699c74a5891c7b75a130269d"
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": true,
+    "dex": true,
+    "bag": true,
+    "boxes": true,
+    "card": true
+   },
+   "names": {
+    "species": "speciesNames",
+    "items": "itemNames",
+    "moves": "moveData",
+    "mapsec": "mapSecData"
+   }
+  },
+  {
+   "id": "wishes",
+   "title": "Wishes",
+   "system": "gba",
+   "gen": 3,
+   "config": "gen3/wishes.json",
+   "sha1s": [
+    "60182b934d2e8eb3eef226a9bbc25e5df6becd4f"
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": true,
+    "dex": true,
+    "bag": true,
+    "boxes": false,
+    "card": false
+   },
+   "names": {
+    "species": "speciesNamesWishes",
+    "items": "itemNamesWishes",
+    "moves": "moveDataWishes",
+    "mapsec": "mapSecDataWishes"
+   }
+  },
+  {
+   "id": "emerald_de",
+   "title": "Pokémon Emerald (DE)",
+   "system": "gba",
+   "gen": 3,
+   "config": "gen3/emerald_de.json",
+   "sha1s": [],
+   "codes": [
+    {
+     "code": "BPED",
+     "rev": 0
+    }
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": true,
+    "dex": true,
+    "bag": true,
+    "boxes": true,
+    "card": true
+   },
+   "names": {
+    "species": "speciesNames",
+    "items": "itemNames",
+    "moves": "moveData",
+    "mapsec": "mapSecData"
+   }
+  },
+  {
+   "id": "emerald_es",
+   "title": "Pokémon Emerald (ES)",
+   "system": "gba",
+   "gen": 3,
+   "config": "gen3/emerald_es.json",
+   "sha1s": [],
+   "codes": [
+    {
+     "code": "BPES",
+     "rev": 0
+    }
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": true,
+    "dex": true,
+    "bag": true,
+    "boxes": true,
+    "card": true
+   },
+   "names": {
+    "species": "speciesNames",
+    "items": "itemNames",
+    "moves": "moveData",
+    "mapsec": "mapSecData"
+   }
+  },
+  {
+   "id": "emerald_fr",
+   "title": "Pokémon Emerald (FR)",
+   "system": "gba",
+   "gen": 3,
+   "config": "gen3/emerald_fr.json",
+   "sha1s": [],
+   "codes": [
+    {
+     "code": "BPEF",
+     "rev": 0
+    }
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": true,
+    "dex": true,
+    "bag": true,
+    "boxes": true,
+    "card": true
+   },
+   "names": {
+    "species": "speciesNames",
+    "items": "itemNames",
+    "moves": "moveData",
+    "mapsec": "mapSecData"
+   }
+  },
+  {
+   "id": "emerald_it",
+   "title": "Pokémon Emerald (IT)",
+   "system": "gba",
+   "gen": 3,
+   "config": "gen3/emerald_it.json",
+   "sha1s": [],
+   "codes": [
+    {
+     "code": "BPEI",
+     "rev": 0
+    }
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": true,
+    "dex": true,
+    "bag": true,
+    "boxes": true,
+    "card": true
+   },
+   "names": {
+    "species": "speciesNames",
+    "items": "itemNames",
+    "moves": "moveData",
+    "mapsec": "mapSecData"
+   }
+  },
+  {
+   "id": "emerald_ja",
+   "title": "Pokémon Emerald (JP)",
+   "system": "gba",
+   "gen": 3,
+   "config": "gen3/emerald_ja.json",
+   "sha1s": [],
+   "codes": [
+    {
+     "code": "BPEJ",
+     "rev": 0
+    }
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": true,
+    "dex": true,
+    "bag": true,
+    "boxes": true,
+    "card": false
+   },
+   "names": {
+    "species": "speciesNames",
+    "items": "itemNames",
+    "moves": "moveData",
+    "mapsec": "mapSecData"
+   }
+  },
+  {
+   "id": "leafgreen_rev0",
+   "title": "Pokémon LeafGreen (Rev 0)",
+   "system": "gba",
+   "gen": 3,
+   "config": "gen3/leafgreen_rev0.json",
+   "sha1s": [],
+   "codes": [
+    {
+     "code": "BPGE",
+     "rev": 0
+    }
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": true,
+    "dex": true,
+    "bag": true,
+    "boxes": true,
+    "card": true
+   },
+   "names": {
+    "species": "speciesNames",
+    "items": "itemNames",
+    "moves": "moveData",
+    "mapsec": "mapSecData"
+   },
+   "retailVariant": "leafgreen_rev0_retail"
+  },
+  {
+   "id": "leafgreen_rev1",
+   "title": "Pokémon LeafGreen (Rev 1)",
+   "system": "gba",
+   "gen": 3,
+   "config": "gen3/leafgreen_rev1.json",
+   "sha1s": [],
+   "codes": [
+    {
+     "code": "BPGE",
+     "rev": 1
+    }
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": true,
+    "dex": true,
+    "bag": true,
+    "boxes": true,
+    "card": true
+   },
+   "names": {
+    "species": "speciesNames",
+    "items": "itemNames",
+    "moves": "moveData",
+    "mapsec": "mapSecData"
+   },
+   "retailVariant": "leafgreen_rev1_retail"
+  },
+  {
+   "id": "port_axpd0",
+   "title": "Port Axpd0",
+   "system": "gba",
+   "gen": 3,
+   "config": "gen3/port_axpd0.json",
+   "sha1s": [],
+   "codes": [
+    {
+     "code": "AXPD",
+     "rev": 0
+    }
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": true,
+    "dex": true,
+    "bag": true,
+    "boxes": true,
+    "card": false
+   },
+   "names": {
+    "species": "speciesNames",
+    "items": "itemNames",
+    "moves": "moveData",
+    "mapsec": "mapSecData"
+   }
+  },
+  {
+   "id": "port_axpd1",
+   "title": "Port Axpd1",
+   "system": "gba",
+   "gen": 3,
+   "config": "gen3/port_axpd1.json",
+   "sha1s": [],
+   "codes": [
+    {
+     "code": "AXPD",
+     "rev": 1
+    }
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": true,
+    "dex": true,
+    "bag": true,
+    "boxes": true,
+    "card": false
+   },
+   "names": {
+    "species": "speciesNames",
+    "items": "itemNames",
+    "moves": "moveData",
+    "mapsec": "mapSecData"
+   }
+  },
+  {
+   "id": "port_axpe0",
+   "title": "Port Axpe0",
+   "system": "gba",
+   "gen": 3,
+   "config": "gen3/port_axpe0.json",
+   "sha1s": [],
+   "codes": [
+    {
+     "code": "AXPE",
+     "rev": 0
+    }
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": true,
+    "dex": true,
+    "bag": true,
+    "boxes": true,
+    "card": false
+   },
+   "names": {
+    "species": "speciesNames",
+    "items": "itemNames",
+    "moves": "moveData",
+    "mapsec": "mapSecData"
+   }
+  },
+  {
+   "id": "port_axpf0",
+   "title": "Port Axpf0",
+   "system": "gba",
+   "gen": 3,
+   "config": "gen3/port_axpf0.json",
+   "sha1s": [],
+   "codes": [
+    {
+     "code": "AXPF",
+     "rev": 0
+    }
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": true,
+    "dex": true,
+    "bag": true,
+    "boxes": true,
+    "card": false
+   },
+   "names": {
+    "species": "speciesNames",
+    "items": "itemNames",
+    "moves": "moveData",
+    "mapsec": "mapSecData"
+   }
+  },
+  {
+   "id": "port_axpf1",
+   "title": "Port Axpf1",
+   "system": "gba",
+   "gen": 3,
+   "config": "gen3/port_axpf1.json",
+   "sha1s": [],
+   "codes": [
+    {
+     "code": "AXPF",
+     "rev": 1
+    }
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": true,
+    "dex": true,
+    "bag": true,
+    "boxes": true,
+    "card": false
+   },
+   "names": {
+    "species": "speciesNames",
+    "items": "itemNames",
+    "moves": "moveData",
+    "mapsec": "mapSecData"
+   }
+  },
+  {
+   "id": "port_axpi0",
+   "title": "Port Axpi0",
+   "system": "gba",
+   "gen": 3,
+   "config": "gen3/port_axpi0.json",
+   "sha1s": [],
+   "codes": [
+    {
+     "code": "AXPI",
+     "rev": 0
+    }
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": true,
+    "dex": true,
+    "bag": true,
+    "boxes": true,
+    "card": false
+   },
+   "names": {
+    "species": "speciesNames",
+    "items": "itemNames",
+    "moves": "moveData",
+    "mapsec": "mapSecData"
+   }
+  },
+  {
+   "id": "port_axpi1",
+   "title": "Port Axpi1",
+   "system": "gba",
+   "gen": 3,
+   "config": "gen3/port_axpi1.json",
+   "sha1s": [],
+   "codes": [
+    {
+     "code": "AXPI",
+     "rev": 1
+    }
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": true,
+    "dex": true,
+    "bag": true,
+    "boxes": true,
+    "card": false
+   },
+   "names": {
+    "species": "speciesNames",
+    "items": "itemNames",
+    "moves": "moveData",
+    "mapsec": "mapSecData"
+   }
+  },
+  {
+   "id": "port_axpj0",
+   "title": "Port Axpj0",
+   "system": "gba",
+   "gen": 3,
+   "config": "gen3/port_axpj0.json",
+   "sha1s": [],
+   "codes": [
+    {
+     "code": "AXPJ",
+     "rev": 0
+    }
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": true,
+    "dex": true,
+    "bag": true,
+    "boxes": true,
+    "card": false
+   },
+   "names": {
+    "species": "speciesNames",
+    "items": "itemNames",
+    "moves": "moveData",
+    "mapsec": "mapSecData"
+   }
+  },
+  {
+   "id": "port_axpj1",
+   "title": "Port Axpj1",
+   "system": "gba",
+   "gen": 3,
+   "config": "gen3/port_axpj1.json",
+   "sha1s": [],
+   "codes": [
+    {
+     "code": "AXPJ",
+     "rev": 1
+    }
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": true,
+    "dex": true,
+    "bag": true,
+    "boxes": true,
+    "card": false
+   },
+   "names": {
+    "species": "speciesNames",
+    "items": "itemNames",
+    "moves": "moveData",
+    "mapsec": "mapSecData"
+   }
+  },
+  {
+   "id": "port_axps0",
+   "title": "Port Axps0",
+   "system": "gba",
+   "gen": 3,
+   "config": "gen3/port_axps0.json",
+   "sha1s": [],
+   "codes": [
+    {
+     "code": "AXPS",
+     "rev": 0
+    }
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": true,
+    "dex": true,
+    "bag": true,
+    "boxes": true,
+    "card": false
+   },
+   "names": {
+    "species": "speciesNames",
+    "items": "itemNames",
+    "moves": "moveData",
+    "mapsec": "mapSecData"
+   }
+  },
+  {
+   "id": "port_axps1",
+   "title": "Port Axps1",
+   "system": "gba",
+   "gen": 3,
+   "config": "gen3/port_axps1.json",
+   "sha1s": [],
+   "codes": [
+    {
+     "code": "AXPS",
+     "rev": 1
+    }
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": true,
+    "dex": true,
+    "bag": true,
+    "boxes": true,
+    "card": false
+   },
+   "names": {
+    "species": "speciesNames",
+    "items": "itemNames",
+    "moves": "moveData",
+    "mapsec": "mapSecData"
+   }
+  },
+  {
+   "id": "port_axvd0",
+   "title": "Port Axvd0",
+   "system": "gba",
+   "gen": 3,
+   "config": "gen3/port_axvd0.json",
+   "sha1s": [],
+   "codes": [
+    {
+     "code": "AXVD",
+     "rev": 0
+    }
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": true,
+    "dex": true,
+    "bag": true,
+    "boxes": true,
+    "card": false
+   },
+   "names": {
+    "species": "speciesNames",
+    "items": "itemNames",
+    "moves": "moveData",
+    "mapsec": "mapSecData"
+   }
+  },
+  {
+   "id": "port_axvd1",
+   "title": "Port Axvd1",
+   "system": "gba",
+   "gen": 3,
+   "config": "gen3/port_axvd1.json",
+   "sha1s": [],
+   "codes": [
+    {
+     "code": "AXVD",
+     "rev": 1
+    }
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": true,
+    "dex": true,
+    "bag": true,
+    "boxes": true,
+    "card": false
+   },
+   "names": {
+    "species": "speciesNames",
+    "items": "itemNames",
+    "moves": "moveData",
+    "mapsec": "mapSecData"
+   }
+  },
+  {
+   "id": "port_axve0",
+   "title": "Port Axve0",
+   "system": "gba",
+   "gen": 3,
+   "config": "gen3/port_axve0.json",
+   "sha1s": [],
+   "codes": [
+    {
+     "code": "AXVE",
+     "rev": 0
+    }
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": true,
+    "dex": true,
+    "bag": true,
+    "boxes": true,
+    "card": false
+   },
+   "names": {
+    "species": "speciesNames",
+    "items": "itemNames",
+    "moves": "moveData",
+    "mapsec": "mapSecData"
+   }
+  },
+  {
+   "id": "port_axvf0",
+   "title": "Port Axvf0",
+   "system": "gba",
+   "gen": 3,
+   "config": "gen3/port_axvf0.json",
+   "sha1s": [],
+   "codes": [
+    {
+     "code": "AXVF",
+     "rev": 0
+    }
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": true,
+    "dex": true,
+    "bag": true,
+    "boxes": true,
+    "card": false
+   },
+   "names": {
+    "species": "speciesNames",
+    "items": "itemNames",
+    "moves": "moveData",
+    "mapsec": "mapSecData"
+   }
+  },
+  {
+   "id": "port_axvf1",
+   "title": "Port Axvf1",
+   "system": "gba",
+   "gen": 3,
+   "config": "gen3/port_axvf1.json",
+   "sha1s": [],
+   "codes": [
+    {
+     "code": "AXVF",
+     "rev": 1
+    }
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": true,
+    "dex": true,
+    "bag": true,
+    "boxes": true,
+    "card": false
+   },
+   "names": {
+    "species": "speciesNames",
+    "items": "itemNames",
+    "moves": "moveData",
+    "mapsec": "mapSecData"
+   }
+  },
+  {
+   "id": "port_axvi0",
+   "title": "Port Axvi0",
+   "system": "gba",
+   "gen": 3,
+   "config": "gen3/port_axvi0.json",
+   "sha1s": [],
+   "codes": [
+    {
+     "code": "AXVI",
+     "rev": 0
+    }
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": true,
+    "dex": true,
+    "bag": true,
+    "boxes": true,
+    "card": false
+   },
+   "names": {
+    "species": "speciesNames",
+    "items": "itemNames",
+    "moves": "moveData",
+    "mapsec": "mapSecData"
+   }
+  },
+  {
+   "id": "port_axvi1",
+   "title": "Port Axvi1",
+   "system": "gba",
+   "gen": 3,
+   "config": "gen3/port_axvi1.json",
+   "sha1s": [],
+   "codes": [
+    {
+     "code": "AXVI",
+     "rev": 1
+    }
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": true,
+    "dex": true,
+    "bag": true,
+    "boxes": true,
+    "card": false
+   },
+   "names": {
+    "species": "speciesNames",
+    "items": "itemNames",
+    "moves": "moveData",
+    "mapsec": "mapSecData"
+   }
+  },
+  {
+   "id": "port_axvj0",
+   "title": "Port Axvj0",
+   "system": "gba",
+   "gen": 3,
+   "config": "gen3/port_axvj0.json",
+   "sha1s": [],
+   "codes": [
+    {
+     "code": "AXVJ",
+     "rev": 0
+    }
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": true,
+    "dex": true,
+    "bag": true,
+    "boxes": true,
+    "card": false
+   },
+   "names": {
+    "species": "speciesNames",
+    "items": "itemNames",
+    "moves": "moveData",
+    "mapsec": "mapSecData"
+   }
+  },
+  {
+   "id": "port_axvj1",
+   "title": "Port Axvj1",
+   "system": "gba",
+   "gen": 3,
+   "config": "gen3/port_axvj1.json",
+   "sha1s": [],
+   "codes": [
+    {
+     "code": "AXVJ",
+     "rev": 1
+    }
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": true,
+    "dex": true,
+    "bag": true,
+    "boxes": true,
+    "card": false
+   },
+   "names": {
+    "species": "speciesNames",
+    "items": "itemNames",
+    "moves": "moveData",
+    "mapsec": "mapSecData"
+   }
+  },
+  {
+   "id": "port_axvs0",
+   "title": "Port Axvs0",
+   "system": "gba",
+   "gen": 3,
+   "config": "gen3/port_axvs0.json",
+   "sha1s": [],
+   "codes": [
+    {
+     "code": "AXVS",
+     "rev": 0
+    }
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": true,
+    "dex": true,
+    "bag": true,
+    "boxes": true,
+    "card": false
+   },
+   "names": {
+    "species": "speciesNames",
+    "items": "itemNames",
+    "moves": "moveData",
+    "mapsec": "mapSecData"
+   }
+  },
+  {
+   "id": "port_axvs1",
+   "title": "Port Axvs1",
+   "system": "gba",
+   "gen": 3,
+   "config": "gen3/port_axvs1.json",
+   "sha1s": [],
+   "codes": [
+    {
+     "code": "AXVS",
+     "rev": 1
+    }
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": true,
+    "dex": true,
+    "bag": true,
+    "boxes": true,
+    "card": false
+   },
+   "names": {
+    "species": "speciesNames",
+    "items": "itemNames",
+    "moves": "moveData",
+    "mapsec": "mapSecData"
+   }
+  },
+  {
+   "id": "port_bpgd0",
+   "title": "Port Bpgd0",
+   "system": "gba",
+   "gen": 3,
+   "config": "gen3/port_bpgd0.json",
+   "sha1s": [],
+   "codes": [
+    {
+     "code": "BPGD",
+     "rev": 0
+    }
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": true,
+    "dex": true,
+    "bag": true,
+    "boxes": true,
+    "card": true
+   },
+   "names": {
+    "species": "speciesNames",
+    "items": "itemNames",
+    "moves": "moveData",
+    "mapsec": "mapSecData"
+   }
+  },
+  {
+   "id": "port_bpgf0",
+   "title": "Port Bpgf0",
+   "system": "gba",
+   "gen": 3,
+   "config": "gen3/port_bpgf0.json",
+   "sha1s": [],
+   "codes": [
+    {
+     "code": "BPGF",
+     "rev": 0
+    }
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": true,
+    "dex": true,
+    "bag": true,
+    "boxes": true,
+    "card": true
+   },
+   "names": {
+    "species": "speciesNames",
+    "items": "itemNames",
+    "moves": "moveData",
+    "mapsec": "mapSecData"
+   }
+  },
+  {
+   "id": "port_bpgi0",
+   "title": "Port Bpgi0",
+   "system": "gba",
+   "gen": 3,
+   "config": "gen3/port_bpgi0.json",
+   "sha1s": [],
+   "codes": [
+    {
+     "code": "BPGI",
+     "rev": 0
+    }
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": true,
+    "dex": true,
+    "bag": true,
+    "boxes": true,
+    "card": true
+   },
+   "names": {
+    "species": "speciesNames",
+    "items": "itemNames",
+    "moves": "moveData",
+    "mapsec": "mapSecData"
+   }
+  },
+  {
+   "id": "port_bpgj0",
+   "title": "Port Bpgj0",
+   "system": "gba",
+   "gen": 3,
+   "config": "gen3/port_bpgj0.json",
+   "sha1s": [],
+   "codes": [
+    {
+     "code": "BPGJ",
+     "rev": 0
+    }
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": true,
+    "dex": true,
+    "bag": true,
+    "boxes": true,
+    "card": false
+   },
+   "names": {
+    "species": "speciesNames",
+    "items": "itemNames",
+    "moves": "moveData",
+    "mapsec": "mapSecData"
+   }
+  },
+  {
+   "id": "port_bpgj1",
+   "title": "Port Bpgj1",
+   "system": "gba",
+   "gen": 3,
+   "config": "gen3/port_bpgj1.json",
+   "sha1s": [],
+   "codes": [
+    {
+     "code": "BPGJ",
+     "rev": 1
+    }
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": true,
+    "dex": true,
+    "bag": true,
+    "boxes": true,
+    "card": false
+   },
+   "names": {
+    "species": "speciesNames",
+    "items": "itemNames",
+    "moves": "moveData",
+    "mapsec": "mapSecData"
+   }
+  },
+  {
+   "id": "port_bpgs0",
+   "title": "Port Bpgs0",
+   "system": "gba",
+   "gen": 3,
+   "config": "gen3/port_bpgs0.json",
+   "sha1s": [],
+   "codes": [
+    {
+     "code": "BPGS",
+     "rev": 0
+    }
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": true,
+    "dex": true,
+    "bag": true,
+    "boxes": true,
+    "card": true
+   },
+   "names": {
+    "species": "speciesNames",
+    "items": "itemNames",
+    "moves": "moveData",
+    "mapsec": "mapSecData"
+   }
+  },
+  {
+   "id": "port_bprd0",
+   "title": "Port Bprd0",
+   "system": "gba",
+   "gen": 3,
+   "config": "gen3/port_bprd0.json",
+   "sha1s": [],
+   "codes": [
+    {
+     "code": "BPRD",
+     "rev": 0
+    }
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": true,
+    "dex": true,
+    "bag": true,
+    "boxes": true,
+    "card": true
+   },
+   "names": {
+    "species": "speciesNames",
+    "items": "itemNames",
+    "moves": "moveData",
+    "mapsec": "mapSecData"
+   }
+  },
+  {
+   "id": "port_bprf0",
+   "title": "Port Bprf0",
+   "system": "gba",
+   "gen": 3,
+   "config": "gen3/port_bprf0.json",
+   "sha1s": [],
+   "codes": [
+    {
+     "code": "BPRF",
+     "rev": 0
+    }
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": true,
+    "dex": true,
+    "bag": true,
+    "boxes": true,
+    "card": true
+   },
+   "names": {
+    "species": "speciesNames",
+    "items": "itemNames",
+    "moves": "moveData",
+    "mapsec": "mapSecData"
+   }
+  },
+  {
+   "id": "port_bpri0",
+   "title": "Port Bpri0",
+   "system": "gba",
+   "gen": 3,
+   "config": "gen3/port_bpri0.json",
+   "sha1s": [],
+   "codes": [
+    {
+     "code": "BPRI",
+     "rev": 0
+    }
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": true,
+    "dex": true,
+    "bag": true,
+    "boxes": true,
+    "card": true
+   },
+   "names": {
+    "species": "speciesNames",
+    "items": "itemNames",
+    "moves": "moveData",
+    "mapsec": "mapSecData"
+   }
+  },
+  {
+   "id": "port_bprj0",
+   "title": "Port Bprj0",
+   "system": "gba",
+   "gen": 3,
+   "config": "gen3/port_bprj0.json",
+   "sha1s": [],
+   "codes": [
+    {
+     "code": "BPRJ",
+     "rev": 0
+    }
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": true,
+    "dex": true,
+    "bag": true,
+    "boxes": true,
+    "card": false
+   },
+   "names": {
+    "species": "speciesNames",
+    "items": "itemNames",
+    "moves": "moveData",
+    "mapsec": "mapSecData"
+   }
+  },
+  {
+   "id": "port_bprj1",
+   "title": "Port Bprj1",
+   "system": "gba",
+   "gen": 3,
+   "config": "gen3/port_bprj1.json",
+   "sha1s": [],
+   "codes": [
+    {
+     "code": "BPRJ",
+     "rev": 1
+    }
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": true,
+    "dex": true,
+    "bag": true,
+    "boxes": true,
+    "card": false
+   },
+   "names": {
+    "species": "speciesNames",
+    "items": "itemNames",
+    "moves": "moveData",
+    "mapsec": "mapSecData"
+   }
+  },
+  {
+   "id": "port_bprs0",
+   "title": "Port Bprs0",
+   "system": "gba",
+   "gen": 3,
+   "config": "gen3/port_bprs0.json",
+   "sha1s": [],
+   "codes": [
+    {
+     "code": "BPRS",
+     "rev": 0
+    }
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": true,
+    "dex": true,
+    "bag": true,
+    "boxes": true,
+    "card": true
+   },
+   "names": {
+    "species": "speciesNames",
+    "items": "itemNames",
+    "moves": "moveData",
+    "mapsec": "mapSecData"
+   }
+  },
+  {
+   "id": "ruby",
+   "title": "Pokémon Ruby",
+   "system": "gba",
+   "gen": 3,
+   "config": "gen3/ruby.json",
+   "sha1s": [],
+   "codes": [
+    {
+     "code": "AXVE",
+     "rev": 1
+    },
+    {
+     "code": "AXVE",
+     "rev": 2
+    }
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": false,
+    "dex": false,
+    "bag": true,
+    "boxes": false,
+    "card": false
+   },
+   "names": {
+    "species": "speciesNames",
+    "items": "itemNames",
+    "moves": "moveData",
+    "mapsec": "mapSecData"
+   }
+  },
+  {
+   "id": "sapphire",
+   "title": "Pokémon Sapphire",
+   "system": "gba",
+   "gen": 3,
+   "config": "gen3/sapphire.json",
+   "sha1s": [],
+   "codes": [
+    {
+     "code": "AXPE",
+     "rev": 1
+    },
+    {
+     "code": "AXPE",
+     "rev": 2
+    }
+   ],
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": false,
+    "dex": false,
+    "bag": true,
+    "boxes": false,
+    "card": false
+   },
+   "names": {
+    "species": "speciesNames",
+    "items": "itemNames",
+    "moves": "moveData",
+    "mapsec": "mapSecData"
+   }
+  },
+  {
+   "id": "retail_en",
+   "title": "Pokémon FireRed / Emerald (EN retail)",
+   "system": "gba",
+   "gen": 3,
+   "config": "gen3/firered_rev0_retail.json",
+   "sha1s": [
+    "41cb23d8dccc8ebd7c649cd8fbb58eeace6e2fdc",
+    "dd5945db9b930750cb39d00c84da8571feebf417",
+    "f3ae088181bf583e55daf962a92bb46f4f1d07b7"
+   ],
+   "retailEn": true,
+   "screens": {
+    "party": true,
+    "battle": true,
+    "map": true,
+    "guide": true,
+    "dex": true,
+    "bag": true,
+    "boxes": true,
+    "card": true
+   },
+   "names": {
+    "species": "speciesNames",
+    "items": "itemNames",
+    "moves": "moveData",
+    "mapsec": "mapSecData"
+   }
+  }
+ ]
+}

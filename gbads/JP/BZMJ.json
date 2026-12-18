@@ -1,0 +1,13 @@
+{
+ "code": "BZMJ",
+ "format": 2,
+ "memShift": 0,
+ "patch": {
+  "listName": "Zelda no Densetsu - Fushigi no Boushi (Japan)",
+  "logo.layers": 18,
+  "logo.maxY": 122
+ },
+ "patchNoShift": [],
+ "title": "The Legend of Zelda: The Minish Cap",
+ "variantOf": "../US/the-legend-of-zelda-the-minish-cap.json"
+}

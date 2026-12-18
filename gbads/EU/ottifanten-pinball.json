@@ -1,0 +1,64 @@
+{
+ "codes": [
+  "BOFD"
+ ],
+ "format": 2,
+ "logo": {
+  "layer": 1,
+  "mask": "logoMaskBOFD",
+  "rev": 1,
+  "steps": [
+   {
+    "frames": 720,
+    "keys": []
+   }
+  ]
+ },
+ "logoOnly": true,
+ "tall": {
+  "hudBg": 0,
+  "hudRow": 160,
+  "live": {
+   "carry": {
+    "aimAhead": true,
+    "banners": true,
+    "cam": 8,
+    "camOff": 80,
+    "camPtr": 50362124,
+    "camShift": 8,
+    "hudUpFrom": 150,
+    "hudUpTiles": [
+     132,
+     159
+    ],
+    "hudUpTo": 2,
+    "patch": [
+     {
+      "addr": 134254252,
+      "v": 57363
+     }
+    ],
+    "wholeScreens": true
+   },
+   "oam": 117440512,
+   "view": 0,
+   "viewBg": 1
+  },
+  "on": [
+   {
+    "addr": "0x4000000",
+    "mask": "0xFFFF",
+    "size": 2,
+    "value": "0x1E00"
+   },
+   {
+    "addr": "0x400000A",
+    "mask": "0xFFFF",
+    "size": 2,
+    "value": "0x1D83"
+   }
+  ],
+  "rows": 425
+ },
+ "title": "Ottifanten Pinball"
+}

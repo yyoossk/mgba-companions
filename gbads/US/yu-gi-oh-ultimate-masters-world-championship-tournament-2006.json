@@ -1,0 +1,55 @@
+{
+ "codes": [
+  "BY6E"
+ ],
+ "compose": {
+  "@fn": "um6_compose"
+ },
+ "crop": {
+  "h": 160,
+  "w": 240,
+  "x": 0,
+  "y": 0
+ },
+ "format": 2,
+ "live": [
+  {
+   "addr": "0xF0000050",
+   "mask": "0xFF",
+   "size": 4,
+   "value": "0x1"
+  }
+ ],
+ "logo": {
+  "layers": 1,
+  "maxY": 120,
+  "wait": 700
+ },
+ "menu": [
+  {
+   "addr": "0xF0000051",
+   "mask": "0xFF",
+   "size": 4,
+   "value": "0x1"
+  }
+ ],
+ "room": [
+  {
+   "addr": "0xF0000052",
+   "mask": "0x0",
+   "size": 4,
+   "value": "0x0"
+  }
+ ],
+ "title": "Yu-Gi-Oh! Ultimate Masters: World Championship Tournament 2006",
+ "variants": [
+  {
+   "code": "BY6P",
+   "memShift": 0,
+   "patchFn": "um6_eur"
+  }
+ ],
+ "virt": {
+  "@fn": "um6_virt"
+ }
+}

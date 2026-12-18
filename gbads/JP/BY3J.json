@@ -1,0 +1,13 @@
+{
+ "code": "BY3J",
+ "format": 2,
+ "memShift": 0,
+ "patch": {
+  "logo.layers": 20,
+  "logo.maxY": 114,
+  "logo.objMaxY": 114
+ },
+ "patchNoShift": [],
+ "title": "Yu-Gi-Oh! World Championship Tournament 2004",
+ "variantOf": "../US/yu-gi-oh-world-championship-tournament-2004.json"
+}

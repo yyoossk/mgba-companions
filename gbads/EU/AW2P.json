@@ -1,0 +1,22 @@
+{
+ "code": "AW2P",
+ "format": 2,
+ "memShift": 0,
+ "patch": {
+  "logo.steps": [
+   {
+    "frames": 4,
+    "keys": [
+     "A"
+    ]
+   },
+   {
+    "frames": 60,
+    "keys": []
+   }
+  ]
+ },
+ "patchNoShift": [],
+ "title": "Advance Wars 2: Black Hole Rising",
+ "variantOf": "../US/advance-wars-2-black-hole-rising.json"
+}

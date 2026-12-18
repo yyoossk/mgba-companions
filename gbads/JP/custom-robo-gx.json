@@ -1,0 +1,60 @@
+{
+ "codes": [
+  "ARJJ"
+ ],
+ "compose": {
+  "@fn": "crgx_compose"
+ },
+ "crop": {
+  "h": 160,
+  "w": 240,
+  "x": 0,
+  "y": 0
+ },
+ "format": 2,
+ "live": [
+  {
+   "addr": "0xF00000C1",
+   "mask": "0xFF",
+   "size": 4,
+   "value": "0x1"
+  }
+ ],
+ "liveView": {
+  "@fn": "crgx_live_view"
+ },
+ "logo": {
+  "layer": 0,
+  "maxY": 118,
+  "wait": 1100
+ },
+ "logoIf": [
+  {
+   "addr": "0xF00000C0",
+   "mask": "0xFF",
+   "size": 4,
+   "value": "0x0"
+  }
+ ],
+ "logoIfLast": true,
+ "menu": [
+  {
+   "addr": "0xF00000C2",
+   "mask": "0xFF",
+   "size": 4,
+   "value": "0x1"
+  }
+ ],
+ "room": [
+  {
+   "addr": "0x2000068",
+   "mask": "0x0",
+   "size": 4,
+   "value": "0x0"
+  }
+ ],
+ "title": "Custom Robo GX",
+ "virt": {
+  "@fn": "crgx_virt"
+ }
+}

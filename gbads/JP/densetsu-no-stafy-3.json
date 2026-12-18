@@ -1,0 +1,109 @@
+{
+ "codes": [
+  "B3DJ"
+ ],
+ "format": 2,
+ "hud": {
+  "logoBelow": true,
+  "moves": [
+   {
+    "how": "L",
+    "vhow": "T",
+    "x": 8,
+    "x0": 56,
+    "x1": 83,
+    "y": 4,
+    "y0": 136,
+    "y1": 159
+   },
+   {
+    "how": "C",
+    "vhow": "T",
+    "x": 120,
+    "x0": 84,
+    "x1": 167,
+    "y": 4,
+    "y0": 136,
+    "y1": 159
+   },
+   {
+    "how": "R",
+    "vhow": "T",
+    "x": 231,
+    "x0": 168,
+    "x1": 239,
+    "y": 5,
+    "y0": 136,
+    "y1": 159
+   }
+  ],
+  "objs": [
+   {
+    "palMask": 3,
+    "prio": 0,
+    "tileMax": 1023,
+    "tileMin": 0,
+    "x0": 0,
+    "x1": 239,
+    "y0": 136,
+    "y1": 159
+   }
+  ],
+  "on": [
+   {
+    "addr": "0x4000000",
+    "mask": "0x8000",
+    "size": 2,
+    "value": "0x8000"
+   },
+   {
+    "addr": "0x4000008",
+    "mask": "0xFF00",
+    "size": 2,
+    "value": "0xF00"
+   }
+  ],
+  "onLost": 1073741824,
+  "onWith": [
+   0,
+   136,
+   239,
+   159,
+   0,
+   1023,
+   0,
+   2
+  ]
+ },
+ "logo": {
+  "layer": 0,
+  "maxY": 96,
+  "steps": [
+   {
+    "frames": 1300,
+    "keys": []
+   },
+   {
+    "frames": 4,
+    "keys": [
+     "START"
+    ]
+   },
+   {
+    "frames": 200,
+    "keys": []
+   }
+  ]
+ },
+ "logoIf": [
+  {
+   "addr": "0x4000008",
+   "mask": "0xFFFC",
+   "size": 2,
+   "value": "0x1E00"
+  }
+ ],
+ "logoIfLast": true,
+ "logoOnly": true,
+ "title": "Densetsu no Stafy 3"
+}

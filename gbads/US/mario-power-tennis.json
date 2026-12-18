@@ -1,0 +1,175 @@
+{
+ "codes": [
+  "BTME"
+ ],
+ "format": 2,
+ "logo": {
+  "mask": "logoMaskMPTE",
+  "steps": [
+   {
+    "frames": 300,
+    "keys": []
+   },
+   {
+    "frames": 5,
+    "keys": [
+     "A"
+    ]
+   },
+   {
+    "frames": 30,
+    "keys": []
+   },
+   {
+    "frames": 5,
+    "keys": [
+     "LEFT"
+    ]
+   },
+   {
+    "frames": 10,
+    "keys": []
+   },
+   {
+    "frames": 5,
+    "keys": [
+     "A"
+    ]
+   },
+   {
+    "frames": 60,
+    "keys": []
+   },
+   {
+    "frames": 3,
+    "keys": [
+     "A"
+    ]
+   },
+   {
+    "frames": 60,
+    "keys": []
+   },
+   {
+    "frames": 3,
+    "keys": [
+     "A"
+    ]
+   },
+   {
+    "frames": 60,
+    "keys": []
+   },
+   {
+    "frames": 3,
+    "keys": [
+     "A"
+    ]
+   },
+   {
+    "frames": 60,
+    "keys": []
+   },
+   {
+    "frames": 3,
+    "keys": [
+     "A"
+    ]
+   },
+   {
+    "frames": 60,
+    "keys": []
+   },
+   {
+    "frames": 3,
+    "keys": [
+     "A"
+    ]
+   },
+   {
+    "frames": 60,
+    "keys": []
+   },
+   {
+    "frames": 3,
+    "keys": [
+     "A"
+    ]
+   },
+   {
+    "frames": 120,
+    "keys": []
+   }
+  ]
+ },
+ "logoOnly": true,
+ "tall": {
+  "band": {
+   "@fn": "mpt_band"
+  },
+  "hudRow": 160,
+  "live": {
+   "fixed": {
+    "band": 280,
+    "cam": 50346720,
+    "camK": 304,
+    "edgeHi": 511,
+    "edgeLo": 480,
+    "top": 232,
+    "win0v": 50344410,
+    "wrapRows": 48
+   },
+   "idle": [
+    {
+     "addr": "0x3003AD8",
+     "alt": "0x1",
+     "hasAlt": true,
+     "mask": "0xFF",
+     "range": true,
+     "size": 1,
+     "value": "0x0"
+    },
+    {
+     "addr": "0x2001838",
+     "mask": "0xFFFFFFFF",
+     "size": 4,
+     "value": "0x0"
+    }
+   ],
+   "nop": [
+    136142096
+   ],
+   "oam": 50345200,
+   "view": 50336274,
+   "viewBg": 0
+  },
+  "on": [
+   {
+    "addr": "0x3000098",
+    "mask": "0xFFFFFFFF",
+    "size": 4,
+    "value": "0x3001DE8"
+   },
+   {
+    "addr": "0x400000A",
+    "mask": "0xFFFF",
+    "size": 2,
+    "value": "0xC207"
+   }
+  ],
+  "rows": 512
+ },
+ "title": "Mario Power Tennis",
+ "variants": [
+  {
+   "code": "BTMP",
+   "memShift": 0,
+   "patchFn": "mpt_eur"
+  },
+  {
+   "code": "BTMJ",
+   "memShift": 0,
+   "patchFn": "mpt_jpn"
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "code": "BMGJ",
+ "format": 2,
+ "memShift": 0,
+ "patch": {
+  "logo.mask": "logoMaskMGAJ"
+ },
+ "patchNoShift": [],
+ "title": "Mario Golf: Advance Tour",
+ "variantOf": "../US/mario-golf-advance-tour.json"
+}

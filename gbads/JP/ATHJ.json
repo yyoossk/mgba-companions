@@ -1,0 +1,12 @@
+{
+ "code": "ATHJ",
+ "format": 2,
+ "memShift": 0,
+ "patch": {
+  "logo.mask": "logoMaskSK8",
+  "logo.wait": 1130
+ },
+ "patchNoShift": [],
+ "title": "Tony Hawk's Pro Skater 2",
+ "variantOf": "../US/tony-hawks-pro-skater-2.json"
+}

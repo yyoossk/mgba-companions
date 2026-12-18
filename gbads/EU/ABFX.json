@@ -1,0 +1,76 @@
+{
+ "code": "ABFX",
+ "format": 2,
+ "memShift": 0,
+ "patch": {
+  "logo.steps": [
+   {
+    "frames": 400,
+    "keys": []
+   },
+   {
+    "frames": 3,
+    "keys": [
+     "A"
+    ]
+   },
+   {
+    "frames": 25,
+    "keys": []
+   },
+   {
+    "frames": 3,
+    "keys": [
+     "A"
+    ]
+   },
+   {
+    "frames": 25,
+    "keys": []
+   },
+   {
+    "frames": 3,
+    "keys": [
+     "A"
+    ]
+   },
+   {
+    "frames": 25,
+    "keys": []
+   },
+   {
+    "frames": 3,
+    "keys": [
+     "A"
+    ]
+   },
+   {
+    "frames": 25,
+    "keys": []
+   },
+   {
+    "frames": 3,
+    "keys": [
+     "A"
+    ]
+   },
+   {
+    "frames": 25,
+    "keys": []
+   },
+   {
+    "frames": 3,
+    "keys": [
+     "A"
+    ]
+   },
+   {
+    "frames": 1500,
+    "keys": []
+   }
+  ]
+ },
+ "patchNoShift": [],
+ "title": "Breath of Fire",
+ "variantOf": "../US/breath-of-fire.json"
+}

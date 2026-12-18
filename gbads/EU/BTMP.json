@@ -1,0 +1,11 @@
+{
+ "code": "BTMP",
+ "format": 2,
+ "memShift": 0,
+ "patch": {
+  "logo.mask": "logoMaskMPTP"
+ },
+ "patchNoShift": [],
+ "title": "Mario Power Tennis",
+ "variantOf": "../US/mario-power-tennis.json"
+}

@@ -1,0 +1,64 @@
+{
+ "codes": [
+  "A2TE",
+  "A2TP"
+ ],
+ "format": 2,
+ "logo": {
+  "layer": 2,
+  "mask": "logoMaskA2T",
+  "rev": 6,
+  "steps": [
+   {
+    "frames": 620,
+    "keys": []
+   }
+  ]
+ },
+ "logoOnly": true,
+ "tall": {
+  "hudBg": 0,
+  "hudRow": 144,
+  "live": {
+   "carry": {
+    "cam": 50332520,
+    "patch": [
+     {
+      "addr": 134219024,
+      "v": 18288
+     }
+    ],
+    "plain": [
+     {
+      "addr": "0x3000364",
+      "mask": "0x1",
+      "size": 1,
+      "value": "0x0"
+     }
+    ]
+   },
+   "nop": [
+    134254920
+   ],
+   "oam": 50333796,
+   "view": 50332522,
+   "viewBg": 0
+  },
+  "on": [
+   {
+    "addr": "0x4000008",
+    "mask": "0xFFFF",
+    "size": 2,
+    "value": "0x9002"
+   },
+   {
+    "addr": "0x400000A",
+    "mask": "0xFFFF",
+    "size": 2,
+    "value": "0x920F"
+   }
+  ],
+  "rows": 376
+ },
+ "title": "Pinball Tycoon"
+}

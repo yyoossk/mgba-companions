@@ -1,0 +1,71 @@
+{
+ "code": "BTMJ",
+ "format": 2,
+ "memShift": 0,
+ "patch": {
+  "logo.mask": "logoMaskMPTJ",
+  "logo.steps": [
+   {
+    "frames": 300,
+    "keys": []
+   },
+   {
+    "frames": 60,
+    "keys": []
+   },
+   {
+    "frames": 3,
+    "keys": [
+     "A"
+    ]
+   },
+   {
+    "frames": 60,
+    "keys": []
+   },
+   {
+    "frames": 3,
+    "keys": [
+     "A"
+    ]
+   },
+   {
+    "frames": 60,
+    "keys": []
+   },
+   {
+    "frames": 3,
+    "keys": [
+     "A"
+    ]
+   },
+   {
+    "frames": 60,
+    "keys": []
+   },
+   {
+    "frames": 3,
+    "keys": [
+     "A"
+    ]
+   },
+   {
+    "frames": 60,
+    "keys": []
+   },
+   {
+    "frames": 3,
+    "keys": [
+     "A"
+    ]
+   },
+   {
+    "frames": 120,
+    "keys": []
+   }
+  ]
+ },
+ "patchNoShift": [],
+ "title": "Mario Power Tennis",
+ "variantOf": "../US/mario-power-tennis.json"
+}

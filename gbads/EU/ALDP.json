@@ -1,7 +1,7 @@
 {
- "format": 1,
- "variantOf": "../US/lady-sia.json",
  "code": "ALDP",
+ "format": 2,
  "memShift": 0,
- "title": "Lady Sia"
+ "title": "Lady Sia",
+ "variantOf": "../US/lady-sia.json"
 }

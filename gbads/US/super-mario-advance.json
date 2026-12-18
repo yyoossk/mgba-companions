@@ -1,1 +1,221 @@
-{"codes":["AMAE","AMAJ"],"crop":{"h":13,"w":34,"x":112,"y":50},"format":1,"interval":60,"live":[{"addr":"0x0400000E","mask":"0xFFFC","size":2,"value":"0x1900"},{"addr":"0x04000000","mask":"0xE807","size":2,"value":"0x0800"}],"maxDiff":0,"mem":[{"addr":"0x04000000","mask":"0xE000","size":2,"value":"0x6000"},{"addr":"0x0400000E","mask":"0xFFFC","size":2,"value":"0x1900"}],"menu":[{"addr":"0x0400000E","mask":"0xFF00","size":2,"value":"0x3E00"}],"note":"The game has no map; what is captured is the pause box's Ace Coin percentage for the current level (the crop is that number), as in the original. The original also splits the status bar onto the second screen (hud); that is a different mechanism and is not part of this data file.","open":[{"frames":4,"keys":["START"]}],"openWithin":40,"probes":[{"rgb":"0xFFFFCE","x":50,"y":30},{"rgb":"0xFFFFCE","x":190,"y":30},{"rgb":"0xFFFFCE","x":120,"y":20},{"rgb":"0xFFFFCE","x":120,"y":47},{"rgb":"0xFFE7A5","x":50,"y":140},{"rgb":"0xFFE7A5","x":190,"y":140}],"settleMax":90,"stableFrames":3,"title":"Super Mario Advance","tolerance":8}
+{
+ "codes": [
+  "AMAE",
+  "AMAJ"
+ ],
+ "crop": {
+  "h": 13,
+  "w": 34,
+  "x": 112,
+  "y": 50
+ },
+ "format": 2,
+ "hud": {
+  "bgMask": 8,
+  "held": {
+   "at": 17,
+   "min": 4,
+   "over": [
+    176,
+    129,
+    208,
+    142,
+    16775101,
+    16777166
+   ],
+   "probes": [
+    {
+     "rgb": "0xFFF7BD",
+     "x": 120,
+     "y": 12
+    },
+    {
+     "rgb": "0xFFF7BD",
+     "x": 60,
+     "y": 80
+    },
+    {
+     "rgb": "0xFFF7BD",
+     "x": 180,
+     "y": 80
+    },
+    {
+     "rgb": "0x0",
+     "x": 60,
+     "y": 144
+    },
+    {
+     "rgb": "0x0",
+     "x": 180,
+     "y": 144
+    }
+   ],
+   "tol": 8,
+   "when": [
+    {
+     "addr": "0x4000000",
+     "mask": "0xFFFF",
+     "size": 2,
+     "value": "0x1101"
+    },
+    {
+     "addr": "0x4000010",
+     "mask": "0x1FF",
+     "size": 2,
+     "value": "0x10"
+    }
+   ],
+   "y0": 8,
+   "y1": 150
+  },
+  "keep": [
+   {
+    "addr": "0x400000E",
+    "mask": "0xFFFC",
+    "size": 2,
+    "value": "0x1900"
+   }
+  ],
+  "logoBelow": true,
+  "on": [
+   {
+    "addr": "0x400000E",
+    "mask": "0xFFFC",
+    "size": 2,
+    "value": "0x1900"
+   },
+   {
+    "addr": "0x4000000",
+    "mask": "0x807",
+    "size": 2,
+    "value": "0x800"
+   }
+  ],
+  "rows": 16
+ },
+ "interval": 60,
+ "live": [
+  {
+   "addr": "0x400000E",
+   "mask": "0xFFFC",
+   "size": 2,
+   "value": "0x1900"
+  },
+  {
+   "addr": "0x4000000",
+   "mask": "0xE807",
+   "size": 2,
+   "value": "0x800"
+  }
+ ],
+ "logo": {
+  "layer": 1,
+  "maxY": 140,
+  "steps": [
+   {
+    "frames": 600,
+    "keys": []
+   },
+   {
+    "frames": 4,
+    "keys": [
+     "START"
+    ]
+   },
+   {
+    "frames": 150,
+    "keys": []
+   }
+  ]
+ },
+ "logoIf": [
+  {
+   "addr": "0x400000E",
+   "alt": "0xFF00",
+   "hasAlt": true,
+   "mask": "0xFF00",
+   "range": true,
+   "size": 2,
+   "value": "0x1A00"
+  }
+ ],
+ "logoIfOr": [
+  {
+   "addr": "0x400000E",
+   "alt": "0x1800",
+   "hasAlt": true,
+   "mask": "0xFF00",
+   "range": true,
+   "size": 2,
+   "value": "0x0"
+  }
+ ],
+ "maxDiff": 0,
+ "mem": [
+  {
+   "addr": "0x4000000",
+   "mask": "0xE000",
+   "size": 2,
+   "value": "0x6000"
+  },
+  {
+   "addr": "0x400000E",
+   "mask": "0xFFFC",
+   "size": 2,
+   "value": "0x1900"
+  }
+ ],
+ "menu": [
+  {
+   "addr": "0x400000E",
+   "mask": "0xFF00",
+   "size": 2,
+   "value": "0x3E00"
+  }
+ ],
+ "open": [
+  {
+   "frames": 4,
+   "keys": [
+    "START"
+   ]
+  }
+ ],
+ "openWithin": 40,
+ "probes": [
+  {
+   "rgb": "0xFFFFCE",
+   "x": 50,
+   "y": 30
+  },
+  {
+   "rgb": "0xFFFFCE",
+   "x": 190,
+   "y": 30
+  },
+  {
+   "rgb": "0xFFFFCE",
+   "x": 120,
+   "y": 20
+  },
+  {
+   "rgb": "0xFFFFCE",
+   "x": 120,
+   "y": 47
+  },
+  {
+   "rgb": "0xFFE7A5",
+   "x": 50,
+   "y": 140
+  },
+  {
+   "rgb": "0xFFE7A5",
+   "x": 190,
+   "y": 140
+  }
+ ],
+ "settleMax": 90,
+ "stableFrames": 3,
+ "title": "Super Mario Advance",
+ "tolerance": 8
+}

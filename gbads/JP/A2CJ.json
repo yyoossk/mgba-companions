@@ -1,7 +1,7 @@
 {
- "format": 1,
- "variantOf": "../US/castlevania-aria-of-sorrow.json",
  "code": "A2CJ",
+ "format": 2,
  "memShift": -48,
- "title": "Castlevania: Aria of Sorrow"
+ "title": "Castlevania: Aria of Sorrow",
+ "variantOf": "../US/castlevania-aria-of-sorrow.json"
 }

@@ -1,0 +1,16 @@
+{
+ "codes": [
+  "BGWJ"
+ ],
+ "format": 2,
+ "logo": {
+  "layers": 16,
+  "maxY": 92,
+  "wait": 640
+ },
+ "logoOnly": true,
+ "pick": {
+  "@fn": "gbw_pick"
+ },
+ "title": "Game Boy Wars Advance 1+2"
+}

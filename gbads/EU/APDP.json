@@ -1,0 +1,51 @@
+{
+ "code": "APDP",
+ "format": 2,
+ "memShift": 0,
+ "patch": {
+  "logo.steps": [
+   {
+    "frames": 120,
+    "keys": []
+   },
+   {
+    "frames": 4,
+    "keys": [
+     "A"
+    ]
+   },
+   {
+    "frames": 720,
+    "keys": []
+   },
+   {
+    "frames": 4,
+    "keys": [
+     "START"
+    ]
+   },
+   {
+    "frames": 120,
+    "keys": []
+   }
+  ],
+  "tall.live.carry.patch.0.addr": "0x8001874",
+  "tall.live.carry.patch.1.addr": "0x8001878",
+  "tall.live.carry.patch.2.addr": "0x8008958",
+  "tall.live.carry.patch.3.addr": "0x8001DFC",
+  "tall.live.carry.patch.4.addr": "0x8001DFE",
+  "tall.live.carry.patch.5.addr": "0x8001DBE",
+  "tall.live.carry.patch.6.addr": "0x8001DC0"
+ },
+ "patchNoShift": [
+  "tall.live.carry.patch.0.addr",
+  "tall.live.carry.patch.1.addr",
+  "tall.live.carry.patch.2.addr",
+  "tall.live.carry.patch.3.addr",
+  "tall.live.carry.patch.4.addr",
+  "tall.live.carry.patch.5.addr",
+  "tall.live.carry.patch.6.addr"
+ ],
+ "title": "The Pinball of the Dead",
+ "variantOf": "../US/the-pinball-of-the-dead.json"
+}

@@ -1,0 +1,84 @@
+{
+ "codes": [
+  "AFEJ"
+ ],
+ "combat": [
+  {
+   "addr": "0xF0000008",
+   "mask": "0xFF",
+   "size": 4,
+   "value": "0x1"
+  }
+ ],
+ "combatOr": [
+  {
+   "addr": "0xF0000006",
+   "alt": "0xFF",
+   "hasAlt": true,
+   "mask": "0xFF",
+   "range": true,
+   "size": 1,
+   "value": "0x40"
+  }
+ ],
+ "composePages": {
+  "@fn": "fe_compose"
+ },
+ "crop": {
+  "h": 160,
+  "w": 240,
+  "x": 0,
+  "y": 0
+ },
+ "format": 2,
+ "hud": {
+  "logoAlways": true,
+  "logoUnder": true,
+  "mapClear": 4281869336,
+  "on": [],
+  "overMap": true
+ },
+ "live": [
+  {
+   "addr": "0xF0000006",
+   "mask": "0xFF",
+   "size": 1,
+   "value": "0x0"
+  }
+ ],
+ "logo": {
+  "layers": 23,
+  "maxY": 119,
+  "pressStart": true,
+  "wait": 300,
+  "wait2": 150
+ },
+ "menu": [
+  {
+   "addr": "0xF0000004",
+   "mask": "0xFF",
+   "size": 4,
+   "value": "0x1"
+  }
+ ],
+ "pages": true,
+ "room": [
+  {
+   "addr": "0xF0000007",
+   "mask": "0x0",
+   "size": 4,
+   "value": "0x0"
+  },
+  {
+   "addr": "0xF0000003",
+   "mask": "0x0",
+   "size": 4,
+   "value": "0x0"
+  }
+ ],
+ "stillPick": "STILL_FIRST",
+ "title": "Fire Emblem: Fuuin no Tsurugi",
+ "virt": {
+  "@fn": "fe_virt"
+ }
+}

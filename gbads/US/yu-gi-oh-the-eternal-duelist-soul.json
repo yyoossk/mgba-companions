@@ -1,0 +1,55 @@
+{
+ "codes": [
+  "AY5E"
+ ],
+ "compose": {
+  "@fn": "eds_compose"
+ },
+ "crop": {
+  "h": 160,
+  "w": 240,
+  "x": 0,
+  "y": 0
+ },
+ "format": 2,
+ "live": [
+  {
+   "addr": "0xF0000040",
+   "mask": "0xFF",
+   "size": 4,
+   "value": "0x1"
+  }
+ ],
+ "logo": {
+  "layers": 7,
+  "maxY": 100,
+  "wait": 900
+ },
+ "menu": [
+  {
+   "addr": "0xF0000041",
+   "mask": "0xFF",
+   "size": 4,
+   "value": "0x1"
+  }
+ ],
+ "room": [
+  {
+   "addr": "0xF0000042",
+   "mask": "0x0",
+   "size": 4,
+   "value": "0x0"
+  }
+ ],
+ "title": "Yu-Gi-Oh! The Eternal Duelist Soul",
+ "variants": [
+  {
+   "code": "AY5J",
+   "memShift": 0,
+   "patchFn": "eds_jpn"
+  }
+ ],
+ "virt": {
+  "@fn": "eds_virt"
+ }
+}

@@ -1,7 +1,17 @@
 {
- "format": 1,
- "variantOf": "../US/spider-man-mysterios-menace.json",
  "code": "ASEJ",
+ "format": 2,
  "memShift": 0,
- "title": "Spider-Man: Mysterio's Menace"
+ "patch": {
+  "live.1.addr": "0x300213C",
+  "mem.1.addr": "0x300213C",
+  "menu.0.addr": "0x300213C"
+ },
+ "patchNoShift": [
+  "mem.1.addr",
+  "live.1.addr",
+  "menu.0.addr"
+ ],
+ "title": "Spider-Man: Mysterio's Menace",
+ "variantOf": "../US/spider-man-mysterios-menace.json"
 }

@@ -1,7 +1,23 @@
 {
- "format": 1,
- "variantOf": "../US/kirby-nightmare-in-dream-land.json",
  "code": "A7KJ",
+ "format": 2,
  "memShift": 0,
- "title": "Kirby: Nightmare in Dream Land"
+ "patch": {
+  "live.0.addr": "0x30023D0",
+  "logoIf.0.addr": "0x30023D0",
+  "logoIfOr.0.addr": "0x30023B8",
+  "mem.0.addr": "0x30023D0",
+  "menu.0.addr": "0x30023D0",
+  "room.0.addr": "0x3002450"
+ },
+ "patchNoShift": [
+  "mem.0.addr",
+  "live.0.addr",
+  "menu.0.addr",
+  "room.0.addr",
+  "logoIf.0.addr",
+  "logoIfOr.0.addr"
+ ],
+ "title": "Kirby: Nightmare in Dream Land",
+ "variantOf": "../US/kirby-nightmare-in-dream-land.json"
 }

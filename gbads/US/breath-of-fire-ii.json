@@ -1,0 +1,62 @@
+{
+ "codes": [
+  "AB2E",
+  "AB2P"
+ ],
+ "composePages": {
+  "@fn": "bof2_pages"
+ },
+ "crop": {
+  "h": 160,
+  "w": 240,
+  "x": 0,
+  "y": 0
+ },
+ "format": 2,
+ "live": [
+  {
+   "addr": "0xF0000090",
+   "mask": "0xFF",
+   "size": 4,
+   "value": "0x0"
+  }
+ ],
+ "logo": {
+  "layers": 16,
+  "maxY": 120,
+  "steps": [
+   {
+    "frames": 1500,
+    "keys": []
+   }
+  ]
+ },
+ "menu": [
+  {
+   "addr": "0xF0000090",
+   "mask": "0xFF",
+   "size": 4,
+   "value": "0x1"
+  }
+ ],
+ "room": [
+  {
+   "addr": "0xF0000091",
+   "mask": "0xFF",
+   "size": 4,
+   "value": "0x0"
+  }
+ ],
+ "title": "Breath of Fire II",
+ "variants": [
+  {
+   "code": "AB2J",
+   "memShift": 0,
+   "patchFn": "bof2_jp"
+  }
+ ],
+ "views": true,
+ "virt": {
+  "@fn": "bof2_virt"
+ }
+}

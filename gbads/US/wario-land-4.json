@@ -1,1 +1,242 @@
-{"bgColor":"0x000000","codes":["AWAE"],"crop":{"h":160,"w":240,"x":0,"y":0},"format":1,"live":[{"addr":"0x03000C3A","mask":"0xFFFF","size":2,"value":"0x0002"},{"addr":"0x03000C3C","mask":"0xFF","size":1,"value":"0x02"},{"addr":"0x03000003","alt":"0x03","mask":"0xFF","range":true,"size":1,"value":"0x00"}],"maxDiff":200,"mem":[{"addr":"0x03000C3A","mask":"0xFFFF","size":2,"value":"0x0004"}],"minForeground":2000,"note":"The captured screen is the pause screen. In the original, the title/menu detection uses a computed (virtual) probe that cannot be expressed as a plain memory probe, so this file has no menu list; the capture is forgotten when the live probes stop matching. The original also hides the HUD sprites on the game screen and splits the boss HUD; those are not part of this data file.","open":[{"frames":3,"keys":["START"]}],"openWithin":30,"probes":[{"rgb":"0x5AFFFF","x":60,"y":18},{"rgb":"0x5AFFFF","x":120,"y":18},{"rgb":"0x5AFFFF","x":200,"y":18},{"rgb":"0x218484","x":10,"y":150},{"rgb":"0x000000","x":220,"y":150}],"room":[{"addr":"0x03000002","size":2},{"addr":"0x03000C07","size":4},{"addr":"0x03000C0B","size":2},{"addr":"0x03001910","size":1}],"settleMax":90,"stableFrames":3,"title":"Wario Land 4","tolerance":8}
+{
+ "bgColor": "0x0",
+ "codes": [
+  "AWAE"
+ ],
+ "crop": {
+  "h": 160,
+  "w": 240,
+  "x": 0,
+  "y": 0
+ },
+ "format": 2,
+ "hideSprites": [
+  {
+   "palMask": 128,
+   "prio": 0,
+   "tileMax": 1023,
+   "tileMin": 0,
+   "x0": 0,
+   "x1": 79,
+   "y0": -8,
+   "y1": 15
+  },
+  {
+   "palMask": 80,
+   "prio": 0,
+   "tileMax": 1023,
+   "tileMin": 0,
+   "x0": 160,
+   "x1": 239,
+   "y0": -8,
+   "y1": 15
+  }
+ ],
+ "hideWhen": [
+  {
+   "addr": "0xF0000069",
+   "mask": "0x0",
+   "size": 1,
+   "value": "0x1"
+  }
+ ],
+ "hud": {
+  "emptyIsOff": true,
+  "logoBelow": true,
+  "objs": [
+   {
+    "palMask": 16528,
+    "prio": 0,
+    "tileMax": 1023,
+    "tileMin": 0,
+    "x0": 0,
+    "x1": 239,
+    "y0": -8,
+    "y1": 23
+   }
+  ],
+  "on": [
+   {
+    "addr": "0x3000C3A",
+    "mask": "0xFFFF",
+    "size": 2,
+    "value": "0x2"
+   },
+   {
+    "addr": "0x3000003",
+    "mask": "0xFF",
+    "size": 1,
+    "value": "0x4"
+   },
+   {
+    "addr": "0xF0000068",
+    "mask": "0x0",
+    "size": 1,
+    "value": "0x1"
+   }
+  ],
+  "rows": 40,
+  "stay": [
+   {
+    "addr": "0x3000C3A",
+    "mask": "0xFFFF",
+    "size": 2,
+    "value": "0x2"
+   },
+   {
+    "addr": "0x3000003",
+    "alt": "0x6",
+    "hasAlt": true,
+    "mask": "0xFF",
+    "range": true,
+    "size": 1,
+    "value": "0x4"
+   }
+  ]
+ },
+ "live": [
+  {
+   "addr": "0x3000C3A",
+   "mask": "0xFFFF",
+   "size": 2,
+   "value": "0x2"
+  },
+  {
+   "addr": "0x3000C3C",
+   "mask": "0xFF",
+   "size": 1,
+   "value": "0x2"
+  },
+  {
+   "addr": "0x3000003",
+   "alt": "0x3",
+   "hasAlt": true,
+   "mask": "0xFF",
+   "range": true,
+   "size": 1,
+   "value": "0x0"
+  }
+ ],
+ "logo": {
+  "layers": 1,
+  "maxY": 160,
+  "steps": [
+   {
+    "frames": 900,
+    "keys": []
+   },
+   {
+    "frames": 4,
+    "keys": [
+     "START"
+    ]
+   },
+   {
+    "frames": 240,
+    "keys": []
+   }
+  ]
+ },
+ "maxDiff": 200,
+ "mem": [
+  {
+   "addr": "0x3000C3A",
+   "mask": "0xFFFF",
+   "size": 2,
+   "value": "0x4"
+  }
+ ],
+ "menu": [
+  {
+   "addr": "0xF0000067",
+   "mask": "0x0",
+   "size": 1,
+   "value": "0x1"
+  }
+ ],
+ "minForeground": 2000,
+ "open": [
+  {
+   "frames": 3,
+   "keys": [
+    "START"
+   ]
+  }
+ ],
+ "openWithin": 30,
+ "probes": [
+  {
+   "rgb": "0x5AFFFF",
+   "x": 60,
+   "y": 18
+  },
+  {
+   "rgb": "0x5AFFFF",
+   "x": 120,
+   "y": 18
+  },
+  {
+   "rgb": "0x5AFFFF",
+   "x": 200,
+   "y": 18
+  },
+  {
+   "rgb": "0x218484",
+   "x": 10,
+   "y": 150
+  },
+  {
+   "rgb": "0x0",
+   "x": 220,
+   "y": 150
+  }
+ ],
+ "room": [
+  {
+   "addr": "0x3000002",
+   "mask": "0x0",
+   "size": 2,
+   "value": "0x0"
+  },
+  {
+   "addr": "0x3000C07",
+   "mask": "0x0",
+   "size": 4,
+   "value": "0x0"
+  },
+  {
+   "addr": "0x3000C0B",
+   "mask": "0x0",
+   "size": 2,
+   "value": "0x0"
+  },
+  {
+   "addr": "0x3001910",
+   "mask": "0x0",
+   "size": 1,
+   "value": "0x0"
+  }
+ ],
+ "settleMax": 90,
+ "stableFrames": 3,
+ "title": "Wario Land 4",
+ "tolerance": 8,
+ "underLayers": 4,
+ "underRect": [
+  {
+   "x0": 0,
+   "x1": 239,
+   "y0": 0,
+   "y1": 23
+  }
+ ],
+ "variants": [
+  {
+   "code": "AWAJ",
+   "memShift": 0
+  }
+ ],
+ "virt": {
+  "@fn": "wl4_virt"
+ }
+}

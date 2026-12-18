@@ -1,0 +1,22 @@
+{
+ "code": "AFXP",
+ "format": 2,
+ "memShift": 0,
+ "patch": {
+  "logo.steps": [
+   {
+    "frames": 60,
+    "keys": []
+   },
+   {
+    "frames": 4,
+    "keys": [
+     "A"
+    ]
+   }
+  ]
+ },
+ "patchNoShift": [],
+ "title": "Final Fantasy Tactics Advance",
+ "variantOf": "../US/final-fantasy-tactics-advance.json"
+}

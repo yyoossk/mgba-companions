@@ -1,1 +1,362 @@
-{"animFrames":8,"animStep":4,"codes":["AMTE"],"crop":{"h":160,"w":240,"x":0,"y":0},"format":1,"live":[{"addr":"0x03000BDE","mask":"0xFF","size":1,"value":"0x01"}],"maxDiff":640,"mem":[{"addr":"0x03000BDE","mask":"0xFF","size":1,"value":"0x03"}],"note":"The original also switches between the map page and the Status page (pageA/pageB) and cleans up the pause screen's lettering (glyphs/recolor). Those presentation extras are not part of this data file; the map capture itself is unchanged.","open":[{"frames":4,"keys":["START"]}],"probes":[{"rgb":"0x9C9C9C","x":0,"y":0},{"rgb":"0x9C9C9C","x":239,"y":0},{"rgb":"0x9C9C9C","x":0,"y":159},{"rgb":"0x9C9C9C","x":239,"y":159},{"rgb":"0xFFFFFF","x":2,"y":80},{"rgb":"0xFFFFFF","x":237,"y":80}],"room":[{"addr":"0x030000CF","size":1}],"settleMax":180,"stableFrames":3,"title":"Metroid Fusion","tolerance":8,"variants":[{"code":"AMTP","memShift":0},{"code":"AMTJ","memShift":52}]}
+{
+ "animFrames": 8,
+ "animStep": 4,
+ "captureHide": [
+  {
+   "prio": 2,
+   "tileMax": 1023,
+   "tileMin": 940,
+   "x0": 160,
+   "x1": 239,
+   "y0": 130,
+   "y1": 159
+  },
+  {
+   "prio": 2,
+   "tileMax": 515,
+   "tileMin": 512,
+   "x0": -256,
+   "x1": 255,
+   "y0": -128,
+   "y1": 159
+  },
+  {
+   "prio": 3,
+   "tileMax": 415,
+   "tileMin": 408,
+   "x0": -256,
+   "x1": 255,
+   "y0": 130,
+   "y1": 159
+  },
+  {
+   "prio": 3,
+   "tileMax": 439,
+   "tileMin": 400,
+   "x0": 30,
+   "x1": 120,
+   "y0": 0,
+   "y1": 20
+  }
+ ],
+ "codes": [
+  "AMTE"
+ ],
+ "crop": {
+  "h": 160,
+  "w": 240,
+  "x": 0,
+  "y": 0
+ },
+ "flicker": true,
+ "format": 2,
+ "glyphs": [
+  {
+   "flat": true,
+   "h": 6,
+   "n": 1,
+   "rgb": [
+    "0x21214A"
+   ],
+   "w": 5,
+   "x": 4,
+   "y": 3
+  },
+  {
+   "flat": true,
+   "h": 6,
+   "n": 1,
+   "rgb": [
+    "0x21214A"
+   ],
+   "w": 5,
+   "x": 231,
+   "y": 3
+  },
+  {
+   "flat": true,
+   "h": 5,
+   "n": 8,
+   "rgb": [
+    "0x10FF84",
+    "0x31FFAD",
+    "0x52FFD6",
+    "0x7BFFFF",
+    "0x10B55A",
+    "0x18B594",
+    "0x29ADCE",
+    "0x39A5FF"
+   ],
+   "w": 22,
+   "x": 13,
+   "y": 4
+  },
+  {
+   "flat": true,
+   "h": 5,
+   "n": 8,
+   "rgb": [
+    "0x10FF84",
+    "0x31FFAD",
+    "0x52FFD6",
+    "0x7BFFFF",
+    "0x10B55A",
+    "0x18B594",
+    "0x29ADCE",
+    "0x39A5FF"
+   ],
+   "w": 26,
+   "x": 203,
+   "y": 4
+  },
+  {
+   "h": 7,
+   "n": -1,
+   "rgb": [
+    "0xADC6BD"
+   ],
+   "w": 46,
+   "x": 97,
+   "y": 0
+  }
+ ],
+ "gridCell": 8,
+ "gridX": 0,
+ "gridY": 0,
+ "hideSprites": [
+  {
+   "prio": 0,
+   "tileMax": 255,
+   "tileMin": 160,
+   "x0": 200,
+   "x1": 239,
+   "y0": -16,
+   "y1": 24
+  }
+ ],
+ "keepView": true,
+ "live": [
+  {
+   "addr": "0x3000BDE",
+   "mask": "0xFF",
+   "size": 1,
+   "value": "0x1"
+  }
+ ],
+ "logo": {
+  "blackIsClear": true,
+  "layer": 1,
+  "maxY": 125,
+  "pressStart": true,
+  "rev": 1,
+  "wait": 200,
+  "wait2": 300
+ },
+ "maxDiff": 640,
+ "mem": [
+  {
+   "addr": "0x3000BDE",
+   "mask": "0xFF",
+   "size": 1,
+   "value": "0x3"
+  }
+ ],
+ "onPress": true,
+ "open": [
+  {
+   "frames": 4,
+   "keys": [
+    "START"
+   ]
+  }
+ ],
+ "pageA": [
+  {
+   "addr": "0x3000BDE",
+   "mask": "0xFF",
+   "size": 1,
+   "value": "0x3"
+  },
+  {
+   "addr": "0x30000CF",
+   "mask": "0xFF",
+   "size": 1,
+   "value": "0x1"
+  }
+ ],
+ "pageB": [
+  {
+   "addr": "0x3000BDE",
+   "mask": "0xFF",
+   "size": 1,
+   "value": "0x3"
+  },
+  {
+   "addr": "0x30000CF",
+   "mask": "0xFF",
+   "size": 1,
+   "value": "0x2"
+  }
+ ],
+ "probes": [
+  {
+   "rgb": "0x9C9C9C",
+   "x": 0,
+   "y": 0
+  },
+  {
+   "rgb": "0x9C9C9C",
+   "x": 239,
+   "y": 0
+  },
+  {
+   "rgb": "0x9C9C9C",
+   "x": 0,
+   "y": 159
+  },
+  {
+   "rgb": "0x9C9C9C",
+   "x": 239,
+   "y": 159
+  },
+  {
+   "rgb": "0xFFFFFF",
+   "x": 2,
+   "y": 80
+  },
+  {
+   "rgb": "0xFFFFFF",
+   "x": 237,
+   "y": 80
+  }
+ ],
+ "recolor": [
+  {
+   "from": [
+    "0x86B31",
+    "0x106B73",
+    "0x1863BD",
+    "0x2963FF",
+    "0x10B55A",
+    "0x18B594",
+    "0x29ADCE",
+    "0x39A5FF",
+    "0x10FF84",
+    "0x31FFAD",
+    "0x52FFD6",
+    "0x7BFFFF",
+    "0x21214A"
+   ],
+   "h": 10,
+   "n": 13,
+   "to": [
+    "0xADC6BD",
+    "0xADC6BD",
+    "0xADC6BD",
+    "0xADC6BD",
+    "0xC6DED6",
+    "0xC6DED6",
+    "0xC6DED6",
+    "0xC6DED6",
+    "0xDEF7EF",
+    "0xDEF7EF",
+    "0xDEF7EF",
+    "0xDEF7EF",
+    "0x5A5A5A"
+   ],
+   "w": 42,
+   "x": 2,
+   "y": 1
+  },
+  {
+   "from": [
+    "0x86B31",
+    "0x106B73",
+    "0x1863BD",
+    "0x2963FF",
+    "0x10B55A",
+    "0x18B594",
+    "0x29ADCE",
+    "0x39A5FF",
+    "0x10FF84",
+    "0x31FFAD",
+    "0x52FFD6",
+    "0x7BFFFF",
+    "0x21214A"
+   ],
+   "h": 10,
+   "n": 13,
+   "to": [
+    "0xADC6BD",
+    "0xADC6BD",
+    "0xADC6BD",
+    "0xADC6BD",
+    "0xC6DED6",
+    "0xC6DED6",
+    "0xC6DED6",
+    "0xC6DED6",
+    "0xDEF7EF",
+    "0xDEF7EF",
+    "0xDEF7EF",
+    "0xDEF7EF",
+    "0x5A5A5A"
+   ],
+   "w": 42,
+   "x": 196,
+   "y": 1
+  },
+  {
+   "from": [
+    "0x21214A"
+   ],
+   "h": 8,
+   "n": 1,
+   "to": [
+    "0x5A5A5A"
+   ],
+   "w": 48,
+   "x": 96,
+   "y": 0
+  }
+ ],
+ "room": [
+  {
+   "addr": "0x30000CF",
+   "mask": "0xFF",
+   "size": 1,
+   "value": "0x0"
+  }
+ ],
+ "settleMax": 180,
+ "stableFrames": 3,
+ "title": "Metroid Fusion",
+ "toA": [
+  {
+   "frames": 4,
+   "keys": [
+    "L"
+   ]
+  }
+ ],
+ "toB": [
+  {
+   "frames": 4,
+   "keys": [
+    "R"
+   ]
+  }
+ ],
+ "tolerance": 8,
+ "variants": [
+  {
+   "code": "AMTP",
+   "memShift": 0,
+   "patchFn": "lang_menu"
+  },
+  {
+   "code": "AMTJ",
+   "memShift": 52,
+   "patchFn": "mf_jpn"
+  }
+ ]
+}

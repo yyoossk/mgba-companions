@@ -1,0 +1,17 @@
+{
+ "code": "BGZJ",
+ "format": 2,
+ "memShift": 0,
+ "patch": {
+  "logo.steps": [
+   {
+    "frames": 1250,
+    "keys": []
+   }
+  ]
+ },
+ "patchNoShift": [],
+ "patchRaw": "mdg_jpn",
+ "title": "Madagascar",
+ "variantOf": "../US/madagascar.json"
+}

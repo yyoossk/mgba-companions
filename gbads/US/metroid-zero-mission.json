@@ -1,1 +1,474 @@
-{"animFrames":8,"animStep":4,"codes":["BMXE"],"crop":{"h":160,"w":240,"x":0,"y":0},"format":1,"live":[{"addr":"0x03000C70","mask":"0xFF","size":1,"value":"0x04"}],"maxDiff":300,"mem":[{"addr":"0x03000C70","mask":"0xFF","size":1,"value":"0x05"}],"note":"The original also switches between the map page and the Status page (pageA/pageB) and cleans up the pause screen's lettering (glyphs/recolor/tab/underRect). Those presentation extras are not part of this data file; the map capture itself is unchanged.","open":[{"frames":4,"keys":["START"]}],"probes":[{"rgb":"0xCEDECE","x":0,"y":0},{"rgb":"0xCEDECE","x":239,"y":0},{"rgb":"0x212921","x":2,"y":80},{"rgb":"0x212921","x":237,"y":80}],"room":[{"addr":"0x03000C70","size":1},{"addr":"0x030016C8","size":1}],"settleMax":180,"stableFrames":3,"title":"Metroid: Zero Mission","tolerance":8,"variants":[{"code":"BMXP","memShift":0},{"code":"BMXJ","memShift":0}]}
+{
+ "animFrames": 8,
+ "animStep": 4,
+ "captureHide": [
+  {
+   "prio": 3,
+   "tileMax": 515,
+   "tileMin": 512,
+   "x0": -256,
+   "x1": 255,
+   "y0": -128,
+   "y1": 159
+  },
+  {
+   "prio": 3,
+   "tileMax": 927,
+   "tileMin": 916,
+   "x0": -256,
+   "x1": 255,
+   "y0": 130,
+   "y1": 159
+  },
+  {
+   "prio": 0,
+   "tileMax": 548,
+   "tileMin": 548,
+   "x0": 200,
+   "x1": 255,
+   "y0": 136,
+   "y1": 159
+  },
+  {
+   "prio": 0,
+   "tileMax": 701,
+   "tileMin": 697,
+   "x0": -256,
+   "x1": 255,
+   "y0": -128,
+   "y1": 159
+  },
+  {
+   "prio": 0,
+   "tileMax": 1023,
+   "tileMin": 1023,
+   "x0": -256,
+   "x1": 255,
+   "y0": -128,
+   "y1": 159
+  }
+ ],
+ "codes": [
+  "BMXE"
+ ],
+ "crop": {
+  "h": 160,
+  "w": 240,
+  "x": 0,
+  "y": 0
+ },
+ "format": 2,
+ "glyphs": [
+  {
+   "flat": true,
+   "h": 5,
+   "n": 2,
+   "rgb": [
+    "0x0",
+    "0x314231"
+   ],
+   "w": 6,
+   "x": 3,
+   "y": 3
+  },
+  {
+   "flat": true,
+   "h": 5,
+   "n": 2,
+   "rgb": [
+    "0x0",
+    "0x314231"
+   ],
+   "w": 5,
+   "x": 232,
+   "y": 3
+  },
+  {
+   "flat": true,
+   "h": 7,
+   "n": 2,
+   "rgb": [
+    "0xFFFF73",
+    "0xFFBD00"
+   ],
+   "w": 35,
+   "x": 13,
+   "y": 2
+  },
+  {
+   "h": 8,
+   "n": -1,
+   "rgb": [
+    "0xCE21D6"
+   ],
+   "w": 44,
+   "x": 98,
+   "y": 3
+  },
+  {
+   "h": 8,
+   "n": -1,
+   "rgb": [
+    "0xE742EF"
+   ],
+   "w": 1,
+   "x": 99,
+   "y": 3
+  },
+  {
+   "h": 8,
+   "n": -1,
+   "rgb": [
+    "0xE742EF"
+   ],
+   "w": 1,
+   "x": 140,
+   "y": 3
+  },
+  {
+   "flat": true,
+   "h": 7,
+   "n": 2,
+   "rgb": [
+    "0xFFFF73",
+    "0xFFBD00"
+   ],
+   "w": 35,
+   "x": 192,
+   "y": 2
+  },
+  {
+   "flat": true,
+   "h": 5,
+   "n": 1,
+   "rgb": [
+    "0xFFBD00"
+   ],
+   "w": 5,
+   "x": 232,
+   "y": 3
+  }
+ ],
+ "hideSprites": [
+  {
+   "prio": 0,
+   "tileMax": 255,
+   "tileMin": 160,
+   "x0": 200,
+   "x1": 239,
+   "y0": -16,
+   "y1": 24
+  }
+ ],
+ "keepView": true,
+ "live": [
+  {
+   "addr": "0x3000C70",
+   "mask": "0xFF",
+   "size": 1,
+   "value": "0x4"
+  }
+ ],
+ "logo": {
+  "layer": 1,
+  "maxY": 104,
+  "pressStart": true,
+  "wait": 200,
+  "wait2": 200
+ },
+ "maxDiff": 300,
+ "mem": [
+  {
+   "addr": "0x3000C70",
+   "mask": "0xFF",
+   "size": 1,
+   "value": "0x5"
+  }
+ ],
+ "onPress": true,
+ "open": [
+  {
+   "frames": 4,
+   "keys": [
+    "START"
+   ]
+  }
+ ],
+ "pageA": [
+  {
+   "addr": "0x3000C70",
+   "mask": "0xFF",
+   "size": 1,
+   "value": "0x5"
+  },
+  {
+   "addr": "0x30016C8",
+   "mask": "0xFF",
+   "size": 1,
+   "value": "0x0"
+  }
+ ],
+ "pageB": [
+  {
+   "addr": "0x3000C70",
+   "mask": "0xFF",
+   "size": 1,
+   "value": "0x5"
+  },
+  {
+   "addr": "0x30016C8",
+   "mask": "0xFF",
+   "size": 1,
+   "value": "0x1"
+  }
+ ],
+ "pageBFromMap": [
+  {
+   "x0": 0,
+   "x1": 47,
+   "y0": 0,
+   "y1": 8
+  },
+  {
+   "x0": 222,
+   "x1": 239,
+   "y0": 1,
+   "y1": 8
+  }
+ ],
+ "pageBHideLayers": 1,
+ "pageBWait": 30,
+ "probes": [
+  {
+   "rgb": "0xCEDECE",
+   "x": 0,
+   "y": 0
+  },
+  {
+   "rgb": "0xCEDECE",
+   "x": 239,
+   "y": 0
+  },
+  {
+   "rgb": "0x212921",
+   "x": 2,
+   "y": 80
+  },
+  {
+   "rgb": "0x212921",
+   "x": 237,
+   "y": 80
+  }
+ ],
+ "recolor": [
+  {
+   "from": [
+    "0xAD18B5",
+    "0xCE21D6",
+    "0xE742EF"
+   ],
+   "h": 7,
+   "n": 3,
+   "to": [
+    "0x212921",
+    "0x314231",
+    "0x637363"
+   ],
+   "w": 35,
+   "x": 13,
+   "y": 2
+  },
+  {
+   "from": [
+    "0xAD18B5",
+    "0xCE21D6",
+    "0xE742EF"
+   ],
+   "h": 10,
+   "n": 3,
+   "to": [
+    "0x212921",
+    "0x314231",
+    "0x637363"
+   ],
+   "w": 46,
+   "x": 97,
+   "y": 2
+  },
+  {
+   "from": [
+    "0xAD18B5",
+    "0xCE21D6",
+    "0xE742EF"
+   ],
+   "h": 7,
+   "n": 3,
+   "to": [
+    "0x212921",
+    "0x314231",
+    "0x637363"
+   ],
+   "w": 35,
+   "x": 192,
+   "y": 2
+  },
+  {
+   "from": [
+    "0xFF7B00",
+    "0xFFBD00",
+    "0xFFFF73",
+    "0xFFFFFF"
+   ],
+   "h": 7,
+   "n": 4,
+   "to": [
+    "0x212921",
+    "0x314231",
+    "0x637363",
+    "0x94A594"
+   ],
+   "w": 8,
+   "x": 2,
+   "y": 2
+  },
+  {
+   "from": [
+    "0xFF7B00",
+    "0xFFBD00",
+    "0xFFFF73",
+    "0xFFFFFF"
+   ],
+   "h": 7,
+   "n": 4,
+   "to": [
+    "0x212921",
+    "0x314231",
+    "0x637363",
+    "0x94A594"
+   ],
+   "w": 8,
+   "x": 230,
+   "y": 2
+  },
+  {
+   "from": [
+    "0xCEDECE",
+    "0xFFFFFF",
+    "0x94A594"
+   ],
+   "h": 8,
+   "n": 3,
+   "to": [
+    "0x314231",
+    "0x637363",
+    "0x637363"
+   ],
+   "w": 9,
+   "x": 41,
+   "y": 0
+  },
+  {
+   "from": [
+    "0xCEDECE",
+    "0xFFFFFF",
+    "0x94A594"
+   ],
+   "h": 8,
+   "n": 3,
+   "to": [
+    "0x314231",
+    "0x637363",
+    "0x637363"
+   ],
+   "w": 9,
+   "x": 190,
+   "y": 0
+  }
+ ],
+ "room": [
+  {
+   "addr": "0x3000C70",
+   "mask": "0xFF",
+   "size": 1,
+   "value": "0x0"
+  },
+  {
+   "addr": "0x30016C8",
+   "mask": "0xFF",
+   "size": 1,
+   "value": "0x0"
+  }
+ ],
+ "settleMax": 180,
+ "stableFrames": 3,
+ "tab": {
+  "base": 152,
+  "bottom": 159,
+  "colors": [
+   0,
+   16777215,
+   13557454,
+   13557454,
+   9741716,
+   6517603,
+   6517603,
+   3228209,
+   0
+  ],
+  "n": 9,
+  "n0": 89,
+  "n1": 150,
+  "top": 146,
+  "x0": 101,
+  "x1": 136
+ },
+ "title": "Metroid: Zero Mission",
+ "toA": [
+  {
+   "frames": 4,
+   "keys": [
+    "L"
+   ]
+  }
+ ],
+ "toB": [
+  {
+   "frames": 4,
+   "keys": [
+    "R"
+   ]
+  }
+ ],
+ "tolerance": 8,
+ "underHide": [
+  {
+   "prio": 1,
+   "tileMax": 700,
+   "tileMin": 540,
+   "x0": 150,
+   "x1": 255,
+   "y0": 80,
+   "y1": 159
+  }
+ ],
+ "underLayers": 24,
+ "underRect": [
+  {
+   "x0": 160,
+   "x1": 231,
+   "y0": 90,
+   "y1": 151
+  }
+ ],
+ "variants": [
+  {
+   "code": "BMXP",
+   "memShift": 0,
+   "patchFn": "lang_menu"
+  },
+  {
+   "code": "BMXJ",
+   "memShift": 0
+  }
+ ]
+}

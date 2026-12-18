@@ -1,0 +1,27 @@
+{
+ "code": "BY6P",
+ "format": 2,
+ "memShift": 0,
+ "patch": {
+  "logo.steps": [
+   {
+    "frames": 620,
+    "keys": []
+   },
+   {
+    "frames": 4,
+    "keys": [
+     "A"
+    ]
+   },
+   {
+    "frames": 700,
+    "keys": []
+   }
+  ],
+  "logo.wait": 0
+ },
+ "patchNoShift": [],
+ "title": "Yu-Gi-Oh! Ultimate Masters: World Championship Tournament 2006",
+ "variantOf": "../US/yu-gi-oh-ultimate-masters-world-championship-tournament-2006.json"
+}

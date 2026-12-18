@@ -1,0 +1,61 @@
+{
+ "codes": [
+  "BSKE",
+  "BSKJ"
+ ],
+ "composePages": {
+  "@fn": "sn2_compose"
+ },
+ "crop": {
+  "h": 160,
+  "w": 240,
+  "x": 0,
+  "y": 0
+ },
+ "format": 2,
+ "live": [
+  {
+   "addr": "0x4000000",
+   "mask": "0xFFFF",
+   "size": 2,
+   "value": "0x1F40"
+  }
+ ],
+ "logo": {
+  "layer": 0,
+  "maxY": 110,
+  "steps": [
+   {
+    "frames": 650,
+    "keys": []
+   },
+   {
+    "frames": 4,
+    "keys": [
+     "START"
+    ]
+   },
+   {
+    "frames": 250,
+    "keys": []
+   }
+  ]
+ },
+ "menu": [
+  {
+   "addr": "0x4000000",
+   "mask": "0xFFFF",
+   "size": 2,
+   "value": "0x3740"
+  },
+  {
+   "addr": "0x400000C",
+   "mask": "0xFFFF",
+   "size": 2,
+   "value": "0x1F0A"
+  }
+ ],
+ "pages": true,
+ "stillPick": "STILL_FIRST",
+ "title": "Summon Night: Swordcraft Story 2"
+}

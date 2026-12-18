@@ -1,0 +1,22 @@
+{
+ "code": "A3XJ",
+ "format": 2,
+ "memShift": 0,
+ "patch": {
+  "logo.edgeClear": [
+   5133886,
+   null,
+   null,
+   8423527
+  ],
+  "logo.edgeClear.0": 5133886,
+  "logo.edgeClear.3": 8423527,
+  "logo.layers": 6,
+  "logo.maxY": 136,
+  "logo.objMaxY": 1,
+  "logo.wait": 700
+ },
+ "patchNoShift": [],
+ "title": "Mega Man Battle Network 3",
+ "variantOf": "../US/mega-man-battle-network-3.json"
+}

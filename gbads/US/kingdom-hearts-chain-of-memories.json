@@ -1,0 +1,74 @@
+{
+ "codes": [
+  "B8CE"
+ ],
+ "combat": [
+  {
+   "addr": "0x2039DD7",
+   "mask": "0xFF",
+   "size": 1,
+   "value": "0x2"
+  }
+ ],
+ "combatOr": [
+  {
+   "addr": "0x4000000",
+   "mask": "0x7",
+   "size": 2,
+   "value": "0x2"
+  }
+ ],
+ "compose": {
+  "@fn": "khc_compose"
+ },
+ "crop": {
+  "h": 160,
+  "w": 240,
+  "x": 0,
+  "y": 0
+ },
+ "format": 2,
+ "live": [
+  {
+   "addr": "0x2039DD4",
+   "mask": "0xFFFFFFFF",
+   "size": 4,
+   "value": "0x0"
+  },
+  {
+   "addr": "0xF0000040",
+   "mask": "0xFF",
+   "size": 4,
+   "value": "0x0"
+  }
+ ],
+ "logo": {
+  "layer": 2,
+  "maxY": 160,
+  "wait": 700
+ },
+ "menu": [
+  {
+   "addr": "0xF0000040",
+   "mask": "0xFF",
+   "size": 4,
+   "value": "0x1"
+  }
+ ],
+ "title": "Kingdom Hearts: Chain of Memories",
+ "variants": [
+  {
+   "code": "B8CP",
+   "memShift": 0,
+   "patchFn": "khc_eur"
+  },
+  {
+   "code": "B8CJ",
+   "memShift": 0,
+   "patchFn": "khc_jpn"
+  }
+ ],
+ "virt": {
+  "@fn": "khc_virt"
+ }
+}

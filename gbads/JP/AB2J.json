@@ -1,0 +1,17 @@
+{
+ "code": "AB2J",
+ "format": 2,
+ "memShift": 0,
+ "patch": {
+  "logo.layers": 24,
+  "logo.steps": [
+   {
+    "frames": 4100,
+    "keys": []
+   }
+  ]
+ },
+ "patchNoShift": [],
+ "title": "Breath of Fire II",
+ "variantOf": "../US/breath-of-fire-ii.json"
+}

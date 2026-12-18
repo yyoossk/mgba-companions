@@ -1,0 +1,17 @@
+{
+ "code": "BNCJ",
+ "format": 2,
+ "memShift": 0,
+ "patch": {
+  "logo.maxY": 120,
+  "logo.steps": [
+   {
+    "frames": 760,
+    "keys": []
+   }
+  ]
+ },
+ "patchNoShift": [],
+ "title": "The Nightmare Before Christmas: The Pumpkin King",
+ "variantOf": "../US/the-nightmare-before-christmas-the-pumpkin-king.json"
+}

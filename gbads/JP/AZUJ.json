@@ -1,0 +1,17 @@
+{
+ "code": "AZUJ",
+ "format": 2,
+ "memShift": 0,
+ "patch": {
+  "logo.mask": "logoMaskSFA3J",
+  "logo.steps": [
+   {
+    "frames": 1000,
+    "keys": []
+   }
+  ]
+ },
+ "patchNoShift": [],
+ "title": "Street Fighter Alpha 3",
+ "variantOf": "../US/street-fighter-alpha-3.json"
+}

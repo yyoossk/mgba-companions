@@ -1,0 +1,18 @@
+{
+ "code": "A6BP",
+ "format": 2,
+ "memShift": 0,
+ "patch": {
+  "logo.edgeClear": [
+   12169661,
+   null,
+   null,
+   14342878
+  ],
+  "logo.edgeClear.0": 12169661,
+  "logo.edgeClear.3": 14342878
+ },
+ "patchNoShift": [],
+ "title": "Mega Man Battle Network 3",
+ "variantOf": "../US/mega-man-battle-network-3.json"
+}

@@ -1,0 +1,189 @@
+{
+ "codes": [
+  "BFTJ"
+ ],
+ "format": 2,
+ "hud": {
+  "emptyIsOff": true,
+  "map": [
+   0,
+   88,
+   63,
+   159
+  ],
+  "mapAt": [
+   2,
+   120,
+   159,
+   882,
+   654
+  ],
+  "moves": [
+   {
+    "how": "L",
+    "ifTile": 666,
+    "toGame": true,
+    "vhow": "B",
+    "x": 4,
+    "x0": 0,
+    "x1": 100,
+    "y": 155,
+    "y0": 0,
+    "y1": 12
+   },
+   {
+    "how": "C",
+    "vhow": "T",
+    "x": 120,
+    "x0": 150,
+    "x1": 239,
+    "y": 2,
+    "y0": 0,
+    "y1": 11
+   },
+   {
+    "how": "L",
+    "vhow": "T",
+    "x": 2,
+    "x0": 0,
+    "x1": 100,
+    "y": 2,
+    "y0": 13,
+    "y1": 30
+   },
+   {
+    "how": 0,
+    "vhow": "T",
+    "x": 0,
+    "x0": 150,
+    "x1": 239,
+    "y": 2,
+    "y0": 12,
+    "y1": 56
+   }
+  ],
+  "objs": [
+   {
+    "palMask": 32768,
+    "prio": 0,
+    "tileMax": 668,
+    "tileMin": 655,
+    "x0": -16,
+    "x1": 100,
+    "y0": -16,
+    "y1": 20
+   },
+   {
+    "palMask": 49152,
+    "prio": 0,
+    "tileMax": 980,
+    "tileMin": 970,
+    "x0": -16,
+    "x1": 100,
+    "y0": -16,
+    "y1": 20
+   },
+   {
+    "palMask": 12288,
+    "prio": 0,
+    "tileMax": 357,
+    "tileMin": 339,
+    "x0": 150,
+    "x1": 239,
+    "y0": -16,
+    "y1": 12
+   },
+   {
+    "palMask": 16384,
+    "prio": 0,
+    "tileMax": 1016,
+    "tileMin": 992,
+    "x0": 150,
+    "x1": 239,
+    "y0": -16,
+    "y1": 12
+   },
+   {
+    "palMask": 32768,
+    "prio": 0,
+    "tileMax": 620,
+    "tileMin": 620,
+    "x0": 190,
+    "x1": 239,
+    "y0": 30,
+    "y1": 56
+   },
+   {
+    "palMask": 16384,
+    "prio": 0,
+    "tileMax": 980,
+    "tileMin": 970,
+    "x0": 190,
+    "x1": 239,
+    "y0": 30,
+    "y1": 56
+   },
+   {
+    "palMask": 32768,
+    "prio": 0,
+    "tileMax": 882,
+    "tileMin": 882,
+    "x0": -64,
+    "x1": 64,
+    "y0": 88,
+    "y1": 150
+   },
+   {
+    "prio": 0,
+    "tileMax": 654,
+    "tileMin": 654,
+    "x0": -16,
+    "x1": 64,
+    "y0": 88,
+    "y1": 159
+   }
+  ],
+  "offTile": 308,
+  "on": [
+   {
+    "addr": "0x4000000",
+    "mask": "0xFFFF",
+    "size": 2,
+    "value": "0x3C62"
+   },
+   {
+    "addr": "0x2018EDB",
+    "mask": "0xFF",
+    "size": 1,
+    "value": "0xFF"
+   }
+  ],
+  "stay": [
+   {
+    "addr": "0x4000000",
+    "mask": "0xFFFF",
+    "size": 2,
+    "value": "0x3C62"
+   },
+   {
+    "addr": "0x2018EDB",
+    "alt": "0x1",
+    "hasAlt": true,
+    "mask": "0xFF",
+    "size": 1,
+    "value": "0x0"
+   }
+  ]
+ },
+ "logo": {
+  "layer": 2,
+  "steps": [
+   {
+    "frames": 1400,
+    "keys": []
+   }
+  ]
+ },
+ "logoOnly": true,
+ "title": "F-Zero Climax"
+}

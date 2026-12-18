@@ -1,0 +1,43 @@
+{
+ "code": "ANQP",
+ "format": 2,
+ "memShift": 0,
+ "patch": {
+  "hud.alt.on.2.addr": "p",
+  "hud.alt.onOr.0.1.addr": "0x3005310",
+  "hud.backdropWhen.0.addr": "0x3004BE0",
+  "logo.steps": [
+   {
+    "frames": 400,
+    "keys": []
+   },
+   {
+    "frames": 4,
+    "keys": [
+     "A"
+    ]
+   },
+   {
+    "frames": 1200,
+    "keys": []
+   },
+   {
+    "frames": 4,
+    "keys": [
+     "START"
+    ]
+   },
+   {
+    "frames": 200,
+    "keys": []
+   }
+  ]
+ },
+ "patchNoShift": [
+  "hud.alt.onOr.0.1.addr",
+  "hud.alt.on.2.addr",
+  "hud.backdropWhen.0.addr"
+ ],
+ "title": "Nicktoons Racing",
+ "variantOf": "../US/nicktoons-racing.json"
+}

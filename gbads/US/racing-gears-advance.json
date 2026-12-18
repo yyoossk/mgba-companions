@@ -1,0 +1,141 @@
+{
+ "codes": [
+  "BRAE"
+ ],
+ "format": 2,
+ "hud": {
+  "bgMask": 1,
+  "black": true,
+  "emptyIsOff": true,
+  "layout": [
+   {
+    "addr": "0x600F800",
+    "mask": "0xF3FF",
+    "size": 2,
+    "value": "0xE2ED"
+   },
+   {
+    "addr": "0x600FCC0",
+    "mask": "0xF3FF",
+    "size": 2,
+    "value": "0xE2E5"
+   }
+  ],
+  "map": [
+   4,
+   84,
+   75,
+   151
+  ],
+  "mapFit": [
+   0,
+   16,
+   239,
+   151
+  ],
+  "moves": [
+   {
+    "how": 0,
+    "toGame": true,
+    "vhow": 0,
+    "x": 0,
+    "x0": 0,
+    "x1": 239,
+    "y": 0,
+    "y0": 16,
+    "y1": 83
+   },
+   {
+    "how": 0,
+    "toGame": true,
+    "vhow": 0,
+    "x": 0,
+    "x0": 76,
+    "x1": 239,
+    "y": 0,
+    "y0": 84,
+    "y1": 151
+   },
+   {
+    "how": 0,
+    "toGame": true,
+    "vhow": 0,
+    "x": 0,
+    "x0": 64,
+    "x1": 178,
+    "y": 0,
+    "y0": 152,
+    "y1": 159
+   },
+   {
+    "how": 0,
+    "toGame": true,
+    "vhow": 0,
+    "x": 0,
+    "x0": 0,
+    "x1": 3,
+    "y": 0,
+    "y0": 84,
+    "y1": 151
+   }
+  ],
+  "objs": [
+   {
+    "palMask": 1,
+    "prio": 0,
+    "shapes": 1,
+    "tagged": 0,
+    "tileMax": 957,
+    "tileMin": 942,
+    "x0": -64,
+    "x1": 96,
+    "y0": 64,
+    "y1": 159
+   }
+  ],
+  "on": [
+   {
+    "addr": "0x4000000",
+    "mask": "0x7",
+    "size": 2,
+    "value": "0x0"
+   },
+   {
+    "addr": "0x4000008",
+    "mask": "0x1F0F",
+    "size": 2,
+    "value": "0x1F08"
+   },
+   {
+    "addr": "0x600F800",
+    "mask": "0xF3FF",
+    "size": 2,
+    "value": "0xE2ED"
+   },
+   {
+    "addr": "0x600FCC0",
+    "mask": "0xF3FF",
+    "size": 2,
+    "value": "0xE2E5"
+   }
+  ]
+ },
+ "logo": {
+  "mask": "logoMaskRGA",
+  "steps": [
+   {
+    "frames": 900,
+    "keys": []
+   }
+  ]
+ },
+ "logoOnly": true,
+ "title": "Racing Gears Advance",
+ "variants": [
+  {
+   "code": "BRAP",
+   "memShift": 0,
+   "patchFn": "rga_eur"
+  }
+ ]
+}

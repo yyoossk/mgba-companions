@@ -1,0 +1,12 @@
+{
+ "code": "BGW1",
+ "format": 2,
+ "memShift": 0,
+ "patch": {
+  "title": "Game Boy Wars Advance 1+2: Game Boy Wars Advance"
+ },
+ "patchNoShift": [],
+ "patchRaw": "gbw1",
+ "title": "Advance Wars",
+ "variantOf": "../US/advance-wars.json"
+}

@@ -1,0 +1,245 @@
+{
+ "codes": [
+  "AKWE",
+  "AKWP"
+ ],
+ "format": 2,
+ "hud": {
+  "backdrop": 10,
+  "backdropHud": true,
+  "backdropRows": 40,
+  "backdropWhen": [
+   {
+    "addr": "0x201BF26",
+    "mask": "0xFFFF",
+    "size": 2,
+    "value": "0x0"
+   }
+  ],
+  "bgMask": 1,
+  "black": true,
+  "layout": [
+   {
+    "addr": "0x600792C",
+    "mask": "0xFFFF",
+    "size": 2,
+    "value": "0xD071"
+   },
+   {
+    "addr": "0x60078CC",
+    "mask": "0xFFFF",
+    "size": 2,
+    "value": "0xD074"
+   }
+  ],
+  "map": [
+   176,
+   36,
+   239,
+   115
+  ],
+  "mapFit": [
+   42,
+   13,
+   239,
+   159
+  ],
+  "moves": [
+   {
+    "how": 0,
+    "toGame": true,
+    "vhow": 0,
+    "x": 0,
+    "x0": 0,
+    "x1": 134,
+    "y": 0,
+    "y0": 0,
+    "y1": 35
+   },
+   {
+    "how": 0,
+    "toGame": true,
+    "vhow": 0,
+    "x": 0,
+    "x0": 72,
+    "x1": 165,
+    "y": 0,
+    "y0": 36,
+    "y1": 95
+   },
+   {
+    "how": 0,
+    "toGame": true,
+    "vhow": "B",
+    "x": 0,
+    "x0": 176,
+    "x1": 239,
+    "y": 155,
+    "y0": 116,
+    "y1": 159
+   },
+   {
+    "how": "L",
+    "vhow": "T",
+    "x": 4,
+    "x0": 36,
+    "x1": 95,
+    "y": 0,
+    "y0": 132,
+    "y1": 159
+   },
+   {
+    "how": "C",
+    "vhow": "T",
+    "x": 108,
+    "x0": 176,
+    "x1": 235,
+    "y": 0,
+    "y0": 18,
+    "y1": 35
+   },
+   {
+    "how": "L",
+    "toGame": true,
+    "vhow": "B",
+    "x": 8,
+    "x0": 38,
+    "x1": 104,
+    "y": 155,
+    "y0": 78,
+    "y1": 131
+   }
+  ],
+  "objs": [
+   {
+    "prio": 0,
+    "tileMax": 447,
+    "tileMin": 416,
+    "x0": 0,
+    "x1": 32,
+    "y0": 20,
+    "y1": 159
+   },
+   {
+    "prio": 0,
+    "tileMax": 995,
+    "tileMin": 990,
+    "x0": 168,
+    "x1": 239,
+    "y0": 28,
+    "y1": 130
+   },
+   {
+    "prio": 0,
+    "tileMax": 1023,
+    "tileMin": 992,
+    "x0": 128,
+    "x1": 144,
+    "y0": 20,
+    "y1": 159
+   },
+   {
+    "palMask": 4,
+    "prio": 0,
+    "tileMax": 451,
+    "tileMin": 448,
+    "x0": 0,
+    "x1": 32,
+    "y0": 20,
+    "y1": 159
+   },
+   {
+    "palMask": 8192,
+    "prio": 0,
+    "tileMax": 463,
+    "tileMin": 448,
+    "x0": 0,
+    "x1": 16,
+    "y0": 0,
+    "y1": 16
+   },
+   {
+    "prio": 0,
+    "tileMax": 1023,
+    "tileMin": 996,
+    "x0": 24,
+    "x1": 44,
+    "y0": 76,
+    "y1": 116
+   }
+  ],
+  "offAfter": [
+   {
+    "addr": "0x600792C",
+    "mask": "0xFFFF",
+    "size": 2,
+    "value": "0xD000"
+   },
+   {
+    "addr": "0x60012A0",
+    "mask": "0xFFFFFFFF",
+    "size": 4,
+    "value": "0x8888EEEE"
+   }
+  ],
+  "on": [
+   {
+    "addr": "0x4000000",
+    "mask": "0x7",
+    "size": 2,
+    "value": "0x1"
+   },
+   {
+    "addr": "0x4000008",
+    "mask": "0xFFFF",
+    "size": 2,
+    "value": "0xF00"
+   },
+   {
+    "addr": "0x600792C",
+    "mask": "0xFFFF",
+    "size": 2,
+    "value": "0xD071"
+   }
+  ],
+  "redraw": true,
+  "stay": [
+   {
+    "addr": "0x4000000",
+    "mask": "0x7",
+    "size": 2,
+    "value": "0x1"
+   },
+   {
+    "addr": "0x4000008",
+    "mask": "0xFFFF",
+    "size": 2,
+    "value": "0xF00"
+   }
+  ]
+ },
+ "logo": {
+  "holes": [
+   {
+    "x0": 211,
+    "x1": 235,
+    "y0": 88,
+    "y1": 103
+   }
+  ],
+  "layer": 0,
+  "maxY": 125,
+  "pressStart": true,
+  "wait": 720,
+  "wait2": 60
+ },
+ "logoOnly": true,
+ "title": "Konami Krazy Racers",
+ "variants": [
+  {
+   "code": "AKWJ",
+   "memShift": 0,
+   "patchFn": "kkr_jpn"
+  }
+ ]
+}

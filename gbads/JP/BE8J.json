@@ -1,0 +1,26 @@
+{
+ "code": "BE8J",
+ "format": 2,
+ "memShift": 0,
+ "patch": {
+  "logo.steps": [
+   {
+    "frames": 400,
+    "keys": []
+   },
+   {
+    "frames": 4,
+    "keys": [
+     "START"
+    ]
+   },
+   {
+    "frames": 90,
+    "keys": []
+   }
+  ]
+ },
+ "patchNoShift": [],
+ "title": "Fire Emblem: The Sacred Stones",
+ "variantOf": "../US/fire-emblem-the-sacred-stones.json"
+}

@@ -1,0 +1,74 @@
+{
+ "altHere": {
+  "@fn": "hm_alt_here"
+ },
+ "codes": [
+  "BFGE"
+ ],
+ "compose": {
+  "@fn": "hm_compose"
+ },
+ "crop": {
+  "h": 160,
+  "w": 240,
+  "x": 0,
+  "y": 0
+ },
+ "format": 2,
+ "interval": 30,
+ "live": [
+  {
+   "addr": "0xF0000001",
+   "mask": "0xFF",
+   "size": 4,
+   "value": "0x0"
+  }
+ ],
+ "logo": {
+  "hide": [
+   {
+    "palMask": 136,
+    "prio": -1,
+    "tileMax": 851,
+    "tileMin": 784,
+    "x0": 0,
+    "x1": 64,
+    "y0": 40,
+    "y1": 110
+   },
+   {
+    "palMask": 256,
+    "prio": -1,
+    "tileMax": 783,
+    "tileMin": 768,
+    "x0": 90,
+    "x1": 130,
+    "y0": 100,
+    "y1": 130
+   }
+  ],
+  "layer": 4,
+  "maxY": 104,
+  "wait": 1000
+ },
+ "menu": [
+  {
+   "addr": "0xF0000001",
+   "mask": "0xFF",
+   "size": 4,
+   "value": "0x1"
+  }
+ ],
+ "onPress": true,
+ "title": "Harvest Moon: More Friends of Mineral Town",
+ "variants": [
+  {
+   "code": "BFGJ",
+   "memShift": 0,
+   "patchFn": "mfm_jpn"
+  }
+ ],
+ "virt": {
+  "@fn": "hm_virt"
+ }
+}

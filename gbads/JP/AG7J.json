@@ -1,0 +1,21 @@
+{
+ "code": "AG7J",
+ "format": 2,
+ "memShift": 0,
+ "patch": {
+  "hud.backdropWhen.0.addr": "0x30054F8",
+  "hud.freeze.0.addr": "0x3005BDC",
+  "hud.on.2.addr": "0x30011D0",
+  "logo": {
+   "mask": "logoMaskGT1J",
+   "wait": 720
+  }
+ },
+ "patchNoShift": [
+  "hud.on.2.addr",
+  "hud.freeze.0.addr",
+  "hud.backdropWhen.0.addr"
+ ],
+ "title": "GT Advance Championship Racing",
+ "variantOf": "../US/gt-advance-championship-racing.json"
+}

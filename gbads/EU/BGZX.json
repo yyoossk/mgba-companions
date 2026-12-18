@@ -1,0 +1,27 @@
+{
+ "code": "BGZX",
+ "format": 2,
+ "memShift": 0,
+ "patch": {
+  "logo.steps": [
+   {
+    "frames": 1000,
+    "keys": []
+   },
+   {
+    "frames": 4,
+    "keys": [
+     "A"
+    ]
+   },
+   {
+    "frames": 200,
+    "keys": []
+   }
+  ]
+ },
+ "patchNoShift": [],
+ "patchRaw": "mdg_lang",
+ "title": "Madagascar",
+ "variantOf": "../US/madagascar.json"
+}

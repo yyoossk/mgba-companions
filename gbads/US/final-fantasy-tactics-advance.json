@@ -1,0 +1,124 @@
+{
+ "captureHide": [
+  {
+   "prio": 0,
+   "tileMax": 455,
+   "tileMin": 452,
+   "x0": 200,
+   "x1": 239,
+   "y0": 30,
+   "y1": 70
+  },
+  {
+   "prio": 3,
+   "tileMax": 471,
+   "tileMin": 464,
+   "x0": 90,
+   "x1": 130,
+   "y0": 50,
+   "y1": 76
+  }
+ ],
+ "codes": [
+  "AFXE"
+ ],
+ "combat": [
+  {
+   "addr": "0xF0000010",
+   "mask": "0xFF",
+   "size": 4,
+   "value": "0x2"
+  }
+ ],
+ "composePages": {
+  "@fn": "ft_compose"
+ },
+ "crop": {
+  "h": 160,
+  "w": 240,
+  "x": 0,
+  "y": 0
+ },
+ "format": 2,
+ "hud": {
+  "logoAlways": true,
+  "logoUnder": true,
+  "mapClear": 4281869336,
+  "on": [
+   {
+    "addr": "0xF0000012",
+    "mask": "0xFF",
+    "size": 4,
+    "value": "0x1"
+   }
+  ],
+  "overMap": true
+ },
+ "live": [
+  {
+   "addr": "0xF0000011",
+   "mask": "0xFF",
+   "size": 4,
+   "value": "0x1"
+  }
+ ],
+ "logo": {
+  "layers": 6,
+  "maxY": 72,
+  "pressStart": true,
+  "wait": 400,
+  "wait2": 200
+ },
+ "menu": [
+  {
+   "addr": "0xF0000012",
+   "mask": "0xFF",
+   "size": 4,
+   "value": "0x0"
+  }
+ ],
+ "pages": true,
+ "room": [
+  {
+   "addr": "0x200F6A4",
+   "mask": "0xFFFF",
+   "size": 2,
+   "value": "0x0"
+  },
+  {
+   "addr": "0x200F5C6",
+   "mask": "0xFF",
+   "size": 1,
+   "value": "0x0"
+  },
+  {
+   "addr": "0xF0000013",
+   "mask": "0xFFFFFFFF",
+   "size": 4,
+   "value": "0x0"
+  },
+  {
+   "addr": "0xF0000015",
+   "mask": "0xFFFFFFFF",
+   "size": 4,
+   "value": "0x0"
+  }
+ ],
+ "stillPick": "STILL_FIRST",
+ "title": "Final Fantasy Tactics Advance",
+ "variants": [
+  {
+   "code": "AFXP",
+   "memShift": 0,
+   "patchFn": "ffta_eur"
+  },
+  {
+   "code": "AFXJ",
+   "memShift": 0,
+   "patchFn": "ffta_jpn"
+  }
+ ],
+ "virt": {
+  "@fn": "ft_virt"
+ }
+}

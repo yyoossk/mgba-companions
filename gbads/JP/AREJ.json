@@ -1,0 +1,13 @@
+{
+ "code": "AREJ",
+ "format": 2,
+ "memShift": 0,
+ "patch": {
+  "logo.edgeClear.0": 5420543,
+  "logo.maxY": 160,
+  "logo.rev": 1
+ },
+ "patchNoShift": [],
+ "title": "Mega Man Battle Network",
+ "variantOf": "../US/mega-man-battle-network.json"
+}

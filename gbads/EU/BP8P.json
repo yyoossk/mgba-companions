@@ -1,0 +1,13 @@
+{
+ "code": "BP8P",
+ "format": 2,
+ "memShift": 0,
+ "patch": {
+  "tall.live.carry.plain.0.addr": "0x30023B4"
+ },
+ "patchNoShift": [
+  "tall.live.carry.plain.0.addr"
+ ],
+ "title": "Pac-Man Pinball Advance",
+ "variantOf": "../US/pac-man-pinball-advance.json"
+}

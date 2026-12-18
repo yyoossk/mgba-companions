@@ -1,7 +1,22 @@
 {
- "format": 1,
- "variantOf": "../US/castlevania-aria-of-sorrow.json",
  "code": "A2CP",
+ "format": 2,
  "memShift": 0,
- "title": "Castlevania: Aria of Sorrow"
+ "patch": {
+  "logo.steps": [
+   {
+    "frames": 60,
+    "keys": []
+   },
+   {
+    "frames": 4,
+    "keys": [
+     "A"
+    ]
+   }
+  ]
+ },
+ "patchNoShift": [],
+ "title": "Castlevania: Aria of Sorrow",
+ "variantOf": "../US/castlevania-aria-of-sorrow.json"
 }

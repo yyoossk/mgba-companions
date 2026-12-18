@@ -1,0 +1,53 @@
+{
+ "code": "RZWJ",
+ "format": 2,
+ "memShift": 0,
+ "patch": {
+  "logo.edgeClear.0": 13030912,
+  "logo.maxY": 139,
+  "logo.rev": 1,
+  "logo.steps": [
+   {
+    "frames": 100,
+    "keys": []
+   },
+   {
+    "frames": 4,
+    "keys": [
+     "A"
+    ]
+   },
+   {
+    "frames": 36,
+    "keys": []
+   },
+   {
+    "frames": 4,
+    "keys": [
+     "A"
+    ]
+   },
+   {
+    "frames": 36,
+    "keys": []
+   },
+   {
+    "frames": 4,
+    "keys": [
+     "A"
+    ]
+   },
+   {
+    "frames": 36,
+    "keys": []
+   },
+   {
+    "frames": 100,
+    "keys": []
+   }
+  ]
+ },
+ "patchNoShift": [],
+ "title": "WarioWare: Twisted!",
+ "variantOf": "../US/warioware-twisted.json"
+}

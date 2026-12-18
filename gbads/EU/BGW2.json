@@ -1,0 +1,12 @@
+{
+ "code": "BGW2",
+ "format": 2,
+ "memShift": 0,
+ "patch": {
+  "title": "Game Boy Wars Advance 1+2: Game Boy Wars Advance 2"
+ },
+ "patchNoShift": [],
+ "patchRaw": "gbw2",
+ "title": "Advance Wars 2: Black Hole Rising",
+ "variantOf": "../US/advance-wars-2-black-hole-rising.json"
+}

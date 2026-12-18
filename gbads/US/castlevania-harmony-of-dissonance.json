@@ -1,1 +1,76 @@
-{"animFrames":8,"animStep":3,"bgColor":"0x000000","codes":["ACHE"],"crop":{"h":160,"w":240,"x":0,"y":0},"format":1,"maxDiff":160,"mem":[{"addr":"0x03002B28","mask":"0xFF","size":1,"value":"0x02"}],"minForeground":12,"minProbes":3,"open":[{"frames":4,"keys":["SELECT"]}],"probes":[{"rgb":"0x000000","x":1,"y":1},{"rgb":"0x000000","x":238,"y":158},{"rgb":"0x000000","x":1,"y":158},{"rgb":"0x000000","x":120,"y":1}],"settleMax":150,"stableFrames":3,"title":"Castlevania: Harmony of Dissonance","tolerance":8,"variants":[{"code":"ACHP","memShift":0},{"code":"ACHJ","memShift":-48}]}
+{
+ "animCycle": 64,
+ "animFrames": 8,
+ "animStep": 3,
+ "bgColor": "0x0",
+ "codes": [
+  "ACHE"
+ ],
+ "crop": {
+  "h": 160,
+  "w": 240,
+  "x": 0,
+  "y": 0
+ },
+ "format": 2,
+ "logo": {
+  "layer": 1,
+  "maxY": 130,
+  "wait": 1700
+ },
+ "maxDiff": 160,
+ "mem": [
+  {
+   "addr": "0x3002B28",
+   "mask": "0xFF",
+   "size": 1,
+   "value": "0x2"
+  }
+ ],
+ "minForeground": 12,
+ "minProbes": 3,
+ "open": [
+  {
+   "frames": 4,
+   "keys": [
+    "SELECT"
+   ]
+  }
+ ],
+ "probes": [
+  {
+   "rgb": "0x0",
+   "x": 1,
+   "y": 1
+  },
+  {
+   "rgb": "0x0",
+   "x": 238,
+   "y": 158
+  },
+  {
+   "rgb": "0x0",
+   "x": 1,
+   "y": 158
+  },
+  {
+   "rgb": "0x0",
+   "x": 120,
+   "y": 1
+  }
+ ],
+ "settleMax": 150,
+ "stableFrames": 3,
+ "title": "Castlevania: Harmony of Dissonance",
+ "tolerance": 8,
+ "variants": [
+  {
+   "code": "ACHP",
+   "memShift": 0
+  },
+  {
+   "code": "ACHJ",
+   "memShift": -48
+  }
+ ]
+}

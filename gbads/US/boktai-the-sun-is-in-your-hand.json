@@ -1,0 +1,149 @@
+{
+ "codes": [
+  "U3IE"
+ ],
+ "compose": {
+  "@fn": "bt_compose"
+ },
+ "crop": {
+  "h": 160,
+  "w": 240,
+  "x": 0,
+  "y": 0
+ },
+ "format": 2,
+ "live": [
+  {
+   "addr": "0x2001B3A",
+   "mask": "0xFF",
+   "size": 1,
+   "value": "0x0"
+  }
+ ],
+ "logo": {
+  "edgeClear": [
+   9200458,
+   13012067,
+   8081994,
+   14591298
+  ],
+  "layers": 24,
+  "maxY": 120,
+  "rev": 1,
+  "steps": [
+   {
+    "frames": 600,
+    "keys": []
+   },
+   {
+    "frames": 3,
+    "keys": [
+     "A"
+    ]
+   },
+   {
+    "frames": 90,
+    "keys": []
+   },
+   {
+    "frames": 3,
+    "keys": [
+     "A"
+    ]
+   },
+   {
+    "frames": 90,
+    "keys": []
+   },
+   {
+    "frames": 3,
+    "keys": [
+     "A"
+    ]
+   },
+   {
+    "frames": 90,
+    "keys": []
+   },
+   {
+    "frames": 3,
+    "keys": [
+     "A"
+    ]
+   },
+   {
+    "frames": 90,
+    "keys": []
+   },
+   {
+    "frames": 3,
+    "keys": [
+     "A"
+    ]
+   },
+   {
+    "frames": 90,
+    "keys": []
+   },
+   {
+    "frames": 3,
+    "keys": [
+     "A"
+    ]
+   },
+   {
+    "frames": 90,
+    "keys": []
+   },
+   {
+    "frames": 3,
+    "keys": [
+     "A"
+    ]
+   },
+   {
+    "frames": 90,
+    "keys": []
+   },
+   {
+    "frames": 3,
+    "keys": [
+     "A"
+    ]
+   },
+   {
+    "frames": 90,
+    "keys": []
+   },
+   {
+    "frames": 3,
+    "keys": [
+     "START"
+    ]
+   },
+   {
+    "frames": 1100,
+    "keys": []
+   }
+  ]
+ },
+ "menu": [
+  {
+   "addr": "0x2001B38",
+   "mask": "0xFF",
+   "size": 1,
+   "value": "0x0"
+  }
+ ],
+ "title": "Boktai: The Sun Is in Your Hand",
+ "variants": [
+  {
+   "code": "U3IP",
+   "memShift": 0
+  },
+  {
+   "code": "U3IJ",
+   "memShift": 0
+  }
+ ]
+}

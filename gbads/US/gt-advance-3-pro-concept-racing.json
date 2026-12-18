@@ -1,0 +1,159 @@
+{
+ "codes": [
+  "A2GE",
+  "A2GP"
+ ],
+ "format": 2,
+ "hud": {
+  "bgPrioBelow": 1,
+  "black": true,
+  "emptyIsOff": true,
+  "freeze": [
+   {
+    "addr": "0x203EE58",
+    "mask": "0x20",
+    "size": 1,
+    "value": "0x20"
+   }
+  ],
+  "map": [
+   0,
+   16,
+   63,
+   79
+  ],
+  "mapAt": [
+   2,
+   120,
+   140
+  ],
+  "moves": [
+   {
+    "how": "L",
+    "toGame": true,
+    "vhow": 0,
+    "x": 0,
+    "x0": 119,
+    "x1": 183,
+    "y": 0,
+    "y0": 0,
+    "y1": 20
+   },
+   {
+    "how": 0,
+    "toGame": true,
+    "vhow": 0,
+    "x": 0,
+    "x0": 150,
+    "x1": 239,
+    "y": 0,
+    "y0": 100,
+    "y1": 159
+   }
+  ],
+  "objs": [
+   {
+    "palMask": 24576,
+    "prio": 0,
+    "tileMax": 1023,
+    "tileMin": 800,
+    "x0": -8,
+    "x1": 239,
+    "y0": -8,
+    "y1": 8
+   },
+   {
+    "palMask": 2048,
+    "prio": 0,
+    "tileMax": 799,
+    "tileMin": 700,
+    "x0": -72,
+    "x1": 72,
+    "y0": 8,
+    "y1": 80
+   },
+   {
+    "palMask": 4096,
+    "prio": 0,
+    "tileMax": 807,
+    "tileMin": 800,
+    "x0": -72,
+    "x1": 72,
+    "y0": 8,
+    "y1": 88
+   },
+   {
+    "palMask": 24576,
+    "prio": 0,
+    "tileMax": 1023,
+    "tileMin": 400,
+    "x0": -8,
+    "x1": 149,
+    "y0": 130,
+    "y1": 168
+   },
+   {
+    "palMask": 24576,
+    "prio": 0,
+    "tileMax": 1023,
+    "tileMin": 800,
+    "x0": 150,
+    "x1": 239,
+    "y0": 100,
+    "y1": 168
+   }
+  ],
+  "on": [
+   {
+    "addr": "0x4000000",
+    "mask": "0x7",
+    "size": 2,
+    "value": "0x1"
+   },
+   {
+    "addr": "0x400000A",
+    "mask": "0xFFFF",
+    "size": 2,
+    "value": "0x5E48"
+   }
+  ]
+ },
+ "logo": {
+  "mask": "logoMaskGT3",
+  "steps": [
+   {
+    "frames": 720,
+    "keys": []
+   },
+   {
+    "frames": 4,
+    "keys": [
+     "START"
+    ]
+   },
+   {
+    "frames": 68,
+    "keys": []
+   },
+   {
+    "frames": 4,
+    "keys": [
+     "A"
+    ]
+   },
+   {
+    "frames": 250,
+    "keys": []
+   }
+  ]
+ },
+ "logoOnly": true,
+ "title": "GT Advance 3: Pro Concept Racing",
+ "variants": [
+  {
+   "code": "A2GJ",
+   "memShift": 0,
+   "patchFn": "gt3_jpn"
+  }
+ ]
+}
