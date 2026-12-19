@@ -2,7 +2,19 @@
  "code": "B24J",
  "format": 2,
  "memShift": 0,
- "patchRaw": "pmd_jpn",
+ "patch": {
+  "hud.alt.on.0.addr": "0x203AC88",
+  "hud.keep.0.addr": "0x203AC88",
+  "hud.on.0.addr": "0x203AC88",
+  "swallow.1.0.0": 33795208,
+  "swallow.1.2.0": 33730682,
+  "swallow.1.3.0": 33731644
+ },
+ "patchNoShift": [
+  "hud.on.0.addr",
+  "hud.keep.0.addr",
+  "hud.alt.on.0.addr"
+ ],
  "title": "Pokemon Mystery Dungeon: Red Rescue Team",
  "variantOf": "../US/pokemon-mystery-dungeon-red-rescue-team.json"
 }

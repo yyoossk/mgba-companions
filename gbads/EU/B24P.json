@@ -3,6 +3,11 @@
  "format": 2,
  "memShift": 0,
  "patch": {
+  "hud.alt.on.0.addr": "0x203D580",
+  "hud.freeze.1.addr": "0x202D08A",
+  "hud.keep.0.addr": "0x203D580",
+  "hud.on.0.addr": "0x203D580",
+  "hud.on.2.addr": "0x202D08A",
   "logo.steps": [
    {
     "frames": 300,
@@ -28,10 +33,18 @@
     "frames": 2000,
     "keys": []
    }
-  ]
+  ],
+  "swallow.1.0.0": 33805696,
+  "swallow.1.2.0": 33738890,
+  "swallow.1.3.0": 33739852
  },
- "patchNoShift": [],
- "patchRaw": "pmd_eur",
+ "patchNoShift": [
+  "hud.on.0.addr",
+  "hud.on.2.addr",
+  "hud.keep.0.addr",
+  "hud.freeze.1.addr",
+  "hud.alt.on.0.addr"
+ ],
  "title": "Pokemon Mystery Dungeon: Red Rescue Team",
  "variantOf": "../US/pokemon-mystery-dungeon-red-rescue-team.json"
 }

@@ -37,7 +37,12 @@
     "ringHi": 0,
     "ringLo": 0,
     "rowsAlt": 406,
-    "rowsAltOn": [],
+    "rowsAltOn": {
+     "addr": "0x3000CA7",
+     "mask": "0xFF",
+     "size": 1,
+     "value": "0x1"
+    },
     "wholeScreens": true
    },
    "nop": [

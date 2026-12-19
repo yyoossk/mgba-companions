@@ -4,13 +4,7 @@
   {
    "palMask": 0,
    "prio": -1,
-   "shapes": {
-    "@call": "LS_SHAPE",
-    "args": [
-     1,
-     2
-    ]
-   },
+   "shapes": 64,
    "tagged": 0,
    "tileMax": 1023,
    "tileMin": 0,
@@ -22,13 +16,7 @@
   {
    "palMask": 0,
    "prio": -1,
-   "shapes": {
-    "@call": "LS_SHAPE",
-    "args": [
-     0,
-     3
-    ]
-   },
+   "shapes": 8,
    "tagged": 0,
    "tileMax": 1023,
    "tileMin": 0,
@@ -40,13 +28,7 @@
   {
    "palMask": 0,
    "prio": -1,
-   "shapes": {
-    "@call": "LS_SHAPE",
-    "args": [
-     0,
-     2
-    ]
-   },
+   "shapes": 4,
    "tagged": 0,
    "tileMax": 1023,
    "tileMin": 0,
@@ -58,13 +40,7 @@
   {
    "palMask": 0,
    "prio": -1,
-   "shapes": {
-    "@call": "LS_SHAPE",
-    "args": [
-     0,
-     2
-    ]
-   },
+   "shapes": 4,
    "tagged": 0,
    "tileMax": 1023,
    "tileMin": 0,
@@ -76,13 +52,7 @@
   {
    "palMask": 0,
    "prio": -1,
-   "shapes": {
-    "@call": "LS_SHAPE",
-    "args": [
-     0,
-     2
-    ]
-   },
+   "shapes": 4,
    "tagged": 0,
    "tileMax": 1023,
    "tileMin": 0,
@@ -94,13 +64,7 @@
   {
    "palMask": 0,
    "prio": -1,
-   "shapes": {
-    "@call": "LS_SHAPE",
-    "args": [
-     2,
-     0
-    ]
-   },
+   "shapes": 256,
    "tagged": 0,
    "tileMax": 1023,
    "tileMin": 0,
@@ -112,13 +76,7 @@
   {
    "palMask": 0,
    "prio": -1,
-   "shapes": {
-    "@call": "LS_SHAPE",
-    "args": [
-     0,
-     2
-    ]
-   },
+   "shapes": 4,
    "tagged": 0,
    "tileMax": 1023,
    "tileMin": 0,
@@ -130,9 +88,7 @@
   {
    "palMask": 0,
    "prio": -1,
-   "shapes": {
-    "@expr": "(('call', 'LS_SHAPE', [2, 2]) | ('call', 'LS_SHAPE', [2, 1]))"
-   },
+   "shapes": 1536,
    "tagged": 0,
    "tileMax": 1023,
    "tileMin": 0,
@@ -144,13 +100,7 @@
   {
    "palMask": 0,
    "prio": -1,
-   "shapes": {
-    "@call": "LS_SHAPE",
-    "args": [
-     1,
-     1
-    ]
-   },
+   "shapes": 32,
    "tagged": 0,
    "tileMax": 1023,
    "tileMin": 0,
@@ -162,9 +112,7 @@
   {
    "palMask": 0,
    "prio": -1,
-   "shapes": {
-    "@expr": "(('call', 'LS_SHAPE', [0, 1]) | ('call', 'LS_SHAPE', [2, 0]))"
-   },
+   "shapes": 258,
    "tagged": 0,
    "tileMax": 1023,
    "tileMin": 0,
@@ -176,9 +124,7 @@
   {
    "palMask": 0,
    "prio": -1,
-   "shapes": {
-    "@expr": "(('call', 'LS_SHAPE', [1, 0]) | ('call', 'LS_SHAPE', [0, 1]))"
-   },
+   "shapes": 18,
    "tagged": 0,
    "tileMax": 1023,
    "tileMin": 0,
@@ -215,13 +161,7 @@
   {
    "palMask": 0,
    "prio": -1,
-   "shapes": {
-    "@call": "LS_SHAPE",
-    "args": [
-     0,
-     2
-    ]
-   },
+   "shapes": 4,
    "tagged": 0,
    "tileMax": 1023,
    "tileMin": 0,
@@ -233,13 +173,7 @@
   {
    "palMask": 0,
    "prio": -1,
-   "shapes": {
-    "@call": "LS_SHAPE",
-    "args": [
-     2,
-     0
-    ]
-   },
+   "shapes": 256,
    "tagged": 0,
    "tileMax": 1023,
    "tileMin": 0,
@@ -251,13 +185,7 @@
   {
    "palMask": 0,
    "prio": -1,
-   "shapes": {
-    "@call": "LS_SHAPE",
-    "args": [
-     0,
-     2
-    ]
-   },
+   "shapes": 4,
    "tagged": 0,
    "tileMax": 1023,
    "tileMin": 0,
@@ -269,13 +197,7 @@
   {
    "palMask": 0,
    "prio": -1,
-   "shapes": {
-    "@call": "LS_SHAPE",
-    "args": [
-     2,
-     0
-    ]
-   },
+   "shapes": 256,
    "tagged": 0,
    "tileMax": 1023,
    "tileMin": 0,
@@ -287,13 +209,7 @@
   {
    "palMask": 0,
    "prio": -1,
-   "shapes": {
-    "@call": "LS_SHAPE",
-    "args": [
-     0,
-     2
-    ]
-   },
+   "shapes": 4,
    "tagged": 0,
    "tileMax": 1023,
    "tileMin": 0,
@@ -305,13 +221,7 @@
   {
    "palMask": 0,
    "prio": -1,
-   "shapes": {
-    "@call": "LS_SHAPE",
-    "args": [
-     2,
-     0
-    ]
-   },
+   "shapes": 256,
    "tagged": 0,
    "tileMax": 1023,
    "tileMin": 0,
@@ -323,13 +233,7 @@
   {
    "palMask": 0,
    "prio": -1,
-   "shapes": {
-    "@call": "LS_SHAPE",
-    "args": [
-     0,
-     2
-    ]
-   },
+   "shapes": 4,
    "tagged": 0,
    "tileMax": 1023,
    "tileMin": 0,
@@ -341,9 +245,7 @@
   {
    "palMask": 0,
    "prio": -1,
-   "shapes": {
-    "@expr": "(('call', 'LS_SHAPE', [2, 2]) | ('call', 'LS_SHAPE', [2, 1]))"
-   },
+   "shapes": 1536,
    "tagged": 0,
    "tileMax": 1023,
    "tileMin": 0,
@@ -355,13 +257,7 @@
   {
    "palMask": 0,
    "prio": -1,
-   "shapes": {
-    "@call": "LS_SHAPE",
-    "args": [
-     1,
-     1
-    ]
-   },
+   "shapes": 32,
    "tagged": 0,
    "tileMax": 1023,
    "tileMin": 0,
@@ -373,9 +269,7 @@
   {
    "palMask": 0,
    "prio": -1,
-   "shapes": {
-    "@expr": "(('call', 'LS_SHAPE', [0, 1]) | ('call', 'LS_SHAPE', [2, 0]))"
-   },
+   "shapes": 258,
    "tagged": 0,
    "tileMax": 1023,
    "tileMin": 0,
@@ -387,9 +281,7 @@
   {
    "palMask": 0,
    "prio": -1,
-   "shapes": {
-    "@expr": "(('call', 'LS_SHAPE', [1, 0]) | ('call', 'LS_SHAPE', [0, 1]))"
-   },
+   "shapes": 18,
    "tagged": 0,
    "tileMax": 1023,
    "tileMin": 0,

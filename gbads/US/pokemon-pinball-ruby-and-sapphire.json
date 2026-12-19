@@ -9,26 +9,21 @@
   "maxY": 140,
   "wait": 1440
  },
- "logoFor": [],
+ "logoFor": [
+  {
+   "crc": "0x58C582AC",
+   "logo": {
+    "layer": 1,
+    "lightEdgeClear": true,
+    "maxY": 146,
+    "rev": 2,
+    "wait": 1440
+   },
+   "name": "Pokémon Pinball: Ruby & Sapphire PLUS"
+  }
+ ],
  "logoOnly": true,
- "nLogoFor": {
-  "@call": "COUNT",
-  "args": [
-   [
-    [
-     1489339052,
-     "PokÃ©mon Pinball: Ruby & Sapphire PLUS",
-     {
-      "layer": 1,
-      "lightEdgeClear": true,
-      "maxY": 146,
-      "rev": 2,
-      "wait": 1440
-     }
-    ]
-   ]
-  ]
- },
+ "nLogoFor": 1,
  "tall": {
   "hudBg": 1,
   "hudRow": 144,
@@ -73,7 +68,7 @@
    },
    "msg": {
     "blank": 511,
-    "map": [],
+    "map": 100671488,
     "min": 40,
     "row0": 10,
     "rows": 18

@@ -110,7 +110,7 @@
    "names": {
     "species": "speciesNamesYellowDe",
     "items": "itemNamesYellowDe",
-    "moves": null,
+    "moves": "moveDataYellowDe",
     "mapsec": "mapSecDataYellowDe"
    },
    "guideRam": {
@@ -294,7 +294,7 @@
    "names": {
     "species": "speciesNamesYellowDe",
     "items": "itemNamesYellowDe",
-    "moves": null,
+    "moves": "moveDataYellowDe",
     "mapsec": "mapSecDataYellowDe"
    },
    "guideRam": {
@@ -411,7 +411,7 @@
    "names": {
     "species": "speciesNamesYellowDe",
     "items": "itemNamesYellowDe",
-    "moves": null,
+    "moves": "moveDataYellowDe",
     "mapsec": "mapSecDataYellowDe"
    },
    "guideRam": {
@@ -450,7 +450,7 @@
    "names": {
     "species": "speciesNamesYellowEs",
     "items": "itemNamesYellowEs",
-    "moves": null,
+    "moves": "moveDataYellowEs",
     "mapsec": "mapSecDataYellowEs"
    },
    "guideRam": {
@@ -489,7 +489,7 @@
    "names": {
     "species": "speciesNamesYellowFr",
     "items": "itemNamesYellowFr",
-    "moves": null,
+    "moves": "moveDataYellowFr",
     "mapsec": "mapSecDataYellowFr"
    },
    "guideRam": {
@@ -567,7 +567,7 @@
    "names": {
     "species": "speciesNamesYellowIt",
     "items": "itemNamesYellowIt",
-    "moves": null,
+    "moves": "moveDataYellowIt",
     "mapsec": "mapSecDataYellowIt"
    },
    "guideRam": {
@@ -606,7 +606,7 @@
    "names": {
     "species": "speciesNamesYellow",
     "items": "itemNamesYellow",
-    "moves": "moveDataYellow",
+    "moves": "moveDataYellowLegacy",
     "mapsec": "mapSecDataYellow"
    },
    "guideRam": {
@@ -728,7 +728,7 @@
    "names": {
     "species": "speciesNamesCrystalDe",
     "items": "itemNamesCrystalDe",
-    "moves": null,
+    "moves": "moveDataCrystalDe",
     "mapsec": "mapSecDataCrystal"
    },
    "guide": "guides/crystal.json"
@@ -753,7 +753,7 @@
     "card": false
    },
    "names": {
-    "species": null,
+    "species": "speciesNamesCrystal",
     "items": "itemNamesCrystalLegacy",
     "moves": "moveDataCrystalLegacy",
     "mapsec": "mapSecDataCrystal"
@@ -808,7 +808,7 @@
    "names": {
     "species": "speciesNamesGoldSilverDe",
     "items": "itemNamesGoldSilverDe",
-    "moves": null,
+    "moves": "moveDataCrystalDe",
     "mapsec": "mapSecDataGoldSilver"
    }
   },
@@ -839,9 +839,9 @@
     "card": false
    },
    "names": {
-    "species": "speciesNamesCrystal",
-    "items": "itemNamesCrystal",
-    "moves": null,
+    "species": "speciesNamesPolishedCrystal",
+    "items": "itemNamesPolishedCrystal",
+    "moves": "moveDataPolishedCrystal",
     "mapsec": "mapSecDataPolishedCrystal"
    },
    "guide": "guides/polished_crystal.json"
@@ -873,9 +873,9 @@
     "card": false
    },
    "names": {
-    "species": "speciesNamesCrystal",
-    "items": "itemNamesCrystal",
-    "moves": null,
+    "species": "speciesNamesPolishedCrystal",
+    "items": "itemNamesPolishedCrystalFaithful",
+    "moves": "moveDataPolishedCrystalFaithful",
     "mapsec": "mapSecDataPolishedCrystal"
    },
    "guide": "guides/polished_crystal.json"
@@ -954,7 +954,7 @@
    "names": {
     "species": "speciesNamesGoldSilverDe",
     "items": "itemNamesGoldSilverDe",
-    "moves": null,
+    "moves": "moveDataCrystalDe",
     "mapsec": "mapSecDataGoldSilver"
    }
   },
@@ -1008,7 +1008,7 @@
    "names": {
     "species": "speciesNamesAmethystV141",
     "items": "itemNamesAmethystV141",
-    "moves": "moveData",
+    "moves": "moveDataAmethyst",
     "mapsec": "mapSecData"
    },
    "actions": "actions/amethyst_v1_4_1.json",
@@ -1035,9 +1035,9 @@
     "card": false
    },
    "names": {
-    "species": "speciesNames",
-    "items": "itemNames",
-    "moves": "moveData",
+    "species": "speciesNamesAshGray",
+    "items": "itemNamesAshGray",
+    "moves": "moveDataAshGray",
     "mapsec": "mapSecDataAshGray"
    },
    "actions": "actions/ash_gray.json",
@@ -1116,9 +1116,9 @@
     "card": false
    },
    "names": {
-    "species": "speciesNames",
-    "items": "itemNames",
-    "moves": "moveData",
+    "species": "speciesNamesClover",
+    "items": "itemNamesClover",
+    "moves": "moveDataClover",
     "mapsec": "mapSecDataClover"
    },
    "actions": "actions/clover.json",
@@ -1171,9 +1171,9 @@
     "card": false
    },
    "names": {
-    "species": "speciesNames",
-    "items": "itemNames",
-    "moves": "moveData",
+    "species": "speciesNamesEliteRedux265_3",
+    "items": "itemNamesEliteRedux265_3",
+    "moves": "moveDataEliteRedux265_3",
     "mapsec": "mapSecDataEliteRedux"
    },
    "guide": "guides/firered.json"
@@ -1198,9 +1198,9 @@
     "card": false
    },
    "names": {
-    "species": "speciesNames",
-    "items": "itemNames",
-    "moves": "moveData",
+    "species": "speciesNamesEliteRedux",
+    "items": "itemNamesEliteRedux",
+    "moves": "moveDataEliteRedux",
     "mapsec": "mapSecDataEliteRedux"
    },
    "guide": "guides/elite_redux.json"
@@ -1225,9 +1225,9 @@
     "card": false
    },
    "names": {
-    "species": "speciesNames",
-    "items": "itemNames",
-    "moves": "moveData",
+    "species": "speciesNamesElysiumA",
+    "items": "itemNamesElysiumA",
+    "moves": "moveDataElysiumA",
     "mapsec": "mapSecDataElysiumA"
    },
    "actions": "actions/elysium_a.json",
@@ -1253,9 +1253,9 @@
     "card": false
    },
    "names": {
-    "species": "speciesNames",
-    "items": "itemNames",
-    "moves": "moveData",
+    "species": "speciesNamesElysiumB",
+    "items": "itemNamesElysiumB",
+    "moves": "moveDataElysiumB",
     "mapsec": "mapSecDataElysiumB"
    },
    "actions": "actions/elysium_b.json",
@@ -1281,9 +1281,9 @@
     "card": true
    },
    "names": {
-    "species": "speciesNames",
-    "items": "itemNames",
-    "moves": "moveData",
+    "species": "speciesNamesEmeraldEs",
+    "items": "itemNamesEmeraldKaizo",
+    "moves": "moveDataEmeraldKaizo",
     "mapsec": "mapSecDataEmeraldKaizo"
    },
    "actions": "actions/emerald_kaizo.json",
@@ -1309,9 +1309,9 @@
     "card": true
    },
    "names": {
-    "species": "speciesNames",
-    "items": "itemNames",
-    "moves": "moveData",
+    "species": "speciesNamesEmeraldLegacy",
+    "items": "itemNamesEmeraldLegacy",
+    "moves": "moveDataEmeraldLegacy",
     "mapsec": "mapSecDataEmeraldLegacy"
    },
    "actions": "actions/emerald_legacy.json",
@@ -1337,9 +1337,9 @@
     "card": false
    },
    "names": {
-    "species": "speciesNames",
-    "items": "itemNames",
-    "moves": "moveData",
+    "species": "speciesNamesRogue",
+    "items": "itemNamesRogue",
+    "moves": "moveDataRogue",
     "mapsec": "mapSecDataRogue"
    }
   },
@@ -1364,8 +1364,8 @@
    },
    "names": {
     "species": "speciesNames",
-    "items": "itemNames",
-    "moves": "moveData",
+    "items": "itemNamesSeaglass",
+    "moves": "moveDataSeaglass",
     "mapsec": "mapSecDataEmerald"
    },
    "actions": "actions/emerald_seaglass.json",
@@ -1391,9 +1391,9 @@
     "card": false
    },
    "names": {
-    "species": "speciesNames",
-    "items": "itemNames",
-    "moves": "moveData",
+    "species": "speciesNamesEpsilonEmerald",
+    "items": "itemNamesEpsilonEmeraldMerged",
+    "moves": "movesEpsilonEmerald",
     "mapsec": "mapSecDataEpsilonEmerald"
    },
    "actions": "actions/epsilon_emerald.json",
@@ -1419,7 +1419,7 @@
     "card": false
    },
    "names": {
-    "species": "speciesNames",
+    "species": "speciesNamesGaia",
     "items": "itemNames",
     "moves": "moveData",
     "mapsec": "mapSecData"
@@ -1448,9 +1448,9 @@
     "card": false
    },
    "names": {
-    "species": "speciesNames",
-    "items": "itemNames",
-    "moves": "moveData",
+    "species": "speciesNamesGhostGrey",
+    "items": "itemNamesGhostGrey",
+    "moves": "moveDataGhostGrey",
     "mapsec": "mapSecDataGhostGrey"
    },
    "actions": "actions/ghost_grey.json",
@@ -1476,9 +1476,9 @@
     "card": false
    },
    "names": {
-    "species": "speciesNames",
-    "items": "itemNames",
-    "moves": "moveData",
+    "species": "speciesNamesGhostGrey",
+    "items": "itemNamesGhostGrey",
+    "moves": "moveDataGhostGreyV101",
     "mapsec": "mapSecDataGhostGreyV101"
    },
    "actions": "actions/ghost_grey_v1_0_1.json",
@@ -1560,9 +1560,9 @@
     "card": false
    },
    "names": {
-    "species": "speciesNames",
-    "items": "itemNames",
-    "moves": "moveData",
+    "species": "speciesNamesHns",
+    "items": "itemNamesHns",
+    "moves": "moveDataHns",
     "mapsec": "mapSecDataHns"
    },
    "actions": "actions/heart_and_soul.json",
@@ -1645,9 +1645,9 @@
     "card": false
    },
    "names": {
-    "species": "speciesNames",
-    "items": "itemNames",
-    "moves": "moveData",
+    "species": "speciesNamesLetsGoEevee",
+    "items": "itemNamesLetsGoEevee",
+    "moves": "moveDataLetsGoEevee",
     "mapsec": "mapSecDataLetsGoEevee"
    },
    "actions": "actions/lets_go_eevee.json",
@@ -1674,9 +1674,9 @@
     "card": false
    },
    "names": {
-    "species": "speciesNames",
-    "items": "itemNames",
-    "moves": "moveData",
+    "species": "speciesNamesLetsGoPikachu",
+    "items": "itemNamesLetsGoEevee",
+    "moves": "moveDataLetsGoPikachu",
     "mapsec": "mapSecDataLetsGoPikachu"
    },
    "actions": "actions/lets_go_pikachu.json",
@@ -1702,9 +1702,9 @@
     "card": false
    },
    "names": {
-    "species": "speciesNames",
-    "items": "itemNames",
-    "moves": "moveData",
+    "species": "speciesNamesMariomonV13",
+    "items": "itemNamesMariomon",
+    "moves": "moveDataMariomonV13",
     "mapsec": "mapSecDataMariomon"
    },
    "actions": "actions/mariomon_v1_2_1.json",
@@ -1730,9 +1730,9 @@
     "card": false
    },
    "names": {
-    "species": "speciesNames",
-    "items": "itemNames",
-    "moves": "moveData",
+    "species": "speciesNamesMariomonV13",
+    "items": "itemNamesMariomon",
+    "moves": "moveDataMariomonV13",
     "mapsec": "mapSecDataMariomon"
    },
    "actions": "actions/mariomon_v1_2_2.json",
@@ -1759,7 +1759,7 @@
    },
    "names": {
     "species": "speciesNamesMariomonV13",
-    "items": "itemNames",
+    "items": "itemNamesMariomon",
     "moves": "moveDataMariomonV13",
     "mapsec": "mapSecDataMariomonV13"
    },
@@ -1786,9 +1786,9 @@
     "card": false
    },
    "names": {
-    "species": "speciesNames",
-    "items": "itemNames",
-    "moves": "moveData",
+    "species": "speciesNamesMariomon",
+    "items": "itemNamesMariomon",
+    "moves": "moveDataMariomon",
     "mapsec": "mapSecDataMariomon"
    },
    "actions": "actions/mariomon_v1_5_1.json",
@@ -1814,9 +1814,9 @@
     "card": false
    },
    "names": {
-    "species": "speciesNames",
-    "items": "itemNames",
-    "moves": "moveData",
+    "species": "speciesNamesMariomon",
+    "items": "itemNamesMariomon",
+    "moves": "moveDataMariomon",
     "mapsec": "mapSecDataMariomon"
    },
    "actions": "actions/mariomon_v1_5_2.json",
@@ -1843,8 +1843,8 @@
    },
    "names": {
     "species": "speciesNamesModernEmerald",
-    "items": "itemNamesModernEmerald",
-    "moves": "moveData",
+    "items": "itemNamesModernEmeraldMerged",
+    "moves": "movesModernEmerald",
     "mapsec": "mapSecDataModernEmerald"
    },
    "actions": "actions/modern_emerald.json"
@@ -1869,9 +1869,9 @@
     "card": false
    },
    "names": {
-    "species": "speciesNames",
-    "items": "itemNames",
-    "moves": "moveData",
+    "species": "speciesNamesMonomyth",
+    "items": "itemNamesMonomyth",
+    "moves": "moveDataMonomyth",
     "mapsec": "mapSecDataMonomyth"
    },
    "actions": "actions/monomyth.json",
@@ -1897,9 +1897,9 @@
     "card": false
    },
    "names": {
-    "species": "speciesNames",
-    "items": "itemNames",
-    "moves": "moveData",
+    "species": "speciesNamesMonomyth",
+    "items": "itemNamesMonomyth",
+    "moves": "moveDataMonomyth",
     "mapsec": "mapSecDataMonomyth"
    },
    "actions": "actions/monomyth_v1_1.json",
@@ -1925,9 +1925,9 @@
     "card": false
    },
    "names": {
-    "species": "speciesNames",
-    "items": "itemNames",
-    "moves": "moveData",
+    "species": "speciesNamesMonomyth",
+    "items": "itemNamesMonomyth",
+    "moves": "moveDataMonomythV1_2",
     "mapsec": "mapSecDataMonomyth"
    },
    "actions": "actions/monomyth_v1_2.json",
@@ -1953,9 +1953,9 @@
     "card": false
    },
    "names": {
-    "species": "speciesNames",
-    "items": "itemNames",
-    "moves": "moveData",
+    "species": "speciesNamesOdyssey",
+    "items": "itemNamesOdyssey",
+    "moves": "moveDataOdyssey",
     "mapsec": "mapSecData"
    },
    "actions": "actions/odyssey.json",
@@ -2064,9 +2064,9 @@
     "card": false
    },
    "names": {
-    "species": "speciesNames",
-    "items": "itemNames",
-    "moves": "moveData",
+    "species": "speciesNamesQuetzalSpanish",
+    "items": "itemNamesQuetzalSpanish",
+    "moves": "moveDataQuetzalEs",
     "mapsec": "mapSecDataQuetzalEs"
    },
    "actions": "actions/quetzal_es.json",
@@ -2092,9 +2092,9 @@
     "card": false
    },
    "names": {
-    "species": "speciesNames",
-    "items": "itemNames",
-    "moves": "moveData",
+    "species": "speciesNamesQuetzalSpanish",
+    "items": "itemNamesQuetzalSpanish",
+    "moves": "moveDataQuetzalEs",
     "mapsec": "mapSecDataQuetzalEs"
    },
    "actions": "actions/quetzal_es_v1.json",
@@ -2120,9 +2120,9 @@
     "card": false
    },
    "names": {
-    "species": "speciesNames",
-    "items": "itemNames",
-    "moves": "moveData",
+    "species": "speciesNamesQuetzal",
+    "items": "itemNamesQuetzal",
+    "moves": "moveDataQuetzalV084",
     "mapsec": "mapSecDataQuetzalV084"
    },
    "actions": "actions/quetzal_moemon_v084.json",
@@ -2148,9 +2148,9 @@
     "card": false
    },
    "names": {
-    "species": "speciesNames",
-    "items": "itemNames",
-    "moves": "moveData",
+    "species": "speciesNamesQuetzalSpanish",
+    "items": "itemNamesQuetzalSpanish",
+    "moves": "moveDataQuetzalV084Es",
     "mapsec": "mapSecDataQuetzalV084Es"
    },
    "actions": "actions/quetzal_moemon_v084_es.json",
@@ -2176,9 +2176,9 @@
     "card": false
    },
    "names": {
-    "species": "speciesNames",
-    "items": "itemNames",
-    "moves": "moveData",
+    "species": "speciesNamesQuetzal",
+    "items": "itemNamesQuetzal",
+    "moves": "moveDataQuetzalV084",
     "mapsec": "mapSecDataQuetzalV084"
    },
    "actions": "actions/quetzal_v084.json",
@@ -2204,9 +2204,9 @@
     "card": false
    },
    "names": {
-    "species": "speciesNames",
-    "items": "itemNames",
-    "moves": "moveData",
+    "species": "speciesNamesQuetzalSpanish",
+    "items": "itemNamesQuetzalSpanish",
+    "moves": "moveDataQuetzalV084Es",
     "mapsec": "mapSecDataQuetzalV084Es"
    },
    "actions": "actions/quetzal_v084_es.json",
@@ -2232,9 +2232,9 @@
     "card": false
    },
    "names": {
-    "species": "speciesNames",
-    "items": "itemNames",
-    "moves": "moveData",
+    "species": "speciesNamesQuetzal",
+    "items": "itemNamesQuetzal",
+    "moves": "moveDataQuetzal",
     "mapsec": "mapSecDataQuetzal"
    },
    "actions": "actions/quetzal_v1.json",
@@ -2260,9 +2260,9 @@
     "card": false
    },
    "names": {
-    "species": "speciesNames",
-    "items": "itemNames",
-    "moves": "moveData",
+    "species": "speciesNamesRadicalRed",
+    "items": "itemNamesRadicalRed",
+    "moves": "moveDataRadicalRed",
     "mapsec": "mapSecData"
    },
    "actions": "actions/radical_red_v4_1.json",
@@ -2288,9 +2288,9 @@
     "card": false
    },
    "names": {
-    "species": "speciesNames",
-    "items": "itemNames",
-    "moves": "moveData",
+    "species": "speciesNamesEmeraldEs",
+    "items": "itemNamesRechargedEmeraldRebalanced",
+    "moves": "moveDataRechargedEmeraldRebalanced",
     "mapsec": "mapSecDataEmerald"
    },
    "actions": "actions/recharged_emerald_rebalanced_v2_2_8.json",
@@ -2316,9 +2316,9 @@
     "card": false
    },
    "names": {
-    "species": "speciesNames",
-    "items": "itemNames",
-    "moves": "moveData",
+    "species": "speciesNamesEmeraldEs",
+    "items": "itemNamesRechargedEmeraldRebalanced",
+    "moves": "moveDataRechargedYellow",
     "mapsec": "mapSecDataEmerald"
    },
    "actions": "actions/recharged_emerald_v2_2_5.json",
@@ -2344,9 +2344,9 @@
     "card": false
    },
    "names": {
-    "species": "speciesNames",
-    "items": "itemNames",
-    "moves": "moveData",
+    "species": "speciesNamesEmeraldEs",
+    "items": "itemNamesRechargedEmeraldRebalanced",
+    "moves": "moveDataRechargedYellow",
     "mapsec": "mapSecDataEmerald"
    },
    "actions": "actions/recharged_emerald_v2_2_8.json",
@@ -2372,9 +2372,9 @@
     "card": true
    },
    "names": {
-    "species": "speciesNames",
-    "items": "itemNames",
-    "moves": "moveData",
+    "species": "speciesNamesEmeraldEs",
+    "items": "itemNamesRechargedYellow",
+    "moves": "moveDataRechargedYellow",
     "mapsec": "mapSecDataRechargedYellow"
    },
    "guide": "guides/recharged_yellow_v180.json"
@@ -2399,9 +2399,9 @@
     "card": true
    },
    "names": {
-    "species": "speciesNames",
-    "items": "itemNames",
-    "moves": "moveData",
+    "species": "speciesNamesEmeraldEs",
+    "items": "itemNamesRechargedYellow",
+    "moves": "moveDataRechargedYellow",
     "mapsec": "mapSecDataRechargedYellow"
    },
    "guide": "guides/recharged_yellow_v190.json"
@@ -2426,9 +2426,9 @@
     "card": true
    },
    "names": {
-    "species": "speciesNames",
-    "items": "itemNames",
-    "moves": "moveData",
+    "species": "speciesNamesEmeraldEs",
+    "items": "itemNamesRechargedYellow",
+    "moves": "moveDataRechargedYellow",
     "mapsec": "mapSecDataRechargedYellow"
    },
    "guide": "guides/recharged_yellow_v194.json"
@@ -2453,9 +2453,9 @@
     "card": true
    },
    "names": {
-    "species": "speciesNames",
-    "items": "itemNames",
-    "moves": "moveData",
+    "species": "speciesNamesEmeraldEs",
+    "items": "itemNamesRechargedYellow",
+    "moves": "moveDataRechargedYellow",
     "mapsec": "mapSecDataRechargedYellow"
    },
    "guide": "guides/firered.json"
@@ -2480,9 +2480,9 @@
     "card": false
    },
    "names": {
-    "species": "speciesNames",
-    "items": "itemNames",
-    "moves": "moveData",
+    "species": "speciesNamesRecordKeepers",
+    "items": "itemNamesRecordKeepers",
+    "moves": "moveDataRecordKeepers",
     "mapsec": "mapSecDataRecordKeepers"
    }
   },
@@ -2532,9 +2532,9 @@
     "card": false
    },
    "names": {
-    "species": "speciesNames",
-    "items": "itemNames",
-    "moves": "moveData",
+    "species": "speciesNamesRocketEdition",
+    "items": "itemNamesRocketEdition",
+    "moves": "moveDataRocketEdition",
     "mapsec": "mapSecDataRocketEdition"
    },
    "actions": "actions/rocket_edition.json",
@@ -2587,9 +2587,9 @@
     "card": true
    },
    "names": {
-    "species": "speciesNames",
-    "items": "itemNames",
-    "moves": "moveData",
+    "species": "speciesNamesSoulGold",
+    "items": "itemNamesSoulGold",
+    "moves": "moveDataSoulGold",
     "mapsec": "mapSecDataSoulGold"
    },
    "actions": "actions/soulgold.json",
@@ -2615,9 +2615,9 @@
     "card": true
    },
    "names": {
-    "species": "speciesNames",
-    "items": "itemNames",
-    "moves": "moveData",
+    "species": "speciesNamesSoulGold",
+    "items": "itemNamesSoulGoldV12",
+    "moves": "moveDataSoulGold",
     "mapsec": "mapSecDataSoulGold"
    },
    "actions": "actions/soulgold_v1_2.json",
@@ -2644,9 +2644,9 @@
     "card": true
    },
    "names": {
-    "species": "speciesNames",
-    "items": "itemNames",
-    "moves": "moveData",
+    "species": "speciesNamesSoulGold",
+    "items": "itemNamesSoulGoldV12",
+    "moves": "moveDataSoulGold",
     "mapsec": "mapSecDataSoulGold"
    },
    "actions": "actions/soulgold_v1_2_1.json",
@@ -2672,9 +2672,9 @@
     "card": true
    },
    "names": {
-    "species": "speciesNames",
-    "items": "itemNames",
-    "moves": "moveData",
+    "species": "speciesNamesSoulGold",
+    "items": "itemNamesSoulGoldV12",
+    "moves": "moveDataSoulGold",
     "mapsec": "mapSecDataSoulGold"
    },
    "actions": "actions/soulgold_v1_2b.json",
@@ -2700,9 +2700,9 @@
     "card": true
    },
    "names": {
-    "species": "speciesNames",
-    "items": "itemNames",
-    "moves": "moveData",
+    "species": "speciesNamesSoulGold",
+    "items": "itemNamesSoulGoldV12",
+    "moves": "moveDataSoulGold",
     "mapsec": "mapSecDataSoulGold"
    },
    "actions": "actions/soulgold_v1_2c.json",
@@ -2759,9 +2759,9 @@
     "card": false
    },
    "names": {
-    "species": "speciesNames",
-    "items": "itemNames",
-    "moves": "moveData",
+    "species": "speciesNamesTeamRocket",
+    "items": "itemNamesTeamRocket",
+    "moves": "moveDataTeamRocket",
     "mapsec": "mapSecDataTeamRocket"
    },
    "guide": "guides/team_rocket.json"
@@ -2813,9 +2813,9 @@
     "card": false
    },
    "names": {
-    "species": "speciesNames",
-    "items": "itemNames",
-    "moves": "moveData",
+    "species": "speciesNamesTeamRocketV3",
+    "items": "itemNamesTeamRocketV3",
+    "moves": "moveDataTeamRocketV3",
     "mapsec": "mapSecDataTeamRocketV3"
    },
    "guide": "guides/team_rocket.json"
@@ -2868,8 +2868,8 @@
     "card": false
    },
    "names": {
-    "species": "speciesNamesUltraViolet",
-    "items": "itemNamesUltraViolet",
+    "species": "speciesNamesUltraVioletMerged",
+    "items": "itemNamesUltraVioletMerged",
     "moves": "moveData",
     "mapsec": "mapSecDataUltraViolet"
    },
@@ -2923,9 +2923,9 @@
     "card": true
    },
    "names": {
-    "species": "speciesNames",
-    "items": "itemNames",
-    "moves": "moveData",
+    "species": "speciesNamesUnboundFr",
+    "items": "itemNamesUnboundFr",
+    "moves": "moveDataUnboundFr",
     "mapsec": "mapSecDataUnboundFr"
    },
    "actions": "actions/unbound_fr.json",
@@ -2951,9 +2951,9 @@
     "card": true
    },
    "names": {
-    "species": "speciesNames",
-    "items": "itemNames",
-    "moves": "moveData",
+    "species": "speciesNamesUnboundIt",
+    "items": "itemNamesUnboundIt",
+    "moves": "moveDataUnboundIt",
     "mapsec": "mapSecDataUnboundIt"
    },
    "actions": "actions/unbound_it.json",
@@ -3010,9 +3010,9 @@
     "card": true
    },
    "names": {
-    "species": "speciesNames",
-    "items": "itemNames",
-    "moves": "moveData",
+    "species": "speciesNamesEmeraldDe",
+    "items": "itemNamesEmeraldDe",
+    "moves": "moveDataEmeraldDe",
     "mapsec": "mapSecDataEmeraldDe"
    },
    "actions": "actions/emerald_de.json",
@@ -3042,9 +3042,9 @@
     "card": true
    },
    "names": {
-    "species": "speciesNames",
-    "items": "itemNames",
-    "moves": "moveData",
+    "species": "speciesNamesEmeraldEs",
+    "items": "itemNamesEmeraldEs",
+    "moves": "moveDataEmeraldEs",
     "mapsec": "mapSecDataEmeraldEs"
    },
    "actions": "actions/emerald_es.json",
@@ -3074,9 +3074,9 @@
     "card": true
    },
    "names": {
-    "species": "speciesNames",
-    "items": "itemNames",
-    "moves": "moveData",
+    "species": "speciesNamesEmeraldFr",
+    "items": "itemNamesEmeraldFr",
+    "moves": "moveDataEmeraldFr",
     "mapsec": "mapSecDataEmeraldFr"
    },
    "actions": "actions/emerald_fr.json",
@@ -3106,9 +3106,9 @@
     "card": true
    },
    "names": {
-    "species": "speciesNames",
-    "items": "itemNames",
-    "moves": "moveData",
+    "species": "speciesNamesEmeraldEs",
+    "items": "itemNamesEmeraldIt",
+    "moves": "moveDataEmeraldIt",
     "mapsec": "mapSecDataEmeraldIt"
    },
    "actions": "actions/emerald_it.json",
@@ -3138,9 +3138,9 @@
     "card": false
    },
    "names": {
-    "species": "speciesNames",
-    "items": "itemNames",
-    "moves": "moveData",
+    "species": "speciesNamesEmeraldJa",
+    "items": "itemNamesEmeraldJa",
+    "moves": "moveDataEmeraldJa",
     "mapsec": "mapSecDataEmeraldJa"
    },
    "actions": "actions/emerald_ja.json",
@@ -3236,9 +3236,9 @@
     "card": false
    },
    "names": {
-    "species": "speciesNames",
-    "items": "itemNames",
-    "moves": "moveData",
+    "species": "speciesNamesEmeraldDe",
+    "items": "itemNamesAxpd",
+    "moves": "moveDataEmeraldDe",
     "mapsec": "mapSecDataPortAxpD"
    },
    "actions": "actions/port_axpd0.json",
@@ -3268,9 +3268,9 @@
     "card": false
    },
    "names": {
-    "species": "speciesNames",
-    "items": "itemNames",
-    "moves": "moveData",
+    "species": "speciesNamesEmeraldDe",
+    "items": "itemNamesAxpd",
+    "moves": "moveDataEmeraldDe",
     "mapsec": "mapSecDataPortAxpD"
    },
    "actions": "actions/port_axpd1.json",
@@ -3332,9 +3332,9 @@
     "card": false
    },
    "names": {
-    "species": "speciesNames",
-    "items": "itemNames",
-    "moves": "moveData",
+    "species": "speciesNamesEmeraldFr",
+    "items": "itemNamesAxpf",
+    "moves": "moveDataEmeraldFr",
     "mapsec": "mapSecDataPortAxpF"
    },
    "actions": "actions/port_axpf0.json",
@@ -3364,9 +3364,9 @@
     "card": false
    },
    "names": {
-    "species": "speciesNames",
-    "items": "itemNames",
-    "moves": "moveData",
+    "species": "speciesNamesEmeraldFr",
+    "items": "itemNamesAxpf",
+    "moves": "moveDataEmeraldFr",
     "mapsec": "mapSecDataPortAxpF"
    },
    "actions": "actions/port_axpf1.json",
@@ -3396,9 +3396,9 @@
     "card": false
    },
    "names": {
-    "species": "speciesNames",
-    "items": "itemNames",
-    "moves": "moveData",
+    "species": "speciesNamesEmeraldEs",
+    "items": "itemNamesAxpi",
+    "moves": "moveDataEmeraldIt",
     "mapsec": "mapSecDataPortAxpI"
    },
    "actions": "actions/port_axpi0.json",
@@ -3428,9 +3428,9 @@
     "card": false
    },
    "names": {
-    "species": "speciesNames",
-    "items": "itemNames",
-    "moves": "moveData",
+    "species": "speciesNamesEmeraldEs",
+    "items": "itemNamesAxpi",
+    "moves": "moveDataEmeraldIt",
     "mapsec": "mapSecDataPortAxpI"
    },
    "actions": "actions/port_axpi1.json",
@@ -3460,9 +3460,9 @@
     "card": false
    },
    "names": {
-    "species": "speciesNames",
-    "items": "itemNames",
-    "moves": "moveData",
+    "species": "speciesNamesEmeraldJa",
+    "items": "itemNamesAxpj",
+    "moves": "moveDataEmeraldJa",
     "mapsec": "mapSecDataPortAxpJ"
    },
    "actions": "actions/port_axpj0.json",
@@ -3492,9 +3492,9 @@
     "card": false
    },
    "names": {
-    "species": "speciesNames",
-    "items": "itemNames",
-    "moves": "moveData",
+    "species": "speciesNamesEmeraldJa",
+    "items": "itemNamesAxpj",
+    "moves": "moveDataEmeraldJa",
     "mapsec": "mapSecDataPortAxpJ"
    },
    "actions": "actions/port_axpj1.json",
@@ -3524,9 +3524,9 @@
     "card": false
    },
    "names": {
-    "species": "speciesNames",
-    "items": "itemNames",
-    "moves": "moveData",
+    "species": "speciesNamesEmeraldEs",
+    "items": "itemNamesAxps",
+    "moves": "moveDataEmeraldEs",
     "mapsec": "mapSecDataPortAxpS"
    },
    "actions": "actions/port_axps0.json",
@@ -3556,9 +3556,9 @@
     "card": false
    },
    "names": {
-    "species": "speciesNames",
-    "items": "itemNames",
-    "moves": "moveData",
+    "species": "speciesNamesEmeraldEs",
+    "items": "itemNamesAxps",
+    "moves": "moveDataEmeraldEs",
     "mapsec": "mapSecDataPortAxpS"
    },
    "actions": "actions/port_axps1.json",
@@ -3588,9 +3588,9 @@
     "card": false
    },
    "names": {
-    "species": "speciesNames",
-    "items": "itemNames",
-    "moves": "moveData",
+    "species": "speciesNamesEmeraldDe",
+    "items": "itemNamesAxpd",
+    "moves": "moveDataEmeraldDe",
     "mapsec": "mapSecDataPortAxvD"
    },
    "actions": "actions/port_axvd0.json",
@@ -3620,9 +3620,9 @@
     "card": false
    },
    "names": {
-    "species": "speciesNames",
-    "items": "itemNames",
-    "moves": "moveData",
+    "species": "speciesNamesEmeraldDe",
+    "items": "itemNamesAxpd",
+    "moves": "moveDataEmeraldDe",
     "mapsec": "mapSecDataPortAxvD"
    },
    "actions": "actions/port_axvd1.json",
@@ -3684,9 +3684,9 @@
     "card": false
    },
    "names": {
-    "species": "speciesNames",
-    "items": "itemNames",
-    "moves": "moveData",
+    "species": "speciesNamesEmeraldFr",
+    "items": "itemNamesAxpf",
+    "moves": "moveDataEmeraldFr",
     "mapsec": "mapSecDataPortAxvF"
    },
    "actions": "actions/port_axvf0.json",
@@ -3716,9 +3716,9 @@
     "card": false
    },
    "names": {
-    "species": "speciesNames",
-    "items": "itemNames",
-    "moves": "moveData",
+    "species": "speciesNamesEmeraldFr",
+    "items": "itemNamesAxpf",
+    "moves": "moveDataEmeraldFr",
     "mapsec": "mapSecDataPortAxvF"
    },
    "actions": "actions/port_axvf1.json",
@@ -3748,9 +3748,9 @@
     "card": false
    },
    "names": {
-    "species": "speciesNames",
-    "items": "itemNames",
-    "moves": "moveData",
+    "species": "speciesNamesEmeraldEs",
+    "items": "itemNamesAxpi",
+    "moves": "moveDataEmeraldIt",
     "mapsec": "mapSecDataPortAxvI"
    },
    "actions": "actions/port_axvi0.json",
@@ -3780,9 +3780,9 @@
     "card": false
    },
    "names": {
-    "species": "speciesNames",
-    "items": "itemNames",
-    "moves": "moveData",
+    "species": "speciesNamesEmeraldEs",
+    "items": "itemNamesAxpi",
+    "moves": "moveDataEmeraldIt",
     "mapsec": "mapSecDataPortAxvI"
    },
    "actions": "actions/port_axvi1.json",
@@ -3812,9 +3812,9 @@
     "card": false
    },
    "names": {
-    "species": "speciesNames",
-    "items": "itemNames",
-    "moves": "moveData",
+    "species": "speciesNamesEmeraldJa",
+    "items": "itemNamesAxpj",
+    "moves": "moveDataEmeraldJa",
     "mapsec": "mapSecDataPortAxvJ"
    },
    "actions": "actions/port_axvj0.json",
@@ -3844,9 +3844,9 @@
     "card": false
    },
    "names": {
-    "species": "speciesNames",
-    "items": "itemNames",
-    "moves": "moveData",
+    "species": "speciesNamesEmeraldJa",
+    "items": "itemNamesAxpj",
+    "moves": "moveDataEmeraldJa",
     "mapsec": "mapSecDataPortAxvJ"
    },
    "actions": "actions/port_axvj1.json",
@@ -3876,9 +3876,9 @@
     "card": false
    },
    "names": {
-    "species": "speciesNames",
-    "items": "itemNames",
-    "moves": "moveData",
+    "species": "speciesNamesEmeraldEs",
+    "items": "itemNamesAxps",
+    "moves": "moveDataEmeraldEs",
     "mapsec": "mapSecDataPortAxvS"
    },
    "actions": "actions/port_axvs0.json",
@@ -3908,9 +3908,9 @@
     "card": false
    },
    "names": {
-    "species": "speciesNames",
-    "items": "itemNames",
-    "moves": "moveData",
+    "species": "speciesNamesEmeraldEs",
+    "items": "itemNamesAxps",
+    "moves": "moveDataEmeraldEs",
     "mapsec": "mapSecDataPortAxvS"
    },
    "actions": "actions/port_axvs1.json",
@@ -3940,9 +3940,9 @@
     "card": true
    },
    "names": {
-    "species": "speciesNames",
-    "items": "itemNames",
-    "moves": "moveData",
+    "species": "speciesNamesEmeraldDe",
+    "items": "itemNamesBpgd",
+    "moves": "moveDataEmeraldDe",
     "mapsec": "mapSecDataPortBpgD"
    },
    "actions": "actions/port_bpgd0.json",
@@ -3972,9 +3972,9 @@
     "card": true
    },
    "names": {
-    "species": "speciesNames",
-    "items": "itemNames",
-    "moves": "moveData",
+    "species": "speciesNamesEmeraldFr",
+    "items": "itemNamesBpgf",
+    "moves": "moveDataEmeraldFr",
     "mapsec": "mapSecDataPortBpgF"
    },
    "actions": "actions/port_bpgf0.json",
@@ -4004,9 +4004,9 @@
     "card": true
    },
    "names": {
-    "species": "speciesNames",
-    "items": "itemNames",
-    "moves": "moveData",
+    "species": "speciesNamesEmeraldEs",
+    "items": "itemNamesBpgi",
+    "moves": "moveDataEmeraldIt",
     "mapsec": "mapSecDataPortBpgI"
    },
    "actions": "actions/port_bpgi0.json",
@@ -4036,9 +4036,9 @@
     "card": false
    },
    "names": {
-    "species": "speciesNames",
-    "items": "itemNames",
-    "moves": "moveData",
+    "species": "speciesNamesEmeraldJa",
+    "items": "itemNamesBpgj",
+    "moves": "moveDataEmeraldJa",
     "mapsec": "mapSecDataPortBpgJ"
    },
    "actions": "actions/port_bpgj0.json",
@@ -4068,9 +4068,9 @@
     "card": false
    },
    "names": {
-    "species": "speciesNames",
-    "items": "itemNames",
-    "moves": "moveData",
+    "species": "speciesNamesEmeraldJa",
+    "items": "itemNamesBpgj",
+    "moves": "moveDataEmeraldJa",
     "mapsec": "mapSecDataPortBpgJ"
    },
    "actions": "actions/port_bpgj1.json",
@@ -4100,9 +4100,9 @@
     "card": true
    },
    "names": {
-    "species": "speciesNames",
-    "items": "itemNames",
-    "moves": "moveData",
+    "species": "speciesNamesEmeraldEs",
+    "items": "itemNamesBpgs",
+    "moves": "moveDataEmeraldEs",
     "mapsec": "mapSecDataPortBpgS"
    },
    "actions": "actions/port_bpgs0.json",
@@ -4132,9 +4132,9 @@
     "card": true
    },
    "names": {
-    "species": "speciesNames",
-    "items": "itemNames",
-    "moves": "moveData",
+    "species": "speciesNamesEmeraldDe",
+    "items": "itemNamesBpgd",
+    "moves": "moveDataEmeraldDe",
     "mapsec": "mapSecDataPortBprD"
    },
    "actions": "actions/port_bprd0.json",
@@ -4164,9 +4164,9 @@
     "card": true
    },
    "names": {
-    "species": "speciesNames",
-    "items": "itemNames",
-    "moves": "moveData",
+    "species": "speciesNamesEmeraldFr",
+    "items": "itemNamesBpgf",
+    "moves": "moveDataEmeraldFr",
     "mapsec": "mapSecDataPortBprF"
    },
    "actions": "actions/port_bprf0.json",
@@ -4196,9 +4196,9 @@
     "card": true
    },
    "names": {
-    "species": "speciesNames",
-    "items": "itemNames",
-    "moves": "moveData",
+    "species": "speciesNamesEmeraldEs",
+    "items": "itemNamesBpgi",
+    "moves": "moveDataEmeraldIt",
     "mapsec": "mapSecDataPortBprI"
    },
    "actions": "actions/port_bpri0.json",
@@ -4228,9 +4228,9 @@
     "card": false
    },
    "names": {
-    "species": "speciesNames",
-    "items": "itemNames",
-    "moves": "moveData",
+    "species": "speciesNamesEmeraldJa",
+    "items": "itemNamesBpgj",
+    "moves": "moveDataEmeraldJa",
     "mapsec": "mapSecDataPortBprJ"
    },
    "actions": "actions/port_bprj0.json",
@@ -4260,9 +4260,9 @@
     "card": false
    },
    "names": {
-    "species": "speciesNames",
-    "items": "itemNames",
-    "moves": "moveData",
+    "species": "speciesNamesEmeraldJa",
+    "items": "itemNamesBpgj",
+    "moves": "moveDataEmeraldJa",
     "mapsec": "mapSecDataPortBprJ"
    },
    "actions": "actions/port_bprj1.json",
@@ -4292,9 +4292,9 @@
     "card": true
    },
    "names": {
-    "species": "speciesNames",
-    "items": "itemNames",
-    "moves": "moveData",
+    "species": "speciesNamesEmeraldEs",
+    "items": "itemNamesBpgs",
+    "moves": "moveDataEmeraldEs",
     "mapsec": "mapSecDataPortBprS"
    },
    "actions": "actions/port_bprs0.json",

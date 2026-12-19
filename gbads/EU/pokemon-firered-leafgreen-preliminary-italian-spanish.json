@@ -22,14 +22,44 @@
  "logo": {
   "layer": 0,
   "rev": 1,
-  "steps": [],
+  "steps": [
+   {
+    "frames": 100,
+    "keys": []
+   },
+   {
+    "frames": 3,
+    "keys": [
+     "START"
+    ]
+   },
+   {
+    "frames": 100,
+    "keys": []
+   },
+   {
+    "frames": 3,
+    "keys": [
+     "START"
+    ]
+   },
+   {
+    "frames": 100,
+    "keys": []
+   },
+   {
+    "frames": 3,
+    "keys": [
+     "START"
+    ]
+   }
+  ],
   "wait": 100
  },
  "logoFor": [
-  [
-   1287740301,
-   "Pokemon Emerald Rogue EX v2.1.1",
-   {
+  {
+   "crc": "0x4CC15B8D",
+   "logo": {
     "layers": 20,
     "maxY": 100,
     "rev": 1,
@@ -96,12 +126,12 @@
      }
     ],
     "wait": 100
-   }
-  ],
-  [
-   850563740,
-   "Pokemon Saiph",
-   {
+   },
+   "name": "Pokemon Emerald Rogue EX v2.1.1"
+  },
+  {
+   "crc": "0x32B2929C",
+   "logo": {
     "layer": 0,
     "rev": 1,
     "steps": [
@@ -117,19 +147,61 @@
      }
     ],
     "wait": 450
-   }
-  ],
-  [
-   1104181271,
-   "Pokemon Light Platinum",
-   {
+   },
+   "name": "Pokemon Saiph"
+  },
+  {
+   "crc": "0x41D07817",
+   "logo": {
     "layers": 20,
     "maxY": 118,
     "rev": 1,
-    "steps": [],
+    "steps": [
+     {
+      "frames": 100,
+      "keys": []
+     },
+     {
+      "frames": 3,
+      "keys": [
+       "START"
+      ]
+     },
+     {
+      "frames": 100,
+      "keys": []
+     },
+     {
+      "frames": 3,
+      "keys": [
+       "START"
+      ]
+     },
+     {
+      "frames": 100,
+      "keys": []
+     },
+     {
+      "frames": 3,
+      "keys": [
+       "START"
+      ]
+     },
+     {
+      "frames": 100,
+      "keys": []
+     },
+     {
+      "frames": 3,
+      "keys": [
+       "START"
+      ]
+     }
+    ],
     "wait": 100
-   }
-  ]
+   },
+   "name": "Pokemon Light Platinum"
+  }
  ],
  "logoPerRom": true,
  "pages": true,

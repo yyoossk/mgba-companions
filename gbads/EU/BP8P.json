@@ -3,7 +3,8 @@
  "format": 2,
  "memShift": 0,
  "patch": {
-  "tall.live.carry.plain.0.addr": "0x30023B4"
+  "tall.live.carry.plain.0.addr": "0x30023B4",
+  "tall.live.nop.0": 134226104
  },
  "patchNoShift": [
   "tall.live.carry.plain.0.addr"

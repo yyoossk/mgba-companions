@@ -7,22 +7,26 @@
   "hud.freeze.0.addr": "0x3000980",
   "hud.keep.0.addr": "0x3000980",
   "hud.on.0.addr": "0x3000980",
-  "logo.steps.1": [
-   8,
-   4
-  ],
-  "logo.steps.2": [
-   0,
-   200
-  ],
-  "logo.steps.3": [
-   8,
-   4
-  ],
-  "logo.steps.4": [
-   0,
-   300
-  ]
+  "logo.steps.1": {
+   "frames": 4,
+   "keys": [
+    "START"
+   ]
+  },
+  "logo.steps.2": {
+   "frames": 200,
+   "keys": []
+  },
+  "logo.steps.3": {
+   "frames": 4,
+   "keys": [
+    "START"
+   ]
+  },
+  "logo.steps.4": {
+   "frames": 300,
+   "keys": []
+  }
  },
  "patchNoShift": [
   "hud.on.0.addr",

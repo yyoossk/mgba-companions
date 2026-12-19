@@ -42,9 +42,21 @@
      33563480
     ],
     "hudAltBg": 14,
-    "hudAltOn": [],
+    "hudAltOn": {
+     "addr": "0x400000A",
+     "mask": "0xFFFF",
+     "size": 2,
+     "value": "0x9C08"
+    },
     "keepDim": true,
-    "layout": [],
+    "layout": {
+     "addr": 33566544,
+     "bg": 0,
+     "cols": 32,
+     "rows": 22,
+     "slotAt": 33557352,
+     "slots": 21
+    },
     "objHi": 98304,
     "objLo": 77856,
     "patch": [

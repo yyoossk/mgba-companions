@@ -3,6 +3,30 @@
  "format": 2,
  "memShift": 0,
  "patch": {
+  "climb.patch.0.addr": 141268712,
+  "climb.patch.0.word": 3926928964,
+  "climb.patch.1.addr": 141269656,
+  "climb.patch.1.word": 3926928731,
+  "climb.patch.10.addr": 145510428,
+  "climb.patch.11.addr": 145510432,
+  "climb.patch.12.addr": 138529992,
+  "climb.patch.12.word": 3927613653,
+  "climb.patch.13.addr": 145510436,
+  "climb.patch.14.addr": 145510440,
+  "climb.patch.15.addr": 145510444,
+  "climb.patch.16.addr": 145510448,
+  "climb.patch.16.word": 3940900645,
+  "climb.patch.2.addr": 141269696,
+  "climb.patch.2.word": 3926928724,
+  "climb.patch.3.addr": 145510400,
+  "climb.patch.4.addr": 145510404,
+  "climb.patch.5.addr": 145510408,
+  "climb.patch.5.word": 3941585335,
+  "climb.patch.6.addr": 145510412,
+  "climb.patch.7.addr": 145510416,
+  "climb.patch.8.addr": 145510420,
+  "climb.patch.8.word": 3941585568,
+  "climb.patch.9.addr": 145510424,
   "logo.steps": [
    {
     "frames": 300,
@@ -21,7 +45,6 @@
   ]
  },
  "patchNoShift": [],
- "patchRaw": "dkks_eur",
  "title": "DK: King of Swing",
  "variantOf": "../US/dk-king-of-swing.json"
 }

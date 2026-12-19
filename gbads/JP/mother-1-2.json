@@ -12,7 +12,31 @@
    }
   ]
  },
- "logoFor": [],
+ "logoFor": [
+  {
+   "crc": "0x7B1FF152",
+   "logo": {
+    "mask": "logoMaskM12",
+    "steps": [
+     {
+      "frames": 200,
+      "keys": []
+     },
+     {
+      "frames": 4,
+      "keys": [
+       "A"
+      ]
+     },
+     {
+      "frames": 300,
+      "keys": []
+     }
+    ]
+   },
+   "name": "MOTHER 1+2 English v1.01"
+  }
+ ],
  "logoOnly": true,
  "nLogoFor": 1,
  "pick": {

@@ -11,37 +11,37 @@
   },
   "crop_h": 160,
   "crop_w": 240,
-  "live.0": [
-   4026532064,
-   255,
-   0,
-   4
-  ],
+  "live.0": {
+   "addr": "0xF00000E0",
+   "mask": "0xFF",
+   "size": 4,
+   "value": "0x0"
+  },
   "logo": {},
   "logoFor": null,
   "logoOnly": false,
-  "menu.0": [
-   4026532064,
-   255,
-   1,
-   4
-  ],
+  "menu.0": {
+   "addr": "0xF00000E0",
+   "mask": "0xFF",
+   "size": 4,
+   "value": "0x1"
+  },
   "nLogoFor": 0,
   "onPress": true,
   "pages": true,
   "pick": null,
-  "room.0": [
-   50333688,
-   255,
-   0,
-   1
-  ],
-  "room.1": [
-   50333592,
-   255,
-   0,
-   1
-  ],
+  "room.0": {
+   "addr": "0x30007F8",
+   "mask": "0xFF",
+   "size": 1,
+   "value": "0x0"
+  },
+  "room.1": {
+   "addr": "0x3000798",
+   "mask": "0xFF",
+   "size": 1,
+   "value": "0x0"
+  },
   "stillPick": "STILL_FIRST",
   "title": "MOTHER 1+2: MOTHER",
   "virt": {

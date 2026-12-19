@@ -35,7 +35,11 @@
   "tall.live.carry.patch.3.addr": "0x8001DFC",
   "tall.live.carry.patch.4.addr": "0x8001DFE",
   "tall.live.carry.patch.5.addr": "0x8001DBE",
-  "tall.live.carry.patch.6.addr": "0x8001DC0"
+  "tall.live.carry.patch.6.addr": "0x8001DC0",
+  "tall.live.nop.0": 134243126,
+  "tall.live.nop.1": 134243132,
+  "tall.live.nop.2": 134243166,
+  "tall.live.nop.3": 134243180
  },
  "patchNoShift": [
   "tall.live.carry.patch.0.addr",

@@ -3,6 +3,8 @@
  "format": 2,
  "memShift": 0,
  "patch": {
+  "hud.keep.0.addr": "0x20080CC",
+  "hud.on.0.addr": "0x20080CC",
   "logo.steps": [
    {
     "frames": 1000,
@@ -20,8 +22,10 @@
    }
   ]
  },
- "patchNoShift": [],
- "patchRaw": "mdg_lang",
+ "patchNoShift": [
+  "hud.on.0.addr",
+  "hud.keep.0.addr"
+ ],
  "title": "Madagascar",
  "variantOf": "../US/madagascar.json"
 }

@@ -2,7 +2,14 @@
  "code": "BGZS",
  "format": 2,
  "memShift": 0,
- "patchRaw": "mdg_eu",
+ "patch": {
+  "hud.keep.0.addr": "0x20080CC",
+  "hud.on.0.addr": "0x20080CC"
+ },
+ "patchNoShift": [
+  "hud.on.0.addr",
+  "hud.keep.0.addr"
+ ],
  "title": "Madagascar",
  "variantOf": "../US/madagascar.json"
 }

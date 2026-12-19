@@ -5,9 +5,10 @@
  "patch": {
   "logo.edgeClear": [
    16745472,
-   null,
-   null,
-   16214800
+   16760080,
+   16753920,
+   16214800,
+   16770832
   ],
   "logo.edgeClear.0": 16745472,
   "logo.edgeClear.3": 16214800,

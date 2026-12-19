@@ -3,10 +3,17 @@
  "format": 2,
  "memShift": 0,
  "patch": {
+  "combat.0.addr": "0x30033A8",
+  "live.0.addr": "0x30033A8",
+  "logo": {},
+  "room.0.addr": "0x30031B0",
   "title": "Game Boy Wars Advance 1+2: Game Boy Wars Advance"
  },
- "patchNoShift": [],
- "patchRaw": "gbw1",
+ "patchNoShift": [
+  "combat.0.addr",
+  "live.0.addr",
+  "room.0.addr"
+ ],
  "title": "Advance Wars",
  "variantOf": "../US/advance-wars.json"
 }

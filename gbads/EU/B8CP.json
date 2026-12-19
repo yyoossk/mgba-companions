@@ -5,18 +5,20 @@
  "patch": {
   "combat.0.addr": "0x203A3E7",
   "live.0.addr": "0x203A3E4",
-  "logo.steps.0": [
-   0,
-   100
-  ],
-  "logo.steps.1": [
-   1,
-   4
-  ],
-  "logo.steps.2": [
-   0,
-   746
-  ],
+  "logo.steps.0": {
+   "frames": 100,
+   "keys": []
+  },
+  "logo.steps.1": {
+   "frames": 4,
+   "keys": [
+    "A"
+   ]
+  },
+  "logo.steps.2": {
+   "frames": 746,
+   "keys": []
+  },
   "logo.wait": 0
  },
  "patchNoShift": [

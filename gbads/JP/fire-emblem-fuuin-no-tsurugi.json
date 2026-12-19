@@ -12,6 +12,15 @@
  ],
  "combatOr": [
   {
+   "addr": "0xF0000005",
+   "alt": "0xFFFFFFFF",
+   "hasAlt": true,
+   "mask": "0xFFFFFFFF",
+   "range": true,
+   "size": 4,
+   "value": "0x1"
+  },
+  {
    "addr": "0xF0000006",
    "alt": "0xFF",
    "hasAlt": true,
@@ -35,10 +44,29 @@
   "logoAlways": true,
   "logoUnder": true,
   "mapClear": 4281869336,
-  "on": [],
+  "on": [
+   {
+    "addr": "0xF0000005",
+    "alt": "0xFFFFFFFF",
+    "hasAlt": true,
+    "mask": "0xFFFFFFFF",
+    "range": true,
+    "size": 4,
+    "value": "0x1"
+   }
+  ],
   "overMap": true
  },
  "live": [
+  {
+   "addr": "0xF0000005",
+   "alt": "0xFFFFFFFF",
+   "hasAlt": true,
+   "mask": "0xFFFFFFFF",
+   "range": true,
+   "size": 4,
+   "value": "0x1"
+  },
   {
    "addr": "0xF0000006",
    "mask": "0xFF",

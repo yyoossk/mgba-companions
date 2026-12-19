@@ -19,13 +19,7 @@
   {
    "palMask": 16,
    "prio": 0,
-   "shapes": {
-    "@call": "LS_SHAPE",
-    "args": [
-     0,
-     0
-    ]
-   },
+   "shapes": 1,
    "tagged": 0,
    "tileMax": 1023,
    "tileMin": 0,
@@ -95,7 +89,7 @@
      "value": "0x1"
     }
    ],
-   "plain": []
+   "plain": true
   },
   "bgMask": 1,
   "freeze": [
@@ -170,13 +164,7 @@
    {
     "palMask": 16,
     "prio": 0,
-    "shapes": {
-     "@call": "LS_SHAPE",
-     "args": [
-      0,
-      0
-     ]
-    },
+    "shapes": 1,
     "tagged": 0,
     "tileMax": 1023,
     "tileMin": 0,

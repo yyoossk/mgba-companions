@@ -6,6 +6,10 @@
   "listName": "Legend of Zelda, The - A Link to the Past (Europe)",
   "logo.steps": [
    {
+    "frames": 400,
+    "keys": []
+   },
+   {
     "frames": 4,
     "keys": [
      "A"
@@ -13,10 +17,6 @@
    },
    {
     "frames": 60,
-    "keys": []
-   },
-   {
-    "frames": 400,
     "keys": []
    },
    {

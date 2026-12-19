@@ -4,8 +4,11 @@
  "memShift": 0,
  "patch": {
   "live.1.addr": "0x300213C",
+  "live.1.value": "0x60F8",
   "mem.1.addr": "0x300213C",
-  "menu.0.addr": "0x300213C"
+  "mem.1.value": "0x60F8",
+  "menu.0.addr": "0x300213C",
+  "menu.0.value": "0x41D8"
  },
  "patchNoShift": [
   "mem.1.addr",

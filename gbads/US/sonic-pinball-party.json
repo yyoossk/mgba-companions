@@ -90,7 +90,12 @@
     "ringLo": 0,
     "rowsAt": 50348256,
     "shakeAt": 33772110,
-    "sweep": [],
+    "sweep": {
+     "addr": "0x20319AC",
+     "mask": "0xFF",
+     "size": 1,
+     "value": "0x1"
+    },
     "top": 8,
     "vars": [
      {

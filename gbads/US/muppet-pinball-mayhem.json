@@ -115,7 +115,15 @@
     "qSlots": 64,
     "qStride": 16,
     "qWide": true,
-    "ready": [],
+    "ready": {
+     "addr": "0x30013B6",
+     "alt": "0xC",
+     "hasAlt": true,
+     "mask": "0xFF",
+     "range": true,
+     "size": 1,
+     "value": "0x2"
+    },
     "ringHi": 65536,
     "ringLo": 11584,
     "top": -16,
