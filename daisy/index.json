@@ -1176,7 +1176,7 @@
     "moves": "moveDataEliteRedux265_3",
     "mapsec": "mapSecDataEliteRedux"
    },
-   "guide": "guides/firered.json"
+   "guide": "guides/elite_redux.json"
   },
   {
    "id": "elite_redux_v2_65_4_1b",
@@ -1287,7 +1287,7 @@
     "mapsec": "mapSecDataEmeraldKaizo"
    },
    "actions": "actions/emerald_kaizo.json",
-   "guide": "guides/firered.json"
+   "guide": "guides/emerald.json"
   },
   {
    "id": "emerald_legacy",
@@ -1651,7 +1651,7 @@
     "mapsec": "mapSecDataLetsGoEevee"
    },
    "actions": "actions/lets_go_eevee.json",
-   "guide": "guides/firered.json"
+   "guide": "guides/lets_go.json"
   },
   {
    "id": "lets_go_pikachu",
@@ -1708,7 +1708,7 @@
     "mapsec": "mapSecDataMariomon"
    },
    "actions": "actions/mariomon_v1_2_1.json",
-   "guide": "guides/firered.json"
+   "guide": "guides/mariomon.json"
   },
   {
    "id": "mariomon_v1_2_2",
@@ -1736,7 +1736,7 @@
     "mapsec": "mapSecDataMariomon"
    },
    "actions": "actions/mariomon_v1_2_2.json",
-   "guide": "guides/firered.json"
+   "guide": "guides/mariomon.json"
   },
   {
    "id": "mariomon_v1_3",
@@ -1764,7 +1764,7 @@
     "mapsec": "mapSecDataMariomonV13"
    },
    "actions": "actions/mariomon_v1_3.json",
-   "guide": "guides/firered.json"
+   "guide": "guides/mariomon.json"
   },
   {
    "id": "mariomon_v1_5_1",
@@ -1820,7 +1820,7 @@
     "mapsec": "mapSecDataMariomon"
    },
    "actions": "actions/mariomon_v1_5_2.json",
-   "guide": "guides/firered.json"
+   "guide": "guides/mariomon.json"
   },
   {
    "id": "modern_emerald",
@@ -1875,7 +1875,7 @@
     "mapsec": "mapSecDataMonomyth"
    },
    "actions": "actions/monomyth.json",
-   "guide": "guides/firered.json"
+   "guide": "guides/monomyth.json"
   },
   {
    "id": "monomyth_v1_1",
@@ -1903,7 +1903,7 @@
     "mapsec": "mapSecDataMonomyth"
    },
    "actions": "actions/monomyth_v1_1.json",
-   "guide": "guides/firered.json"
+   "guide": "guides/monomyth.json"
   },
   {
    "id": "monomyth_v1_2",
@@ -1931,7 +1931,7 @@
     "mapsec": "mapSecDataMonomyth"
    },
    "actions": "actions/monomyth_v1_2.json",
-   "guide": "guides/firered.json"
+   "guide": "guides/monomyth.json"
   },
   {
    "id": "odyssey",
@@ -2070,7 +2070,7 @@
     "mapsec": "mapSecDataQuetzalEs"
    },
    "actions": "actions/quetzal_es.json",
-   "guide": "guides/firered.json"
+   "guide": "guides/quetzal.json"
   },
   {
    "id": "quetzal_es_v1",
@@ -2098,7 +2098,7 @@
     "mapsec": "mapSecDataQuetzalEs"
    },
    "actions": "actions/quetzal_es_v1.json",
-   "guide": "guides/firered.json"
+   "guide": "guides/quetzal.json"
   },
   {
    "id": "quetzal_moemon_v084",
@@ -2126,7 +2126,7 @@
     "mapsec": "mapSecDataQuetzalV084"
    },
    "actions": "actions/quetzal_moemon_v084.json",
-   "guide": "guides/firered.json"
+   "guide": "guides/quetzal_v084.json"
   },
   {
    "id": "quetzal_moemon_v084_es",
@@ -2154,7 +2154,7 @@
     "mapsec": "mapSecDataQuetzalV084Es"
    },
    "actions": "actions/quetzal_moemon_v084_es.json",
-   "guide": "guides/firered.json"
+   "guide": "guides/quetzal_v084.json"
   },
   {
    "id": "quetzal_v084",
@@ -2210,7 +2210,7 @@
     "mapsec": "mapSecDataQuetzalV084Es"
    },
    "actions": "actions/quetzal_v084_es.json",
-   "guide": "guides/firered.json"
+   "guide": "guides/quetzal_v084.json"
   },
   {
    "id": "quetzal_v1",
@@ -2238,7 +2238,7 @@
     "mapsec": "mapSecDataQuetzal"
    },
    "actions": "actions/quetzal_v1.json",
-   "guide": "guides/firered.json"
+   "guide": "guides/quetzal.json"
   },
   {
    "id": "radical_red_v4_1",
@@ -2294,7 +2294,7 @@
     "mapsec": "mapSecDataEmerald"
    },
    "actions": "actions/recharged_emerald_rebalanced_v2_2_8.json",
-   "guide": "guides/firered.json"
+   "guide": "guides/recharged_emerald.json"
   },
   {
    "id": "recharged_emerald_v2_2_5",
@@ -2322,7 +2322,7 @@
     "mapsec": "mapSecDataEmerald"
    },
    "actions": "actions/recharged_emerald_v2_2_5.json",
-   "guide": "guides/firered.json"
+   "guide": "guides/recharged_emerald.json"
   },
   {
    "id": "recharged_emerald_v2_2_8",
@@ -2350,7 +2350,7 @@
     "mapsec": "mapSecDataEmerald"
    },
    "actions": "actions/recharged_emerald_v2_2_8.json",
-   "guide": "guides/firered.json"
+   "guide": "guides/recharged_emerald.json"
   },
   {
    "id": "recharged_yellow_v1_8_0",
@@ -2458,7 +2458,7 @@
     "moves": "moveDataRechargedYellow",
     "mapsec": "mapSecDataRechargedYellow"
    },
-   "guide": "guides/firered.json"
+   "guide": "guides/recharged_yellow.json"
   },
   {
    "id": "recordkeepers",
@@ -2621,7 +2621,7 @@
     "mapsec": "mapSecDataSoulGold"
    },
    "actions": "actions/soulgold_v1_2.json",
-   "guide": "guides/firered.json"
+   "guide": "guides/soulgold.json"
   },
   {
    "id": "soulgold_v1_2_1",
@@ -2650,7 +2650,7 @@
     "mapsec": "mapSecDataSoulGold"
    },
    "actions": "actions/soulgold_v1_2_1.json",
-   "guide": "guides/firered.json"
+   "guide": "guides/soulgold.json"
   },
   {
    "id": "soulgold_v1_2b",
@@ -2678,7 +2678,7 @@
     "mapsec": "mapSecDataSoulGold"
    },
    "actions": "actions/soulgold_v1_2b.json",
-   "guide": "guides/firered.json"
+   "guide": "guides/soulgold.json"
   },
   {
    "id": "soulgold_v1_2c",
@@ -2706,7 +2706,7 @@
     "mapsec": "mapSecDataSoulGold"
    },
    "actions": "actions/soulgold_v1_2c.json",
-   "guide": "guides/firered.json"
+   "guide": "guides/soulgold.json"
   },
   {
    "id": "sword_shield",
@@ -3016,7 +3016,7 @@
     "mapsec": "mapSecDataEmeraldDe"
    },
    "actions": "actions/emerald_de.json",
-   "guide": "guides/firered.json"
+   "guide": "guides/emerald.json"
   },
   {
    "id": "emerald_es",
@@ -3048,7 +3048,7 @@
     "mapsec": "mapSecDataEmeraldEs"
    },
    "actions": "actions/emerald_es.json",
-   "guide": "guides/firered.json"
+   "guide": "guides/emerald.json"
   },
   {
    "id": "emerald_fr",
@@ -3080,7 +3080,7 @@
     "mapsec": "mapSecDataEmeraldFr"
    },
    "actions": "actions/emerald_fr.json",
-   "guide": "guides/firered.json"
+   "guide": "guides/emerald.json"
   },
   {
    "id": "emerald_it",
@@ -3112,7 +3112,7 @@
     "mapsec": "mapSecDataEmeraldIt"
    },
    "actions": "actions/emerald_it.json",
-   "guide": "guides/firered.json"
+   "guide": "guides/emerald.json"
   },
   {
    "id": "emerald_ja",
@@ -3144,7 +3144,7 @@
     "mapsec": "mapSecDataEmeraldJa"
    },
    "actions": "actions/emerald_ja.json",
-   "guide": "guides/firered.json"
+   "guide": "guides/emerald.json"
   },
   {
    "id": "leafgreen_rev0",

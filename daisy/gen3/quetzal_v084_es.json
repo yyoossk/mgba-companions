@@ -183,7 +183,7 @@
   "varCount": 256,
   "probeTrainer": 414,
   "probeName": "PETRA",
-  "guide": "GuideId.FIRERED",
+  "guide": "GuideId.QUETZAL_V084",
   "trainerStride": 40,
   "trainerNameOff": 4,
   "trainerNameLen": 12,
