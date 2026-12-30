@@ -51,7 +51,7 @@
  "games": [
   {
    "id": "gen1_blue",
-   "title": "Pokémon Blue",
+   "title": "Pok\u00e9mon Blue",
    "system": "gb",
    "gen": 1,
    "config": "gen1.json#gen1_blue",
@@ -90,7 +90,7 @@
   },
   {
    "id": "gen1_blue_de",
-   "title": "Pokémon Blue (DE)",
+   "title": "Pok\u00e9mon Blue (DE)",
    "system": "gb",
    "gen": 1,
    "config": "gen1.json#gen1_blue_de",
@@ -129,7 +129,7 @@
   },
   {
    "id": "gen1_brown",
-   "title": "Pokémon Brown",
+   "title": "Pok\u00e9mon Brown",
    "system": "gb",
    "gen": 1,
    "config": "gen1.json#gen1_brown",
@@ -155,7 +155,7 @@
   },
   {
    "id": "gen1_brown_v601",
-   "title": "Pokémon Brown (6.0.1)",
+   "title": "Pok\u00e9mon Brown (6.0.1)",
    "system": "gb",
    "gen": 1,
    "config": "gen1.json#gen1_brown_v601",
@@ -181,7 +181,7 @@
   },
   {
    "id": "gen1_pure_blue",
-   "title": "Pokémon PureBlue",
+   "title": "Pok\u00e9mon PureBlue",
    "system": "gb",
    "gen": 1,
    "config": "gen1.json#gen1_pure_blue",
@@ -208,7 +208,7 @@
   },
   {
    "id": "gen1_pure_red",
-   "title": "Pokémon PureRed",
+   "title": "Pok\u00e9mon PureRed",
    "system": "gb",
    "gen": 1,
    "config": "gen1.json#gen1_pure_red",
@@ -235,7 +235,7 @@
   },
   {
    "id": "gen1_red",
-   "title": "Pokémon Red",
+   "title": "Pok\u00e9mon Red",
    "system": "gb",
    "gen": 1,
    "config": "gen1.json#gen1_red",
@@ -274,7 +274,7 @@
   },
   {
    "id": "gen1_red_de",
-   "title": "Pokémon Red (DE)",
+   "title": "Pok\u00e9mon Red (DE)",
    "system": "gb",
    "gen": 1,
    "config": "gen1.json#gen1_red_de",
@@ -313,7 +313,7 @@
   },
   {
    "id": "gen1_red_gen2_graphics",
-   "title": "Pokémon Red (Gen 2 Graphics)",
+   "title": "Pok\u00e9mon Red (Gen 2 Graphics)",
    "system": "gb",
    "gen": 1,
    "config": "gen1.json#gen1_red_gen2_graphics",
@@ -352,7 +352,7 @@
   },
   {
    "id": "gen1_yellow",
-   "title": "Pokémon Yellow",
+   "title": "Pok\u00e9mon Yellow",
    "system": "gb",
    "gen": 1,
    "config": "gen1.json#gen1_yellow",
@@ -391,7 +391,7 @@
   },
   {
    "id": "gen1_yellow_de",
-   "title": "Pokémon Yellow (DE)",
+   "title": "Pok\u00e9mon Yellow (DE)",
    "system": "gb",
    "gen": 1,
    "config": "gen1.json#gen1_yellow_de",
@@ -430,7 +430,7 @@
   },
   {
    "id": "gen1_yellow_es",
-   "title": "Pokémon Yellow (ES)",
+   "title": "Pok\u00e9mon Yellow (ES)",
    "system": "gb",
    "gen": 1,
    "config": "gen1.json#gen1_yellow_es",
@@ -469,7 +469,7 @@
   },
   {
    "id": "gen1_yellow_fr",
-   "title": "Pokémon Yellow (FR)",
+   "title": "Pok\u00e9mon Yellow (FR)",
    "system": "gb",
    "gen": 1,
    "config": "gen1.json#gen1_yellow_fr",
@@ -508,7 +508,7 @@
   },
   {
    "id": "gen1_yellow_gen2_graphics",
-   "title": "Pokémon Yellow (Gen 2 Graphics)",
+   "title": "Pok\u00e9mon Yellow (Gen 2 Graphics)",
    "system": "gb",
    "gen": 1,
    "config": "gen1.json#gen1_yellow_gen2_graphics",
@@ -547,7 +547,7 @@
   },
   {
    "id": "gen1_yellow_it",
-   "title": "Pokémon Yellow (IT)",
+   "title": "Pok\u00e9mon Yellow (IT)",
    "system": "gb",
    "gen": 1,
    "config": "gen1.json#gen1_yellow_it",
@@ -586,7 +586,7 @@
   },
   {
    "id": "gen1_yellow_legacy",
-   "title": "Pokémon Yellow Legacy",
+   "title": "Pok\u00e9mon Yellow Legacy",
    "system": "gb",
    "gen": 1,
    "config": "gen1.json#gen1_yellow_legacy",
@@ -625,7 +625,7 @@
   },
   {
    "id": "gen2_crystal",
-   "title": "Pokémon Crystal",
+   "title": "Pok\u00e9mon Crystal",
    "system": "gbc",
    "gen": 2,
    "config": "gen2.json#gen2_crystal",
@@ -654,7 +654,7 @@
   },
   {
    "id": "gen2_crystal_clear_v2_5_11",
-   "title": "Pokémon Crystal Clear v2.5.11",
+   "title": "Pok\u00e9mon Crystal Clear v2.5.11",
    "system": "gbc",
    "gen": 2,
    "config": "gen2.json#gen2_crystal_clear_v2_5_11",
@@ -681,7 +681,7 @@
   },
   {
    "id": "gen2_crystal_clear_v2_6_0",
-   "title": "Pokémon Crystal Clear v2.6.0",
+   "title": "Pok\u00e9mon Crystal Clear v2.6.0",
    "system": "gbc",
    "gen": 2,
    "config": "gen2.json#gen2_crystal_clear_v2_6_0",
@@ -708,7 +708,7 @@
   },
   {
    "id": "gen2_crystal_de",
-   "title": "Pokémon Crystal (DE)",
+   "title": "Pok\u00e9mon Crystal (DE)",
    "system": "gbc",
    "gen": 2,
    "config": "gen2.json#gen2_crystal_de",
@@ -735,7 +735,7 @@
   },
   {
    "id": "gen2_crystal_legacy",
-   "title": "Pokémon Crystal Legacy",
+   "title": "Pok\u00e9mon Crystal Legacy",
    "system": "gbc",
    "gen": 2,
    "config": "gen2.json#gen2_crystal_legacy",
@@ -762,7 +762,7 @@
   },
   {
    "id": "gen2_gold",
-   "title": "Pokémon Gold",
+   "title": "Pok\u00e9mon Gold",
    "system": "gbc",
    "gen": 2,
    "config": "gen2.json#gen2_gold",
@@ -788,7 +788,7 @@
   },
   {
    "id": "gen2_gold_de",
-   "title": "Pokémon Gold (DE)",
+   "title": "Pok\u00e9mon Gold (DE)",
    "system": "gbc",
    "gen": 2,
    "config": "gen2.json#gen2_gold_de",
@@ -814,7 +814,7 @@
   },
   {
    "id": "gen2_polished_crystal",
-   "title": "Pokémon Polished Crystal",
+   "title": "Pok\u00e9mon Polished Crystal",
    "system": "gbc",
    "gen": 2,
    "config": "gen2.json#gen2_polished_crystal",
@@ -848,7 +848,7 @@
   },
   {
    "id": "gen2_polished_crystal_faithful",
-   "title": "Pokémon Polished Crystal (Faithful)",
+   "title": "Pok\u00e9mon Polished Crystal (Faithful)",
    "system": "gbc",
    "gen": 2,
    "config": "gen2.json#gen2_polished_crystal_faithful",
@@ -882,7 +882,7 @@
   },
   {
    "id": "gen2_prism",
-   "title": "Pokémon Prism",
+   "title": "Pok\u00e9mon Prism",
    "system": "gbc",
    "gen": 2,
    "config": "gen2.json#gen2_prism",
@@ -908,7 +908,7 @@
   },
   {
    "id": "gen2_silver",
-   "title": "Pokémon Silver",
+   "title": "Pok\u00e9mon Silver",
    "system": "gbc",
    "gen": 2,
    "config": "gen2.json#gen2_silver",
@@ -934,7 +934,7 @@
   },
   {
    "id": "gen2_silver_de",
-   "title": "Pokémon Silver (DE)",
+   "title": "Pok\u00e9mon Silver (DE)",
    "system": "gbc",
    "gen": 2,
    "config": "gen2.json#gen2_silver_de",
@@ -1098,7 +1098,7 @@
   },
   {
    "id": "clover",
-   "title": "Pokémon Clover",
+   "title": "Pok\u00e9mon Clover",
    "system": "gba",
    "gen": 3,
    "config": "gen3/clover.json",
@@ -1263,7 +1263,7 @@
   },
   {
    "id": "emerald_kaizo",
-   "title": "Pokémon Emerald Kaizo",
+   "title": "Pok\u00e9mon Emerald Kaizo",
    "system": "gba",
    "gen": 3,
    "config": "gen3/emerald_kaizo.json",
@@ -1291,7 +1291,7 @@
   },
   {
    "id": "emerald_legacy",
-   "title": "Pokémon Emerald Legacy",
+   "title": "Pok\u00e9mon Emerald Legacy",
    "system": "gba",
    "gen": 3,
    "config": "gen3/emerald_legacy.json",
@@ -1319,7 +1319,7 @@
   },
   {
    "id": "emerald_rogue",
-   "title": "Pokémon Emerald Rogue",
+   "title": "Pok\u00e9mon Emerald Rogue",
    "system": "gba",
    "gen": 3,
    "config": "gen3/emerald_rogue.json",
@@ -1345,7 +1345,7 @@
   },
   {
    "id": "emerald_seaglass",
-   "title": "Pokémon Emerald Seaglass",
+   "title": "Pok\u00e9mon Emerald Seaglass",
    "system": "gba",
    "gen": 3,
    "config": "gen3/emerald_seaglass.json",
@@ -1401,7 +1401,7 @@
   },
   {
    "id": "gaia_v3_2",
-   "title": "Pokémon Gaia v3.2",
+   "title": "Pok\u00e9mon Gaia v3.2",
    "system": "gba",
    "gen": 3,
    "config": "gen3/gaia_v3_2.json",
@@ -1851,7 +1851,7 @@
   },
   {
    "id": "monomyth",
-   "title": "Pokémon Monomyth",
+   "title": "Pok\u00e9mon Monomyth",
    "system": "gba",
    "gen": 3,
    "config": "gen3/monomyth.json",
@@ -1989,7 +1989,7 @@
   },
   {
    "id": "orange_islands",
-   "title": "Pokémon Orange Islands",
+   "title": "Pok\u00e9mon Orange Islands",
    "system": "gba",
    "gen": 3,
    "config": "gen3/orange_islands.json",
@@ -2018,7 +2018,7 @@
   },
   {
    "id": "quetzal",
-   "title": "Pokémon Quetzal",
+   "title": "Pok\u00e9mon Quetzal",
    "system": "gba",
    "gen": 3,
    "config": "gen3/quetzal.json",
@@ -2242,7 +2242,7 @@
   },
   {
    "id": "radical_red_v4_1",
-   "title": "Pokémon Radical Red v4.1",
+   "title": "Pok\u00e9mon Radical Red v4.1",
    "system": "gba",
    "gen": 3,
    "config": "gen3/radical_red_v4_1.json",
@@ -2542,7 +2542,7 @@
   },
   {
    "id": "rowe",
-   "title": "Pokémon R.O.W.E.",
+   "title": "Pok\u00e9mon R.O.W.E.",
    "system": "gba",
    "gen": 3,
    "config": "gen3/rowe.json",
@@ -2569,7 +2569,7 @@
   },
   {
    "id": "soulgold",
-   "title": "Pokémon SoulGold",
+   "title": "Pok\u00e9mon SoulGold",
    "system": "gba",
    "gen": 3,
    "config": "gen3/soulgold.json",
@@ -2850,7 +2850,7 @@
   },
   {
    "id": "ultra_violet",
-   "title": "Pokémon Ultra Violet",
+   "title": "Pok\u00e9mon Ultra Violet",
    "system": "gba",
    "gen": 3,
    "config": "gen3/ultra_violet.json",
@@ -2878,7 +2878,7 @@
   },
   {
    "id": "unbound",
-   "title": "Pokémon Unbound",
+   "title": "Pok\u00e9mon Unbound",
    "system": "gba",
    "gen": 3,
    "config": "gen3/unbound.json",
@@ -2905,7 +2905,7 @@
   },
   {
    "id": "unbound_fr",
-   "title": "Pokémon Unbound (FR)",
+   "title": "Pok\u00e9mon Unbound (FR)",
    "system": "gba",
    "gen": 3,
    "config": "gen3/unbound_fr.json",
@@ -2933,7 +2933,7 @@
   },
   {
    "id": "unbound_it",
-   "title": "Pokémon Unbound (IT)",
+   "title": "Pok\u00e9mon Unbound (IT)",
    "system": "gba",
    "gen": 3,
    "config": "gen3/unbound_it.json",
@@ -2958,6 +2958,35 @@
    },
    "actions": "actions/unbound_it.json",
    "guide": "guides/unbound.json"
+  },
+  {
+   "id": "unbound_ja",
+   "title": "Pok\u00e9mon Unbound (JP)",
+   "system": "gba",
+   "gen": 3,
+   "config": "gen3/unbound_ja.json",
+   "sha1s": [
+    "04b3bc35cca149f3f96bc5c4e6dabbe80fcae6fb"
+   ],
+   "matchNames": [
+    "Unbound"
+   ],
+   "screens": {
+    "party": true,
+    "battle": false,
+    "map": true,
+    "guide": false,
+    "dex": false,
+    "bag": true,
+    "boxes": false,
+    "card": false
+   },
+   "names": {
+    "species": "speciesNamesUnboundJa",
+    "items": "itemNamesUnboundJa",
+    "moves": "moveDataUnboundJa",
+    "mapsec": "mapSecDataUnboundJa"
+   }
   },
   {
    "id": "wishes",
@@ -2988,7 +3017,7 @@
   },
   {
    "id": "emerald_de",
-   "title": "Pokémon Emerald (DE)",
+   "title": "Pok\u00e9mon Emerald (DE)",
    "system": "gba",
    "gen": 3,
    "config": "gen3/emerald_de.json",
@@ -3020,7 +3049,7 @@
   },
   {
    "id": "emerald_es",
-   "title": "Pokémon Emerald (ES)",
+   "title": "Pok\u00e9mon Emerald (ES)",
    "system": "gba",
    "gen": 3,
    "config": "gen3/emerald_es.json",
@@ -3052,7 +3081,7 @@
   },
   {
    "id": "emerald_fr",
-   "title": "Pokémon Emerald (FR)",
+   "title": "Pok\u00e9mon Emerald (FR)",
    "system": "gba",
    "gen": 3,
    "config": "gen3/emerald_fr.json",
@@ -3084,7 +3113,7 @@
   },
   {
    "id": "emerald_it",
-   "title": "Pokémon Emerald (IT)",
+   "title": "Pok\u00e9mon Emerald (IT)",
    "system": "gba",
    "gen": 3,
    "config": "gen3/emerald_it.json",
@@ -3116,7 +3145,7 @@
   },
   {
    "id": "emerald_ja",
-   "title": "Pokémon Emerald (JP)",
+   "title": "Pok\u00e9mon Emerald (JP)",
    "system": "gba",
    "gen": 3,
    "config": "gen3/emerald_ja.json",
@@ -3148,7 +3177,7 @@
   },
   {
    "id": "leafgreen_rev0",
-   "title": "Pokémon LeafGreen (Rev 0)",
+   "title": "Pok\u00e9mon LeafGreen (Rev 0)",
    "system": "gba",
    "gen": 3,
    "config": "gen3/leafgreen_rev0.json",
@@ -3181,7 +3210,7 @@
   },
   {
    "id": "leafgreen_rev1",
-   "title": "Pokémon LeafGreen (Rev 1)",
+   "title": "Pok\u00e9mon LeafGreen (Rev 1)",
    "system": "gba",
    "gen": 3,
    "config": "gen3/leafgreen_rev1.json",
@@ -4302,7 +4331,7 @@
   },
   {
    "id": "ruby",
-   "title": "Pokémon Ruby",
+   "title": "Pok\u00e9mon Ruby",
    "system": "gba",
    "gen": 3,
    "config": "gen3/ruby.json",
@@ -4338,7 +4367,7 @@
   },
   {
    "id": "sapphire",
-   "title": "Pokémon Sapphire",
+   "title": "Pok\u00e9mon Sapphire",
    "system": "gba",
    "gen": 3,
    "config": "gen3/sapphire.json",
@@ -4374,7 +4403,7 @@
   },
   {
    "id": "retail_en",
-   "title": "Pokémon FireRed / Emerald (EN retail)",
+   "title": "Pok\u00e9mon FireRed / Emerald (EN retail)",
    "system": "gba",
    "gen": 3,
    "config": "gen3/firered_rev0_retail.json",
