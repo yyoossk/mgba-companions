@@ -1,0 +1,43 @@
+{
+ "codes": [
+  "BPRE"
+ ],
+ "composePages": {
+  "@fn": "pk_pages"
+ },
+ "crop": {
+  "h": 160,
+  "w": 240,
+  "x": 0,
+  "y": 0
+ },
+ "format": 2,
+ "holdPage": {
+  "@fn": "pk_hold_page"
+ },
+ "interval": 180,
+ "logo": {
+  "layers": 19,
+  "rev": 1,
+  "steps": [
+   {
+    "frames": 900,
+    "keys": []
+   }
+  ]
+ },
+ "logoPerRom": false,
+ "pages": true,
+ "room": [
+  {
+   "addr": "0xF0000010",
+   "mask": "0xFFFFFFFF",
+   "size": 4,
+   "value": 0
+  }
+ ],
+ "title": "Pokemon Unbound",
+ "virt": {
+  "@fn": "pk_virt"
+ }
+}

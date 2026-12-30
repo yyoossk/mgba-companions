@@ -1199,6 +1199,13 @@
    "codes": [
     "ALPJ"
    ]
+  },
+  {
+   "file": "JP/pokemon-unbound.json",
+   "title": "Pokemon Unbound",
+   "matchNames": [
+    "Unbound"
+   ]
   }
  ]
 }
